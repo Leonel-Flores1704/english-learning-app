@@ -1,0 +1,227 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ====================================================================
+// ENUMS (Listas de valores estandarizados)
+// ====================================================================
+
+enum Role {
+  STUDENT
+  ADMIN
+}
+
+enum Level {
+  A1
+  A2
+  B1
+  B2
+  C1
+  C2
+}
+
+enum VerbType {
+  REGULAR
+  IRREGULAR
+  MODAL
+  PHRASAL
+}
+
+enum ExerciseType {
+  FILL_BLANK
+  FIND_ERROR
+  QUIZ
+}
+
+enum WordType {
+  NOUN
+  ADJECTIVE
+  ADVERB
+  CONJUNCTION
+}
+
+enum PhrasalVerbCategory {
+  INTRANSITIVE_INSEPARABLE
+  TRANSITIVE_INSEPARABLE
+  TRANSITIVE_SEPARABLE
+}
+
+enum PrepositionType {
+  PLACE
+  TIME
+  MOVEMENT
+  CAUSE
+  MEANS
+  COMPOUND
+  VERBAL
+  ADJECTIVAL
+  ADVERBIAL
+}
+
+// ====================================================================
+// MODELOS DE USUARIO Y PROGRESO
+// ====================================================================
+
+model User {
+  id           String       @id @default(cuid())
+  email        String       @unique
+  password     String
+  name         String?
+  role         Role         @default(STUDENT)
+  
+  // Relaciones
+  progress     Progress[]
+  vocabularies Vocabulary[] // Vocabulario personalizado guardado por el usuario
+  
+  createdAt    DateTime     @default(now())
+}
+
+model Progress {
+  id         String   @id @default(cuid())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId     String
+  exerciseId String
+  correct    Boolean
+  createdAt  DateTime @default(now())
+}
+
+// ====================================================================
+// MODELOS DE CONTENIDO Y VOCABULARIO
+// ====================================================================
+
+model Verb {
+  id             String   @id @default(cuid())
+  base           String   // Ej. threaten
+  pastSimple     String?  // Ej. threatened
+  pastParticiple String?  // Ej. threatened
+  meaning        String   // Ej. Amenazar / Amenazado
+  level          Level?
+  type           VerbType @default(REGULAR)
+  examples       String[]
+  audioUrl       String?
+  phonetic       String?
+  createdAt      DateTime @default(now())
+}
+
+model PhrasalVerb {
+  id          String              @id @default(cuid())
+  verb        String              // Ej. "take up"
+  meaning     String              // Ej. "Ocupar (espacio/tiempo)"
+  example     String?             // Ej. "She took up yoga"
+  category    PhrasalVerbCategory 
+  level       Level?
+  phonetic       String?
+  audioUrl       String?
+  createdAt   DateTime            @default(now())
+}
+
+model Vocabulary {
+  id        String   @id @default(cuid())
+  word      String   
+  type      WordType 
+  meaning   String   
+  example   String?  
+  level     Level?
+  image     String?
+  phonetic       String?
+  audioUrl       String?
+  
+  // Relación opcional con el usuario (para la sección "Vocabulario Personalizable")
+  user      User?    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId    String?  
+  
+  createdAt DateTime @default(now())
+}
+
+// ====================================================================
+// MODELOS DE GRAMÁTICA ESPECÍFICA
+// ====================================================================
+
+model Connector {
+  id        String   @id @default(cuid())
+  word      String   // Ej. although
+  meaning   String   // Ej. Aunque, si bien
+  example   String?  
+  level     Level?   
+  phonetic       String?
+  createdAt DateTime @default(now())
+}
+
+model Preposition {
+  id          String          @id @default(cuid())
+  word        String          // Ej. "in", "depend on"
+  meaning     String          
+  example     String?         
+  translation String?         // Útil para preposiciones verbales/adjetivales
+  type        PrepositionType 
+  level       Level?
+  phonetic       String?
+  createdAt   DateTime        @default(now())
+}
+
+model CommonError {
+  id          String   @id @default(cuid())
+  incorrect   String   // Ej. "Married with someone"
+  correct     String   // Ej. "Married to someone"
+  explanation String   @db.Text
+  topic       String?  // Ej. "Prepositions"
+  level       Level?
+  createdAt   DateTime @default(now())
+}
+
+model RelativeClause {
+  id          String   @id @default(cuid())
+  pronoun     String   // Ej. "WHO"
+  meaning     String   // Ej. "Que / Quien / El cual"
+  usage       String   // Ej. "Personas (Sujeto)"
+  example     String   
+  translation String   
+  level       Level?
+  createdAt   DateTime @default(now())
+}
+
+model VerbToBeStructure {
+  id          String   @id @default(cuid())
+  pronoun     String   // Ej. "I"
+  verb        String   // Ej. "am"
+  example     String   
+  createdAt   DateTime @default(now())
+}
+
+// ====================================================================
+// MODELOS DE TEMARIO Y EJERCICIOS (Con soporte para IA)
+// ====================================================================
+
+model GrammarTopic {
+  id          String     @id @default(cuid())
+  title       String
+  level       Level
+  content     String     @db.Text
+  examples    String[]
+  
+  // Relaciones
+  exercises   Exercise[]
+  
+  createdAt   DateTime   @default(now())
+}
+
+model Exercise {
+  id               String        @id @default(cuid())
+  type             ExerciseType
+  sentence         String        @db.Text
+  correctAnswer    String
+  incorrectOptions String[]      // Generadas/guardadas desde la IA
+  hint             String?       @db.Text
+  level            Level
+  
+  // Relaciones
+  grammarTopic     GrammarTopic? @relation(fields: [grammarTopicId], references: [id])
+  grammarTopicId   String?
+  
+  createdAt        DateTime      @default(now())
+}
