@@ -4,7 +4,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
-  BookOpen,
   CheckCircle2,
   Clock3,
   Headphones,
@@ -297,6 +296,7 @@ export default function RoutinePage() {
   const [readingPassage, setReadingPassage] = useState<ReadingPassage | null>(null);
   const [readingAnswers, setReadingAnswers] = useState<AnswerMap>({});
   const [readingChecked, setReadingChecked] = useState<CheckedMap>({});
+  const [readingQuestionIndex, setReadingQuestionIndex] = useState(0);
 
   const [writingPrompt, setWritingPrompt] = useState<WritingPrompt | null>(null);
   const [writingText, setWritingText] = useState("");
@@ -305,6 +305,7 @@ export default function RoutinePage() {
   const [listeningAnswers, setListeningAnswers] = useState<AnswerMap>({});
   const [listeningChecked, setListeningChecked] = useState<CheckedMap>({});
   const [listeningPlayed, setListeningPlayed] = useState(false);
+  const [listeningQuestionIndex, setListeningQuestionIndex] = useState(0);
 
   const [grammarDrills, setGrammarDrills] = useState<GrammarDrill[]>([]);
   const [grammarAnswers, setGrammarAnswers] = useState<AnswerMap>({});
@@ -342,6 +343,7 @@ export default function RoutinePage() {
       setReadingPassage(nextRoutine.readingPassage);
       setReadingAnswers(shuffleAnswerState(nextRoutine.readingPassage.questions));
       setReadingChecked(createCheckedState(nextRoutine.readingPassage.questions));
+      setReadingQuestionIndex(0);
 
       setWritingPrompt(nextRoutine.writingPrompt);
       setWritingText("");
@@ -350,6 +352,7 @@ export default function RoutinePage() {
       setListeningAnswers(shuffleAnswerState(nextRoutine.listeningLesson.questions));
       setListeningChecked(createCheckedState(nextRoutine.listeningLesson.questions));
       setListeningPlayed(false);
+      setListeningQuestionIndex(0);
 
       setGrammarDrills(nextRoutine.grammarDrills);
       setGrammarAnswers(shuffleAnswerState(nextRoutine.grammarDrills));
@@ -417,15 +420,17 @@ export default function RoutinePage() {
 
   const currentPhase = ROUTINE_PHASES[phaseIndex];
 
-  const readingScore = useMemo(() => {
-    if (!readingPassage) return 0;
-    return readingPassage.questions.filter((question) => readingChecked[question.id] && readingAnswers[question.id] === question.answer).length;
-  }, [readingAnswers, readingChecked, readingPassage]);
+  const currentReadingQuestion = readingPassage?.questions[readingQuestionIndex] ?? null;
+  const currentReadingAnswer = currentReadingQuestion ? readingAnswers[currentReadingQuestion.id] ?? "" : "";
+  const currentReadingChecked = currentReadingQuestion ? Boolean(readingChecked[currentReadingQuestion.id]) : false;
+  const currentReadingCorrect = currentReadingQuestion ? currentReadingAnswer === currentReadingQuestion.answer : false;
+  const isLastReadingQuestion = readingPassage ? readingQuestionIndex === readingPassage.questions.length - 1 : false;
 
-  const listeningScore = useMemo(() => {
-    if (!listeningLesson) return 0;
-    return listeningLesson.questions.filter((question) => listeningChecked[question.id] && listeningAnswers[question.id] === question.answer).length;
-  }, [listeningAnswers, listeningChecked, listeningLesson]);
+  const currentListeningQuestion = listeningLesson?.questions[listeningQuestionIndex] ?? null;
+  const currentListeningAnswer = currentListeningQuestion ? listeningAnswers[currentListeningQuestion.id] ?? "" : "";
+  const currentListeningChecked = currentListeningQuestion ? Boolean(listeningChecked[currentListeningQuestion.id]) : false;
+  const currentListeningCorrect = currentListeningQuestion ? currentListeningAnswer === currentListeningQuestion.answer : false;
+  const isLastListeningQuestion = listeningLesson ? listeningQuestionIndex === listeningLesson.questions.length - 1 : false;
 
   const grammarScore = useMemo(() => {
     return grammarDrills.filter((question) => grammarChecked[question.id] && grammarAnswers[question.id] === question.answer).length;
@@ -440,7 +445,7 @@ export default function RoutinePage() {
     const readingDone = Boolean(
       readingPassage &&
         readingPassage.questions.every(
-          (question) => readingChecked[question.id] && readingAnswers[question.id] === question.answer
+          (question) => readingChecked[question.id] && Boolean(readingAnswers[question.id])
         )
     );
     const writingDone = Boolean(
@@ -450,9 +455,9 @@ export default function RoutinePage() {
     );
     const listeningDone = Boolean(
       listeningLesson &&
-        listeningPlayed &&
+      listeningPlayed &&
         listeningLesson.questions.every(
-          (question) => listeningChecked[question.id] && listeningAnswers[question.id] === question.answer
+          (question) => listeningChecked[question.id] && Boolean(listeningAnswers[question.id])
         )
     );
     const grammarDone = Boolean(
@@ -521,12 +526,14 @@ export default function RoutinePage() {
     setReadingPassage(nextRoutine.readingPassage);
     setReadingAnswers(shuffleAnswerState(nextRoutine.readingPassage.questions));
     setReadingChecked(createCheckedState(nextRoutine.readingPassage.questions));
+    setReadingQuestionIndex(0);
     setWritingPrompt(nextRoutine.writingPrompt);
     setWritingText("");
     setListeningLesson(nextRoutine.listeningLesson);
     setListeningAnswers(shuffleAnswerState(nextRoutine.listeningLesson.questions));
     setListeningChecked(createCheckedState(nextRoutine.listeningLesson.questions));
     setListeningPlayed(false);
+    setListeningQuestionIndex(0);
     setGrammarDrills(nextRoutine.grammarDrills);
     setGrammarAnswers(shuffleAnswerState(nextRoutine.grammarDrills));
     setGrammarChecked(createCheckedState(nextRoutine.grammarDrills));
@@ -536,6 +543,38 @@ export default function RoutinePage() {
     setSpeakingRunning(false);
     setSpeakingDone(false);
     saveRoutineSnapshot(getRoutineSnapshot(nextRoutine));
+  };
+
+  const changeReadingPassage = () => {
+    if (!readingPassage || !writingPrompt || !listeningLesson || !speakingPrompt) return;
+
+    const nextReadingPassage = getRoutineReadingPassage(readingPassage.id);
+    setReadingPassage(nextReadingPassage);
+    setReadingAnswers(shuffleAnswerState(nextReadingPassage.questions));
+    setReadingChecked(createCheckedState(nextReadingPassage.questions));
+    setReadingQuestionIndex(0);
+    saveRoutineSnapshot({
+      readingId: nextReadingPassage.id,
+      writingId: writingPrompt.id,
+      listeningId: listeningLesson.id,
+      speakingId: speakingPrompt.id,
+      grammarIds: grammarDrills.map((drill) => drill.id),
+    });
+  };
+
+  const advanceReadingQuestion = () => {
+    if (!readingPassage || !currentReadingQuestion || !currentReadingAnswer.trim()) return;
+
+    if (currentReadingChecked && isLastReadingQuestion) {
+      goNext();
+      return;
+    }
+
+    setReadingChecked((current) => ({ ...current, [currentReadingQuestion.id]: true }));
+
+    if (!isLastReadingQuestion) {
+      setReadingQuestionIndex((current) => Math.min(current + 1, readingPassage.questions.length - 1));
+    }
   };
 
   const changeWritingPrompt = () => {
@@ -573,6 +612,21 @@ export default function RoutinePage() {
     utterance.pitch = 1;
     window.speechSynthesis.speak(utterance);
     setListeningPlayed(true);
+  };
+
+  const advanceListeningQuestion = () => {
+    if (!listeningLesson || !currentListeningQuestion || !currentListeningAnswer.trim() || !listeningPlayed) return;
+
+    if (currentListeningChecked && isLastListeningQuestion) {
+      goNext();
+      return;
+    }
+
+    setListeningChecked((current) => ({ ...current, [currentListeningQuestion.id]: true }));
+
+    if (!isLastListeningQuestion) {
+      setListeningQuestionIndex((current) => Math.min(current + 1, listeningLesson.questions.length - 1));
+    }
   };
 
   const startSpeaking = () => {
@@ -665,64 +719,145 @@ export default function RoutinePage() {
 
         {currentPhase.id === "reading" ? (
           <section className="space-y-6">
-            <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
-              <div className="flex items-center gap-3 mb-5">
-                <BookOpen className="text-sky-300" size={28} />
-                <div>
-                  <p className="text-sm uppercase tracking-[0.28em] text-sky-200/80">Reading</p>
-                  <h2 className="text-3xl font-bold mt-1">{readingPassage.title}</h2>
+            <div className="rounded-3xl p-8 sm:p-10 flex flex-col justify-between" style={cardStyle}>
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
+                  <div className="flex items-center gap-3">
+                    <Sparkles className="text-sky-300" size={22} />
+                    <h2 className="text-2xl font-bold">Datos de esta lectura</h2>
+                  </div>
+                  <button
+                    onClick={changeReadingPassage}
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm transition-all hover:opacity-95"
+                    style={primaryButton}
+                  >
+                    Nueva lectura
+                    <Shuffle size={16} />
+                  </button>
+                </div>
+                <div className="grid gap-3 md:grid-cols-3">
+                  <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
+                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Nivel</p>
+                    <p className="text-lg font-semibold text-sky-200">{readingPassage.level}</p>
+                  </div>
+                  <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
+                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Longitud</p>
+                    <p className="text-lg font-semibold text-zinc-100">{readingPassage.length === "short" ? "Corto" : "Largo"}</p>
+                  </div>
+                  <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
+                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Tema</p>
+                    <p className="text-lg font-semibold text-zinc-100">{readingPassage.topic}</p>
+                  </div>
                 </div>
               </div>
 
-              <div className="flex flex-wrap gap-3 mb-6">
-                <span className="px-4 py-2 rounded-full text-sm font-medium" style={{ background: "rgba(59,130,246,0.14)", color: "#bfdbfe" }}>
-                  {readingPassage.level}
-                </span>
-                <span className="px-4 py-2 rounded-full text-sm font-medium" style={{ background: "rgba(255,255,255,0.05)", color: "#e2e8f0" }}>
-                  {readingPassage.topic}
-                </span>
+              <p className="mt-5 text-sm text-zinc-500">
+                Palabra clave para vocabulario: <span className="text-sky-200 font-medium">{readingPassage.targetWord}</span>
+              </p>
+            </div>
+
+            <section className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(360px,0.78fr)] items-start">
+              <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
+                <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
+                  <div>
+                    <p className="text-xs uppercase tracking-[0.28em] text-zinc-500 mb-2">Lectura actual</p>
+                    <h2 className="text-3xl font-bold">{readingPassage.title}</h2>
+                  </div>
+                  <span className="px-4 py-2 rounded-full text-sm font-medium" style={{ background: "rgba(59,130,246,0.14)", color: "#bfdbfe" }}>
+                    {readingPassage.level} - {readingPassage.length === "short" ? "Corto" : "Largo"}
+                  </span>
+                </div>
+
+                <p className="text-zinc-300 leading-8 text-base whitespace-pre-line">{readingPassage.text}</p>
               </div>
 
-              <p className="text-zinc-300 leading-8 text-base sm:text-lg whitespace-pre-line">{readingPassage.text}</p>
-            </div>
+              {currentReadingQuestion ? (
+                <div className="rounded-3xl p-6 sm:p-7 lg:sticky lg:top-6" style={cardStyle}>
+                  <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+                    <div className="flex flex-wrap items-center gap-3">
+                      <span className="text-xs px-3 py-1.5 rounded-full font-medium" style={{ background: "rgba(59,130,246,0.14)", color: "#bfdbfe" }}>
+                        {currentReadingQuestion.kind === "main_idea" ? "Comprension global" : currentReadingQuestion.kind === "detail" ? "Detalle" : "Vocabulario"}
+                      </span>
+                      <span className="text-xs uppercase tracking-[0.18em] text-zinc-500">
+                        Pregunta {readingQuestionIndex + 1} de {readingPassage.questions.length}
+                      </span>
+                    </div>
+                  </div>
 
-            <div className="grid gap-4">
-              {readingPassage.questions.map((question) => (
-                <QuestionCard
-                  key={question.id}
-                  question={question}
-                  selected={readingAnswers[question.id] ?? ""}
-                  checked={readingChecked[question.id] ?? false}
-                  onSelect={(value) => setReadingAnswers((current) => ({ ...current, [question.id]: value }))}
-                  onCheck={() => setReadingChecked((current) => ({ ...current, [question.id]: true }))}
-                  onRetry={() => {
-                    setReadingAnswers((current) => ({ ...current, [question.id]: "" }));
-                    setReadingChecked((current) => ({ ...current, [question.id]: false }));
-                  }}
-                />
-              ))}
-            </div>
+                  <h3 className="text-xl font-semibold leading-snug mb-5">{currentReadingQuestion.prompt}</h3>
 
-            <div className="rounded-3xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4" style={cardStyle}>
-              <div>
-                <p className="text-sm text-zinc-400">
-                  Correct answers: <span className="text-sky-200 font-semibold">{readingScore}</span> of {readingPassage.questions.length}
-                </p>
-                <p className="text-sm text-zinc-500 mt-1">
-                  {completedPhases.reading
-                    ? "You're ready to move on to writing."
-                    : "Answer and check each question to complete reading."}
-                </p>
-              </div>
-              <button
-                onClick={goNext}
-                disabled={!completedPhases.reading}
-                className="px-6 py-3 rounded-full font-semibold text-sm transition-all hover:opacity-95 disabled:opacity-40"
-                style={primaryButton}
-              >
-                Next phase
-              </button>
-            </div>
+                  <div className="grid gap-3">
+                    {currentReadingQuestion.options.map((option, optionIndex) => {
+                      const selectedOption = currentReadingAnswer === option;
+                      const optionCorrect = currentReadingChecked && option === currentReadingQuestion.answer;
+                      const optionWrong = currentReadingChecked && selectedOption && !optionCorrect;
+
+                      return (
+                        <button
+                          key={option}
+                          type="button"
+                          onClick={() => setReadingAnswers((current) => ({ ...current, [currentReadingQuestion.id]: option }))}
+                          disabled={currentReadingChecked}
+                          className="w-full text-left rounded-2xl px-4 py-4 transition-all disabled:opacity-95"
+                          style={{
+                            background: optionCorrect
+                              ? "rgba(34,197,94,0.14)"
+                              : optionWrong
+                                ? "rgba(239,68,68,0.14)"
+                                : selectedOption
+                                  ? "rgba(59,130,246,0.14)"
+                                  : "rgba(255,255,255,0.04)",
+                            border: optionCorrect
+                              ? "1px solid rgba(34,197,94,0.45)"
+                              : optionWrong
+                                ? "1px solid rgba(239,68,68,0.45)"
+                                : selectedOption
+                                  ? "1px solid rgba(59,130,246,0.45)"
+                                  : "1px solid rgba(255,255,255,0.08)",
+                          }}
+                        >
+                          <span className="flex items-center gap-3">
+                            <span className="w-8 h-8 rounded-full flex items-center justify-center text-sm font-semibold shrink-0" style={{ background: "rgba(255,255,255,0.08)" }}>
+                              {String.fromCharCode(65 + optionIndex)}
+                            </span>
+                            <span className="text-sm sm:text-base">{option}</span>
+                            {currentReadingChecked && optionCorrect ? <CheckCircle2 className="ml-auto text-green-400 shrink-0" size={18} /> : null}
+                            {currentReadingChecked && optionWrong ? <XCircle className="ml-auto text-red-400 shrink-0" size={18} /> : null}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {currentReadingChecked ? (
+                    <div
+                      className="rounded-2xl p-4 mt-5"
+                      style={{
+                        background: currentReadingCorrect ? "rgba(34,197,94,0.10)" : "rgba(239,68,68,0.10)",
+                        border: `1px solid ${currentReadingCorrect ? "rgba(34,197,94,0.28)" : "rgba(239,68,68,0.28)"}`,
+                      }}
+                    >
+                      <div className="flex items-center gap-2 mb-2">
+                        {currentReadingCorrect ? <CheckCircle2 className="text-green-400" size={18} /> : <XCircle className="text-red-400" size={18} />}
+                        <span className="font-semibold" style={{ color: currentReadingCorrect ? "#86efac" : "#fca5a5" }}>
+                          {currentReadingCorrect ? "Correcto" : `Respuesta correcta: ${currentReadingQuestion.answer}`}
+                        </span>
+                      </div>
+                      <p className="text-sm text-zinc-400">{currentReadingQuestion.explanation}</p>
+                    </div>
+                  ) : null}
+
+                  <button
+                    onClick={advanceReadingQuestion}
+                    disabled={!currentReadingAnswer.trim() || (currentReadingChecked && !isLastReadingQuestion)}
+                    className="mt-5 w-full px-5 py-3 rounded-full font-semibold text-sm transition-all hover:opacity-95 disabled:opacity-40"
+                    style={primaryButton}
+                  >
+                    {currentReadingChecked && isLastReadingQuestion ? "Siguiente fase" : isLastReadingQuestion ? "Terminar" : "Siguiente"}
+                  </button>
+                </div>
+              ) : null}
+            </section>
           </section>
         ) : null}
 
@@ -768,107 +903,153 @@ export default function RoutinePage() {
 
         {currentPhase.id === "listening" ? (
           <section className="space-y-6">
-            <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
-                <div className="flex items-center gap-3 mb-5">
-                <Headphones className="text-sky-300" size={28} />
-                <div>
-                  <p className="text-sm uppercase tracking-[0.28em] text-sky-200/80">Listening</p>
-                  <h2 className="text-3xl font-bold mt-1">Text, audio, and questions</h2>
-                </div>
-              </div>
-
-              <p className="text-zinc-400 max-w-3xl">
-                Listen to the random text in English, then answer the questions.
-              </p>
-            </div>
-
-            <div className="grid gap-6 lg:grid-cols-[1fr_0.9fr]">
-              <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
-                <div className="flex flex-wrap gap-3 items-center justify-between mb-5">
-                  <div>
-                    <p className="text-xs uppercase tracking-[0.28em] text-zinc-500 mb-2">Texto aleatorio</p>
-                    <h3 className="text-3xl font-bold">{listeningLesson.title}</h3>
+            <div className="rounded-3xl p-8 sm:p-10 flex flex-col justify-between" style={cardStyle}>
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
+                  <div className="flex items-center gap-3">
+                    <Headphones className="text-sky-300" size={22} />
+                    <h2 className="text-2xl font-bold">Datos del audio</h2>
                   </div>
                   <button
                     onClick={() => speakListeningText(listeningLesson.text)}
-                    className="inline-flex items-center gap-2 px-5 py-3 rounded-full font-semibold text-sm transition-all hover:opacity-95"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm transition-all hover:opacity-95"
                     style={primaryButton}
                   >
                     Play audio
                     <Send size={16} />
                   </button>
                 </div>
-
-                <div className="grid gap-3 sm:grid-cols-3 mb-6">
-                  <div className="rounded-2xl p-4" style={{ background: "rgba(255,255,255,0.04)" }}>
-                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Level</p>
+                <div className="grid gap-3 md:grid-cols-3">
+                  <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
+                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Nivel</p>
                     <p className="text-lg font-semibold text-sky-200">{listeningLesson.level}</p>
                   </div>
-                  <div className="rounded-2xl p-4" style={{ background: "rgba(255,255,255,0.04)" }}>
-                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Topic</p>
+                  <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
+                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Tema</p>
                     <p className="text-lg font-semibold text-zinc-100">{listeningLesson.topic}</p>
                   </div>
-                  <div className="rounded-2xl p-4" style={{ background: "rgba(255,255,255,0.04)" }}>
-                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Questions</p>
+                  <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
+                    <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Preguntas</p>
                     <p className="text-lg font-semibold text-zinc-100">{listeningLesson.questions.length}</p>
                   </div>
                 </div>
-
-                <p className="text-zinc-300 leading-8 whitespace-pre-line">{listeningLesson.text}</p>
               </div>
 
+              <p className="mt-5 text-sm text-zinc-500">
+                Audio reproducido:{" "}
+                <span className={listeningPlayed ? "text-green-400 font-semibold" : "text-sky-300 font-semibold"}>
+                  {listeningPlayed ? "sí" : "pendiente"}
+                </span>
+              </p>
+            </div>
+
+            <section className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(360px,0.78fr)] items-start">
               <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
-                <div className="flex items-center gap-3 mb-4">
-                  <Clock3 className="text-amber-300" size={22} />
-                  <h3 className="text-2xl font-bold">Questions</h3>
+                <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
+                  <div>
+                    <p className="text-xs uppercase tracking-[0.28em] text-zinc-500 mb-2">Escucha actual</p>
+                    <h3 className="text-3xl font-bold">{listeningLesson.title}</h3>
+                  </div>
+                  <span className="px-4 py-2 rounded-full text-sm font-medium" style={{ background: "rgba(59,130,246,0.14)", color: "#bfdbfe" }}>
+                    {listeningLesson.level}
+                  </span>
                 </div>
 
-                <div className="grid gap-3">
-                  {listeningLesson.questions.map((question) => (
-                    <QuestionCard
-                      key={question.id}
-                      question={question}
-                      selected={listeningAnswers[question.id] ?? ""}
-                      checked={listeningChecked[question.id] ?? false}
-                      onSelect={(value) => setListeningAnswers((current) => ({ ...current, [question.id]: value }))}
-                      onCheck={() => setListeningChecked((current) => ({ ...current, [question.id]: true }))}
-                      onRetry={() => {
-                        setListeningAnswers((current) => ({ ...current, [question.id]: "" }));
-                        setListeningChecked((current) => ({ ...current, [question.id]: false }));
+                <p className="text-sm text-zinc-500">
+                  Estado:{" "}
+                  <span className={listeningPlayed ? "text-green-400 font-semibold" : "text-sky-300 font-semibold"}>
+                    {listeningPlayed ? "audio reproducido" : "pendiente"}
+                  </span>
+                </p>
+              </div>
+
+              {currentListeningQuestion ? (
+                <div className="rounded-3xl p-6 sm:p-7 lg:sticky lg:top-6" style={cardStyle}>
+                  <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+                    <div className="flex flex-wrap items-center gap-3">
+                      <span className="text-xs px-3 py-1.5 rounded-full font-medium" style={{ background: "rgba(59,130,246,0.14)", color: "#bfdbfe" }}>
+                        Listening
+                      </span>
+                      <span className="text-xs uppercase tracking-[0.18em] text-zinc-500">
+                        Pregunta {listeningQuestionIndex + 1} de {listeningLesson.questions.length}
+                      </span>
+                    </div>
+                  </div>
+
+                  <h3 className="text-xl font-semibold leading-snug mb-5">{currentListeningQuestion.prompt}</h3>
+
+                  <div className="grid gap-3">
+                    {currentListeningQuestion.options.map((option, optionIndex) => {
+                      const selectedOption = currentListeningAnswer === option;
+                      const optionCorrect = currentListeningChecked && option === currentListeningQuestion.answer;
+                      const optionWrong = currentListeningChecked && selectedOption && !optionCorrect;
+
+                      return (
+                        <button
+                          key={option}
+                          type="button"
+                          onClick={() => setListeningAnswers((current) => ({ ...current, [currentListeningQuestion.id]: option }))}
+                          disabled={!listeningPlayed || currentListeningChecked}
+                          className="w-full text-left rounded-2xl px-4 py-4 transition-all disabled:opacity-60"
+                          style={{
+                            background: optionCorrect
+                              ? "rgba(34,197,94,0.14)"
+                              : optionWrong
+                                ? "rgba(239,68,68,0.14)"
+                                : selectedOption
+                                  ? "rgba(59,130,246,0.14)"
+                                  : "rgba(255,255,255,0.04)",
+                            border: optionCorrect
+                              ? "1px solid rgba(34,197,94,0.45)"
+                              : optionWrong
+                                ? "1px solid rgba(239,68,68,0.45)"
+                                : selectedOption
+                                  ? "1px solid rgba(59,130,246,0.45)"
+                                  : "1px solid rgba(255,255,255,0.08)",
+                          }}
+                        >
+                          <span className="flex items-center gap-3">
+                            <span className="w-8 h-8 rounded-full flex items-center justify-center text-sm font-semibold shrink-0" style={{ background: "rgba(255,255,255,0.08)" }}>
+                              {String.fromCharCode(65 + optionIndex)}
+                            </span>
+                            <span className="text-sm sm:text-base">{option}</span>
+                            {currentListeningChecked && optionCorrect ? <CheckCircle2 className="ml-auto text-green-400 shrink-0" size={18} /> : null}
+                            {currentListeningChecked && optionWrong ? <XCircle className="ml-auto text-red-400 shrink-0" size={18} /> : null}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {currentListeningChecked ? (
+                    <div
+                      className="rounded-2xl p-4 mt-5"
+                      style={{
+                        background: currentListeningCorrect ? "rgba(34,197,94,0.10)" : "rgba(239,68,68,0.10)",
+                        border: `1px solid ${currentListeningCorrect ? "rgba(34,197,94,0.28)" : "rgba(239,68,68,0.28)"}`,
                       }}
-                    />
-                  ))}
-                </div>
+                    >
+                      <div className="flex items-center gap-2 mb-2">
+                        {currentListeningCorrect ? <CheckCircle2 className="text-green-400" size={18} /> : <XCircle className="text-red-400" size={18} />}
+                        <span className="font-semibold" style={{ color: currentListeningCorrect ? "#86efac" : "#fca5a5" }}>
+                          {currentListeningCorrect ? "Correcto" : `Respuesta correcta: ${currentListeningQuestion.answer}`}
+                        </span>
+                      </div>
+                      <p className="text-sm text-zinc-400">{currentListeningQuestion.explanation}</p>
+                    </div>
+                  ) : null}
 
-                <div className="mt-6 rounded-2xl p-4" style={{ background: "rgba(255,255,255,0.04)" }}>
-                  <p className="text-sm text-zinc-400">
-                    Correct answers: <span className="text-sky-200 font-semibold">{listeningScore}</span> of {listeningLesson.questions.length}
-                  </p>
-                  <p className="text-sm text-zinc-500 mt-1">
-                    {completedPhases.listening ? "You're ready to move on to grammar." : "Listen to the text and check every question."}
-                  </p>
+                  <button
+                    onClick={advanceListeningQuestion}
+                    disabled={!listeningPlayed || !currentListeningAnswer.trim() || (currentListeningChecked && !isLastListeningQuestion)}
+                    className="mt-5 w-full px-5 py-3 rounded-full font-semibold text-sm transition-all hover:opacity-95 disabled:opacity-40"
+                    style={primaryButton}
+                  >
+                    {currentListeningChecked && isLastListeningQuestion ? "Siguiente fase" : isLastListeningQuestion ? "Terminar" : "Siguiente"}
+                  </button>
                 </div>
-              </div>
-            </div>
-
-            <div className="rounded-3xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4" style={cardStyle}>
-              <div>
-                <p className="text-sm text-zinc-400">
-                  Audio played: <span className={listeningPlayed ? "text-green-400 font-semibold" : "text-sky-300 font-semibold"}>{listeningPlayed ? "yes" : "not yet"}</span>
-                </p>
-                <p className="text-sm text-zinc-500 mt-1">
-                  The audio uses the browser speech synthesis, and then you can answer.
-                </p>
-              </div>
-              <button
-                onClick={goNext}
-                disabled={!completedPhases.listening}
-                className="px-6 py-3 rounded-full font-semibold text-sm transition-all hover:opacity-95 disabled:opacity-40"
-                style={primaryButton}
-              >
-                Next phase
-              </button>
-            </div>
+              ) : null}
+            </section>
           </section>
         ) : null}
 

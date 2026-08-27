@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "db:seed": "node --env-file=.env prisma/seed.js",
+    "db:seed:reading": "node --env-file=.env prisma/seed-reading-vocabulary.js",
     "lint": "eslint"
   },
   "dependencies": {
