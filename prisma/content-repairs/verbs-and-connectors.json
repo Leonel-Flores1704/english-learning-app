@@ -1,0 +1,397 @@
+{
+  "verb": [
+    {
+      "base": "admonish",
+      "meaning": "amonestar, advertir con firmeza",
+      "phonetic": "/ədˈmɑnɪʃ/",
+      "examples": ["The teacher admonished the students for interrupting each other.", "She gently admonished her son to be more careful."]
+    },
+    {
+      "base": "amass",
+      "meaning": "acumular, reunir en gran cantidad",
+      "phonetic": "/əˈmæs/",
+      "examples": ["He amassed a large collection of old photographs.", "The team has amassed enough evidence to explain the problem."]
+    },
+    {
+      "base": "arouse",
+      "meaning": "despertar, provocar una emoción o reacción",
+      "phonetic": "/əˈraʊz/",
+      "examples": ["The strange noise aroused our curiosity.", "Her sudden departure has aroused suspicion."]
+    },
+    {
+      "base": "bet",
+      "meaning": "apostar",
+      "phonetic": "/bɛt/",
+      "examples": ["I bet you will enjoy this book.", "He bet five dollars that his team would win."]
+    },
+    {
+      "base": "blink",
+      "meaning": "parpadear",
+      "phonetic": "/blɪŋk/",
+      "examples": ["She blinked several times in the bright sunlight.", "Try to blink more often when you use a computer."]
+    },
+    {
+      "base": "blow",
+      "meaning": "soplar",
+      "phonetic": "/bloʊ/",
+      "examples": ["A strong wind blew through the open window.", "The children have blown all the candles out."]
+    },
+    {
+      "base": "cast",
+      "meaning": "lanzar; elegir a alguien para un papel",
+      "phonetic": "/kæst/",
+      "examples": ["He cast his fishing line into the lake.", "The director cast a local actor as the main character."]
+    },
+    {
+      "base": "cherish",
+      "meaning": "apreciar, valorar con cariño",
+      "phonetic": "/ˈtʃɛrɪʃ/",
+      "examples": ["I cherish the time I spend with my grandparents.", "She has cherished that letter for many years."]
+    },
+    {
+      "base": "churn",
+      "meaning": "batir, agitar con fuerza",
+      "phonetic": "/tʃɝn/",
+      "examples": ["They churned the cream until it became butter.", "The boat's engine churned the water behind us."]
+    },
+    {
+      "base": "condemn",
+      "meaning": "condenar, expresar una fuerte desaprobación",
+      "phonetic": "/kənˈdɛm/",
+      "examples": ["The mayor condemned the attack on the library.", "The judge condemned the prisoner to life in prison."]
+    },
+    {
+      "base": "crawl",
+      "meaning": "gatear, arrastrarse",
+      "phonetic": "/krɔl/",
+      "examples": ["The baby crawled across the living room.", "We had to crawl under the fence to retrieve the ball."]
+    },
+    {
+      "base": "criticize",
+      "meaning": "criticar",
+      "phonetic": "/ˈkrɪtɪsaɪz/",
+      "examples": ["She criticized the plan because it was too expensive.", "It is easier to criticize an idea than to improve it."]
+    },
+    {
+      "base": "devote",
+      "meaning": "dedicar tiempo, esfuerzo o recursos",
+      "phonetic": "/dɪˈvoʊt/",
+      "examples": ["I devote twenty minutes a day to practicing English.", "She devoted her career to helping children learn."]
+    },
+    {
+      "base": "discharge",
+      "meaning": "dar de alta; descargar; despedir de un puesto",
+      "phonetic": "/dɪsˈtʃɑrdʒ/",
+      "examples": ["The hospital discharged him after two days of observation.", "The factory must not discharge waste into the river."]
+    },
+    {
+      "base": "enhance",
+      "meaning": "mejorar, realzar",
+      "phonetic": "/ɪnˈhæns/",
+      "examples": ["Fresh herbs enhance the flavor of this soup.", "The new lighting has enhanced the appearance of the room."]
+    },
+    {
+      "base": "gnaw",
+      "meaning": "roer, carcomer",
+      "phonetic": "/nɔ/",
+      "examples": ["The puppy gnawed on the wooden chair leg.", "Doubts about the decision continued to gnaw at her."]
+    },
+    {
+      "base": "grant",
+      "meaning": "conceder, otorgar",
+      "phonetic": "/ɡrænt/",
+      "examples": ["The school granted her a scholarship.", "Only the administrator can grant access to this folder."]
+    },
+    {
+      "base": "hand",
+      "meaning": "entregar, pasar algo con la mano",
+      "phonetic": "/hænd/",
+      "examples": ["Could you hand me the blue notebook?", "She handed the keys to the receptionist."]
+    },
+    {
+      "base": "harangue",
+      "meaning": "arengar, sermonear de forma insistente o airada",
+      "phonetic": "/həˈræŋ/",
+      "examples": ["The manager harangued the staff about arriving late.", "He kept haranguing us instead of listening to our explanation."],
+      "sources": ["https://dictionary.cambridge.org/us/dictionary/english/harangue"]
+    },
+    {
+      "base": "loathe",
+      "meaning": "detestar, aborrecer",
+      "phonetic": "/loʊð/",
+      "examples": ["I loathe waiting in long lines.", "She has always loathed cruelty to animals."]
+    },
+    {
+      "base": "nag",
+      "meaning": "insistir de forma molesta, regañar continuamente",
+      "phonetic": "/næɡ/",
+      "examples": ["Please stop nagging me about the dishes.", "A small doubt nagged at him throughout the meeting."]
+    },
+    {
+      "base": "neglect",
+      "meaning": "descuidar; dejar de hacer algo necesario",
+      "phonetic": "/nɪˈɡlɛkt/",
+      "examples": ["Do not neglect your health when work gets busy.", "He neglected to mention that the office would be closed."]
+    },
+    {
+      "base": "nod",
+      "meaning": "asentir con la cabeza",
+      "phonetic": "/nɑd/",
+      "examples": ["She nodded to show that she understood.", "He nodded in agreement when I suggested a break."]
+    },
+    {
+      "base": "nourish",
+      "meaning": "nutrir, alimentar; favorecer el desarrollo",
+      "phonetic": "/ˈnɝɪʃ/",
+      "examples": ["Healthy meals nourish the body.", "Good teachers nourish their students' curiosity."],
+      "sources": ["https://dictionary.cambridge.org/us/pronunciation/english/nourish"]
+    },
+    {
+      "base": "overcome",
+      "meaning": "superar, vencer",
+      "phonetic": "/ˌoʊvɚˈkʌm/",
+      "examples": ["She overcame her fear of speaking in public.", "We have overcome several technical problems this week."],
+      "sources": ["https://dictionary.cambridge.org/us/dictionary/english/overcome"],
+      "notes": "Corregir type a IRREGULAR. Las formas existentes overcome / overcame / overcome son correctas."
+    },
+    {
+      "base": "persuade",
+      "meaning": "persuadir, convencer",
+      "phonetic": "/pɚˈsweɪd/",
+      "examples": ["We persuaded him to join our study group.", "She could not persuade me that the plan would work."]
+    },
+    {
+      "base": "praise",
+      "meaning": "elogiar, alabar",
+      "phonetic": "/preɪz/",
+      "examples": ["The teacher praised her for asking a thoughtful question.", "Customers have praised the team's quick response."]
+    },
+    {
+      "base": "reap",
+      "meaning": "cosechar; obtener frutos o beneficios",
+      "phonetic": "/riːp/",
+      "examples": ["The farmers reaped the wheat before the rain arrived.", "You will reap the benefits of practicing every day."]
+    },
+    {
+      "base": "rebuke",
+      "meaning": "reprender, censurar con firmeza",
+      "phonetic": "/rɪˈbjuːk/",
+      "examples": ["The coach rebuked the player for insulting the referee.", "She calmly rebuked him for sharing private information."]
+    },
+    {
+      "base": "relay",
+      "meaning": "transmitir un mensaje, retransmitir",
+      "phonetic": "/rɪˈleɪ/",
+      "examples": ["Please relay this message to the rest of the team.", "She relayed the instructions clearly over the radio."],
+      "sources": ["https://www.collinsdictionary.com/us/dictionary/english/relay", "https://dictionary.cambridge.org/us/dictionary/english/relay"],
+      "notes": "Se usa la pronunciación verbal estadounidense con acento final; también existe la variante /ˈriːleɪ/. Para transmitir, pasado y participio: relayed."
+    },
+    {
+      "base": "scold",
+      "meaning": "regañar, reprender",
+      "phonetic": "/skoʊld/",
+      "examples": ["His mother scolded him for leaving the door open.", "There is no need to scold her for an honest mistake."]
+    },
+    {
+      "base": "shout",
+      "meaning": "gritar, hablar a gritos",
+      "phonetic": "/ʃaʊt/",
+      "examples": ["She shouted for help when she saw the fire.", "You do not need to shout; I can hear you."]
+    },
+    {
+      "base": "sputter",
+      "meaning": "chisporrotear, funcionar a tirones; farfullar",
+      "phonetic": "/ˈspʌtɚ/",
+      "examples": ["The old engine sputtered and then stopped.", "He sputtered with anger when he heard the accusation."]
+    },
+    {
+      "base": "stand",
+      "meaning": "estar de pie, ponerse de pie",
+      "phonetic": "/stænd/",
+      "examples": ["We stood outside the station for ten minutes.", "She has stood by the window since the bus arrived."]
+    },
+    {
+      "base": "study",
+      "meaning": "estudiar",
+      "phonetic": "/ˈstʌdi/",
+      "examples": ["I study English for half an hour every evening.", "She studied the instructions before assembling the desk."]
+    },
+    {
+      "base": "sweep",
+      "meaning": "barrer; arrasar",
+      "phonetic": "/swiːp/",
+      "examples": ["He swept the kitchen floor after dinner.", "Strong winds have swept across the coast all morning."]
+    },
+    {
+      "base": "tie",
+      "meaning": "atar; empatar",
+      "phonetic": "/taɪ/",
+      "examples": ["She tied a ribbon around the gift.", "The two teams tied in the final game of the season."]
+    },
+    {
+      "base": "tour",
+      "meaning": "recorrer, visitar; hacer una gira",
+      "phonetic": "/tʊr/",
+      "examples": ["We toured the museum with a local guide.", "The band will tour the United States next summer."],
+      "sources": ["https://dictionary.cambridge.org/pronunciation/english/tour"]
+    },
+    {
+      "base": "urge",
+      "meaning": "instar, exhortar, recomendar con insistencia",
+      "phonetic": "/ɝdʒ/",
+      "examples": ["Her friends urged her to apply for the scholarship.", "The guide urged everyone to stay on the marked path."]
+    },
+    {
+      "base": "visualize",
+      "meaning": "visualizar, imaginar mentalmente",
+      "phonetic": "/ˈvɪʒuəlaɪz/",
+      "examples": ["Try to visualize the room before you move the furniture.", "She visualized herself giving a confident presentation."]
+    },
+    {
+      "base": "wink",
+      "meaning": "guiñar un ojo",
+      "phonetic": "/wɪŋk/",
+      "examples": ["He winked at me to show that he was joking.", "She smiled and winked before revealing the surprise."]
+    },
+    {
+      "base": "wound",
+      "meaning": "herir, lastimar física o emocionalmente",
+      "phonetic": "/wuːnd/",
+      "examples": ["A piece of broken glass wounded his hand.", "Her unfair comments wounded his pride."],
+      "sources": ["https://dictionary.cambridge.org/us/pronunciation/english/wound", "https://www.merriam-webster.com/dictionary/wound"],
+      "notes": "Verbo regular herir: wound / wounded / wounded. No confundir con wound /waʊnd/, pasado y participio de wind."
+    },
+    {
+      "base": "accrue",
+      "meaning": "acumularse, devengarse",
+      "phonetic": "/əˈkruː/",
+      "examples": ["Interest accrues on the balance each month.", "She has accrued ten days of paid leave this year."]
+    },
+    {
+      "base": "encompass",
+      "meaning": "abarcar, incluir",
+      "phonetic": "/ɪnˈkʌmpəs/",
+      "examples": ["The course encompasses reading, writing, and conversation.", "The original plan encompassed three different projects."],
+      "sources": ["https://www.collinsdictionary.com/us/dictionary/english/encompass"],
+      "notes": "Entrada canónica; incorporar aquí los ejemplos útiles de encompasses al fusionar esa forma conjugada."
+    },
+    {
+      "base": "usher",
+      "meaning": "acompañar o guiar a alguien hacia un lugar",
+      "phonetic": "/ˈʌʃɚ/",
+      "examples": ["The receptionist ushered us into the meeting room.", "A volunteer ushered the guests to their seats."]
+    },
+    {
+      "base": "encompasses",
+      "meaning": "abarca, incluye; tercera persona singular de encompass",
+      "phonetic": "/ɪnˈkʌmpəsɪz/",
+      "examples": ["Her new role encompasses training and customer support.", "The park encompasses a lake and several walking trails."],
+      "sources": ["https://www.collinsdictionary.com/us/dictionary/english/encompass"],
+      "notes": "Forma conjugada, no infinitivo. Fusionar hacia encompass y conservar estos ejemplos como práctica de tercera persona; usar /ɪnˈkʌmpəs/ en la entrada canónica."
+    }
+  ],
+  "phrasalVerb": [
+    {
+      "verb": "call out",
+      "meaning": "llamar o decir en voz alta; denunciar públicamente",
+      "phonetic": "/kɔl ˈaʊt/"
+    },
+    {
+      "verb": "suck it up",
+      "meaning": "aguantarse, aceptar algo difícil sin quejarse",
+      "phonetic": "/sʌk ɪt ˈʌp/",
+      "notes": "Expresión informal; puede resultar brusca si se dice directamente a otra persona."
+    },
+    {
+      "verb": "take control",
+      "meaning": "tomar el control",
+      "phonetic": "/teɪk kənˈtroʊl/",
+      "notes": "Locución verbal; delante de un complemento se usa take control of."
+    },
+    {
+      "verb": "make up",
+      "meaning": "inventar; reconciliarse; compensar con make up for",
+      "phonetic": "/meɪk ˈʌp/",
+      "notes": "Inventar: separable (make it up). Reconciliarse: intransitivo (They made up). Compensar: make up for something."
+    },
+    {
+      "verb": "go up",
+      "meaning": "subir, aumentar",
+      "phonetic": "/ɡoʊ ˈʌp/",
+      "notes": "Entrada canónica para went up. Ejemplos conjugados: The price went up last month. Rent has gone up again."
+    },
+    {
+      "verb": "pay off",
+      "meaning": "dar resultado; terminar de pagar una deuda",
+      "phonetic": "/peɪ ˈɔf/",
+      "notes": "Dar resultado es intransitivo; pagar una deuda es transitivo separable (pay it off)."
+    },
+    {
+      "verb": "drop into",
+      "meaning": "pasar brevemente por un lugar, hacer una visita informal",
+      "phonetic": "/drɑp ˈɪntuː/"
+    },
+    {
+      "verb": "go by",
+      "meaning": "pasar el tiempo; guiarse por, basarse en",
+      "phonetic": "/ɡoʊ ˈbaɪ/",
+      "notes": "Entrada canónica para went by. Pasar el tiempo es intransitivo; guiarse por lleva complemento. Ejemplos conjugados: Two hours went by before she called. We went by the instructions in the manual."
+    },
+    {
+      "verb": "fed up",
+      "meaning": "harto, cansado de una situación",
+      "phonetic": "/fɛd ˈʌp/",
+      "sources": ["https://dictionary.cambridge.org/us/dictionary/english/fed-up"],
+      "notes": "Expresión adjetiva usada normalmente como be fed up with something; no es por sí sola un infinitivo verbal."
+    },
+    {
+      "verb": "went up",
+      "meaning": "subió, aumentó; pasado de go up",
+      "phonetic": "/wɛnt ˈʌp/",
+      "notes": "Fusionar hacia go up conservando el ejemplo existente en pasado; usar /ɡoʊ ˈʌp/ en la entrada canónica. Ejemplo adicional: Our electricity bill went up in July."
+    },
+    {
+      "verb": "went by",
+      "meaning": "pasó el tiempo; pasado de go by",
+      "phonetic": "/wɛnt ˈbaɪ/",
+      "notes": "Fusionar hacia go by conservando el ejemplo existente en pasado; usar /ɡoʊ ˈbaɪ/ en la entrada canónica. Ejemplo adicional: A whole week went by without any news."
+    }
+  ],
+  "connector": [
+    {
+      "word": "whereas",
+      "meaning": "mientras que, en cambio; expresa contraste",
+      "phonetic": "/wɛrˈæz/"
+    },
+    {
+      "word": "inasmuch as",
+      "meaning": "en la medida en que; puesto que, ya que",
+      "phonetic": "/ɪnəzˈmʌtʃ əz/",
+      "sources": ["https://dictionary.cambridge.org/pronunciation/english/inasmuch-as", "https://dictionary.cambridge.org/us/dictionary/english/inasmuch-as"],
+      "notes": "Conjunción formal que puede expresar alcance limitado o causa."
+    },
+    {
+      "word": "whether",
+      "meaning": "si; ya sea que; introduce duda o alternativas",
+      "phonetic": "/ˈwɛðɚ/"
+    },
+    {
+      "word": "unlike",
+      "meaning": "a diferencia de",
+      "phonetic": "/ʌnˈlaɪk/",
+      "notes": "En este sentido es una preposición seguida de un sustantivo, pronombre o gerundio."
+    },
+    {
+      "word": "regardless",
+      "meaning": "de todos modos; con of: sin importar, independientemente de",
+      "phonetic": "/rɪˈɡɑrdləs/",
+      "notes": "Se usa regardless of delante del elemento que no se toma en cuenta."
+    },
+    {
+      "word": "regarding",
+      "meaning": "con respecto a, acerca de",
+      "phonetic": "/rɪˈɡɑrdɪŋ/",
+      "notes": "En este uso es una preposición temática."
+    }
+  ]
+}

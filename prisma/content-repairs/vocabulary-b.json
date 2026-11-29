@@ -1,0 +1,715 @@
+[
+  {
+    "word": "liking",
+    "type": "NOUN",
+    "meaning": "gusto, agrado",
+    "example": "She developed a liking for classical music.",
+    "phonetic": "/ˈlaɪkɪŋ/"
+  },
+  {
+    "word": "maids",
+    "type": "NOUN",
+    "meaning": "criadas, empleadas domesticas",
+    "example": "The maids finished cleaning the rooms before noon.",
+    "phonetic": "/meɪdz/",
+    "notes": "Plural de maid."
+  },
+  {
+    "word": "hatred",
+    "type": "NOUN",
+    "meaning": "odio",
+    "example": "His hatred of violence inspired him to work for peace.",
+    "phonetic": "/ˈheɪtrɪd/"
+  },
+  {
+    "word": "widow",
+    "type": "NOUN",
+    "meaning": "viuda",
+    "example": "The widow kept a photograph of her late husband on her desk.",
+    "phonetic": "/ˈwɪdoʊ/"
+  },
+  {
+    "word": "concern",
+    "type": "NOUN",
+    "meaning": "preocupacion",
+    "example": "The rising cost of food is a serious concern for many families.",
+    "phonetic": "/kənˈsɝn/"
+  },
+  {
+    "word": "agravios",
+    "type": "NOUN",
+    "meaning": "grievances, agravios",
+    "correctedWord": "grievances",
+    "correctedMeaning": "agravios, quejas",
+    "example": "The workers presented their grievances to the manager.",
+    "phonetic": "/ˈɡrivənsɪz/",
+    "notes": "Registro invertido: grievances es el término inglés explícito en meaning."
+  },
+  {
+    "word": "manera",
+    "type": "NOUN",
+    "meaning": "manner, way",
+    "correctedWord": "manner",
+    "correctedMeaning": "manera, modo",
+    "example": "She answered every question in a polite manner.",
+    "phonetic": "/ˈmænɚ/",
+    "notes": "Registro invertido: manner y way expresan el mismo sentido básico de manera; se conserva manner, la primera traducción."
+  },
+  {
+    "word": "corredor",
+    "type": "NOUN",
+    "meaning": "corridor, runner",
+    "example": null,
+    "phonetic": null,
+    "needsReview": true,
+    "notes": "Registro invertido y ambiguo: corridor = pasillo/corredor; runner = corredor que corre. No elegir un sentido sin contexto."
+  },
+  {
+    "word": "empleados",
+    "type": "NOUN",
+    "meaning": "employees",
+    "correctedWord": "employees",
+    "correctedMeaning": "empleados",
+    "example": "The company gives its employees two weeks of paid vacation.",
+    "phonetic": "/ɪmˈplɔɪiz/",
+    "notes": "Registro invertido con traducción explícita."
+  },
+  {
+    "word": "exterior",
+    "type": "NOUN",
+    "meaning": "outside, exterior",
+    "correctedMeaning": "exterior, parte exterior",
+    "example": "The exterior of the building is covered in red brick.",
+    "phonetic": "/ɪkˈstɪriɚ/",
+    "sources": [
+      "https://dictionary.cambridge.org/us/dictionary/english/exterior"
+    ],
+    "notes": "Exterior ya es un sustantivo inglés válido; se normaliza solamente el significado a español."
+  },
+  {
+    "word": "alegria",
+    "type": "NOUN",
+    "meaning": "joy",
+    "correctedWord": "joy",
+    "correctedMeaning": "alegría",
+    "example": "She felt a rush of joy when she saw her family again.",
+    "phonetic": "/dʒɔɪ/",
+    "notes": "Registro invertido con traducción explícita."
+  },
+  {
+    "word": "carta constitutiva",
+    "type": "NOUN",
+    "meaning": "charter",
+    "correctedWord": "charter",
+    "correctedMeaning": "carta constitutiva",
+    "example": "The organization's charter sets out its purpose and basic rules.",
+    "phonetic": "/ˈtʃɑrtɚ/",
+    "notes": "Registro invertido con traducción explícita; ejemplo de uso léxico, no asesoría legal."
+  },
+  {
+    "word": "salon",
+    "type": "NOUN",
+    "meaning": "hall, salon",
+    "example": null,
+    "phonetic": null,
+    "needsReview": true,
+    "notes": "La palabra podría ser salón invertido hacia hall o el inglés salon. Hall = salón/vestíbulo; salon suele ser salón de belleza o reunión cultural. Falta contexto para elegir."
+  },
+  {
+    "word": "corona",
+    "type": "NOUN",
+    "meaning": "crown",
+    "correctedWord": "crown",
+    "correctedMeaning": "corona",
+    "example": "The king wore a golden crown during the ceremony.",
+    "phonetic": "/kraʊn/",
+    "notes": "Aunque corona también existe en inglés con otros sentidos, el meaning explícito crown determina la corrección."
+  },
+  {
+    "word": "pulmones",
+    "type": "NOUN",
+    "meaning": "lungs",
+    "correctedWord": "lungs",
+    "correctedMeaning": "pulmones",
+    "example": "She filled her lungs with air before diving into the pool.",
+    "phonetic": "/lʌŋz/",
+    "notes": "Registro invertido con traducción explícita."
+  },
+  {
+    "word": "crisalida",
+    "type": "NOUN",
+    "meaning": "chrysalis",
+    "correctedWord": "chrysalis",
+    "correctedMeaning": "crisálida",
+    "example": "A butterfly emerged from the chrysalis this morning.",
+    "phonetic": "/ˈkrɪsəlɪs/",
+    "sources": [
+      "https://dictionary.cambridge.org/us/pronunciation/english/chrysalis",
+      "https://dictionary.cambridge.org/dictionary/english/chrysalis"
+    ],
+    "notes": "Registro invertido con traducción explícita."
+  },
+  {
+    "word": "ashamed",
+    "type": "ADJECTIVE",
+    "meaning": "avergonzado",
+    "example": "He felt ashamed of lying to his best friend.",
+    "phonetic": "/əˈʃeɪmd/"
+  },
+  {
+    "word": "deepest",
+    "type": "ADJECTIVE",
+    "meaning": "mas profundo",
+    "example": "We measured the deepest part of the lake.",
+    "phonetic": "/ˈdipɪst/",
+    "notes": "Superlativo de deep."
+  },
+  {
+    "word": "dreadful",
+    "type": "ADJECTIVE",
+    "meaning": "terrible, espantoso",
+    "example": "The dreadful weather forced us to cancel our picnic.",
+    "phonetic": "/ˈdrɛdfəl/"
+  },
+  {
+    "word": "feeble",
+    "type": "ADJECTIVE",
+    "meaning": "debil",
+    "example": "The injured bird made a feeble attempt to fly.",
+    "phonetic": "/ˈfibəl/"
+  },
+  {
+    "word": "heavy",
+    "type": "ADJECTIVE",
+    "meaning": "pesado",
+    "example": "This suitcase is too heavy for me to lift.",
+    "phonetic": "/ˈhɛvi/"
+  },
+  {
+    "word": "lavish",
+    "type": "ADJECTIVE",
+    "meaning": "lujoso, generoso",
+    "example": "They celebrated their anniversary with a lavish dinner.",
+    "phonetic": "/ˈlævɪʃ/"
+  },
+  {
+    "word": "lurid",
+    "type": "ADJECTIVE",
+    "meaning": "escabroso, chillon",
+    "example": "The article included lurid details of the crime.",
+    "phonetic": "/ˈlʊrɪd/",
+    "sources": [
+      "https://dictionary.cambridge.org/us/dictionary/english/lurid",
+      "https://dictionary.cambridge.org/pronunciation/english/lurid"
+    ]
+  },
+  {
+    "word": "mighty",
+    "type": "ADJECTIVE",
+    "meaning": "poderoso",
+    "example": "A mighty storm swept across the coast.",
+    "phonetic": "/ˈmaɪti/"
+  },
+  {
+    "word": "mightiest",
+    "type": "ADJECTIVE",
+    "meaning": "el mas poderoso",
+    "example": "In the legend, the mightiest warrior defended the village.",
+    "phonetic": "/ˈmaɪtiɪst/",
+    "notes": "Superlativo de mighty."
+  },
+  {
+    "word": "nauseated",
+    "type": "ADJECTIVE",
+    "meaning": "nauseado",
+    "example": "I felt nauseated after the long, winding bus ride.",
+    "phonetic": "/ˈnɔziˌeɪtɪd/",
+    "sources": [
+      "https://dictionary.cambridge.org/us/pronunciation/english/nauseated",
+      "https://dictionary.cambridge.org/us/dictionary/english/nauseated"
+    ]
+  },
+  {
+    "word": "perplexing",
+    "type": "ADJECTIVE",
+    "meaning": "desconcertante",
+    "example": "The detective faced a perplexing mystery with very few clues.",
+    "phonetic": "/pɚˈplɛksɪŋ/"
+  },
+  {
+    "word": "profitable",
+    "type": "ADJECTIVE",
+    "meaning": "rentable",
+    "example": "The bakery became profitable after its first year.",
+    "phonetic": "/ˈprɑfɪtəbəl/"
+  },
+  {
+    "word": "sagging",
+    "type": "ADJECTIVE",
+    "meaning": "hundido, caido",
+    "example": "The old sofa had sagging cushions.",
+    "phonetic": "/ˈsæɡɪŋ/"
+  },
+  {
+    "word": "several",
+    "type": "ADJECTIVE",
+    "meaning": "varios",
+    "example": "Several students stayed after class to ask questions.",
+    "phonetic": "/ˈsɛvərəl/",
+    "notes": "En gramática moderna se clasifica como determinante/cuantificador; la clasificación tradicional como adjetivo indefinido explica su sección actual."
+  },
+  {
+    "word": "shallow",
+    "type": "ADJECTIVE",
+    "meaning": "poco profundo, superficial",
+    "example": "The children played in the shallow end of the pool.",
+    "phonetic": "/ˈʃæloʊ/"
+  },
+  {
+    "word": "sharp",
+    "type": "ADJECTIVE",
+    "meaning": "afilado, agudo",
+    "example": "Be careful with that sharp knife.",
+    "phonetic": "/ʃɑrp/"
+  },
+  {
+    "word": "shipwrecked",
+    "type": "ADJECTIVE",
+    "meaning": "naufrago",
+    "example": "The shipwrecked sailors waited on the island for help.",
+    "phonetic": "/ˈʃɪpˌrɛkt/"
+  },
+  {
+    "word": "silly",
+    "type": "ADJECTIVE",
+    "meaning": "tonto",
+    "example": "We laughed at the silly joke.",
+    "phonetic": "/ˈsɪli/"
+  },
+  {
+    "word": "stricken",
+    "type": "ADJECTIVE",
+    "meaning": "afligido, golpeado",
+    "example": "The stricken family received support from their neighbors.",
+    "phonetic": "/ˈstrɪkən/"
+  },
+  {
+    "word": "thick",
+    "type": "ADJECTIVE",
+    "meaning": "grueso, espeso",
+    "example": "A thick layer of snow covered the road.",
+    "phonetic": "/θɪk/"
+  },
+  {
+    "word": "wild",
+    "type": "ADJECTIVE",
+    "meaning": "salvaje",
+    "example": "Wild horses roam freely across the valley.",
+    "phonetic": "/waɪld/"
+  },
+  {
+    "word": "eager",
+    "type": "ADJECTIVE",
+    "meaning": "ansioso, entusiasmado",
+    "example": "The children were eager to open their presents.",
+    "phonetic": "/ˈiɡɚ/"
+  },
+  {
+    "word": "futile",
+    "type": "ADJECTIVE",
+    "meaning": "futil, inutil",
+    "example": "It was futile to argue after the decision had been made.",
+    "phonetic": "/ˈfjutəl/",
+    "sources": [
+      "https://dictionary.cambridge.org/us/pronunciation/english/futile"
+    ]
+  },
+  {
+    "word": "proper",
+    "type": "ADJECTIVE",
+    "meaning": "adecuado, correcto",
+    "example": "You need the proper tools to repair this machine.",
+    "phonetic": "/ˈprɑpɚ/"
+  },
+  {
+    "word": "vague",
+    "type": "ADJECTIVE",
+    "meaning": "vago, impreciso",
+    "example": "His directions were too vague for us to find the house.",
+    "phonetic": "/veɪɡ/"
+  },
+  {
+    "word": "handicapped",
+    "type": "ADJECTIVE",
+    "meaning": "discapacitado",
+    "example": "The old brochure used the phrase 'handicapped visitors'; the new version says 'visitors with disabilities'.",
+    "phonetic": "/ˈhændikæpt/",
+    "sources": [
+      "https://www.oxfordlearnersdictionaries.com/us/definition/english/handicapped"
+    ],
+    "notes": "Conservar como vocabulario de reconocimiento. Oxford señala que es un término anticuado y generalmente considerado ofensivo; ejemplo metalingüístico contextualizado."
+  },
+  {
+    "word": "hollow",
+    "type": "ADJECTIVE",
+    "meaning": "hueco",
+    "example": "A small owl was living inside the hollow tree.",
+    "phonetic": "/ˈhɑloʊ/"
+  },
+  {
+    "word": "sandy",
+    "type": "ADJECTIVE",
+    "meaning": "arenoso",
+    "example": "We walked along a sandy beach at sunset.",
+    "phonetic": "/ˈsændi/"
+  },
+  {
+    "word": "dry",
+    "type": "ADJECTIVE",
+    "meaning": "seco",
+    "example": "The clothes are dry and ready to fold.",
+    "phonetic": "/draɪ/"
+  },
+  {
+    "word": "wet",
+    "type": "ADJECTIVE",
+    "meaning": "mojado",
+    "example": "My shoes are wet from walking in the rain.",
+    "phonetic": "/wɛt/"
+  },
+  {
+    "word": "courteous",
+    "type": "ADJECTIVE",
+    "meaning": "cortes",
+    "example": "The courteous receptionist welcomed every guest with a smile.",
+    "phonetic": "/ˈkɝtiəs/"
+  },
+  {
+    "word": "brief",
+    "type": "ADJECTIVE",
+    "meaning": "breve",
+    "example": "We had a brief conversation before the meeting.",
+    "phonetic": "/brif/"
+  },
+  {
+    "word": "barren",
+    "type": "ADJECTIVE",
+    "meaning": "esteril, arido",
+    "example": "Very few plants could survive in the barren soil.",
+    "phonetic": "/ˈbærən/"
+  },
+  {
+    "word": "uncanny",
+    "type": "ADJECTIVE",
+    "meaning": "extrano, inquietante",
+    "example": "The empty house had an uncanny silence.",
+    "phonetic": "/ʌnˈkæni/"
+  },
+  {
+    "word": "euforico",
+    "type": "ADJECTIVE",
+    "meaning": "euphoric",
+    "correctedWord": "euphoric",
+    "correctedMeaning": "eufórico",
+    "example": "The team felt euphoric after winning the championship.",
+    "phonetic": "/juˈfɔrɪk/",
+    "notes": "Registro invertido con traducción explícita."
+  },
+  {
+    "word": "grunon",
+    "type": "ADJECTIVE",
+    "meaning": "grumpy",
+    "correctedWord": "grumpy",
+    "correctedMeaning": "gruñón",
+    "example": "He gets grumpy when he has not had enough sleep.",
+    "phonetic": "/ˈɡrʌmpi/",
+    "notes": "Registro invertido con traducción explícita."
+  },
+  {
+    "word": "arguably",
+    "type": "ADVERB",
+    "meaning": "posiblemente, discutiblemente",
+    "example": "This is arguably her best novel so far.",
+    "phonetic": "/ˈɑrɡjuəbli/"
+  },
+  {
+    "word": "hereafter",
+    "type": "ADVERB",
+    "meaning": "de ahora en adelante, en el mas alla",
+    "example": "The organization will hereafter be known as the Community Arts Center.",
+    "phonetic": "/ˌhɪrˈæftɚ/",
+    "notes": "Ejemplo del sentido adverbial de ahora en adelante; the hereafter como sustantivo significa el más allá."
+  },
+  {
+    "word": "instead",
+    "type": "ADVERB",
+    "meaning": "en lugar de eso",
+    "example": "We were too tired to cook, so we ordered pizza instead.",
+    "phonetic": "/ɪnˈstɛd/"
+  },
+  {
+    "word": "moreover",
+    "type": "ADVERB",
+    "meaning": "ademas",
+    "example": "The apartment is spacious; moreover, it is close to the station.",
+    "phonetic": "/mɔrˈoʊvɚ/"
+  },
+  {
+    "word": "regardless",
+    "type": "ADVERB",
+    "meaning": "sin importar, de todos modos",
+    "example": "It was raining, but we continued our walk regardless.",
+    "phonetic": "/rɪˈɡɑrdləs/"
+  },
+  {
+    "word": "seldom",
+    "type": "ADVERB",
+    "meaning": "rara vez",
+    "example": "She seldom watches television during the week.",
+    "phonetic": "/ˈsɛldəm/"
+  },
+  {
+    "word": "surely",
+    "type": "ADVERB",
+    "meaning": "seguramente",
+    "example": "Surely the package will arrive before Friday.",
+    "phonetic": "/ˈʃʊrli/"
+  },
+  {
+    "word": "heedlessly",
+    "type": "ADVERB",
+    "meaning": "imprudentemente",
+    "example": "He stepped heedlessly into the street without checking for traffic.",
+    "phonetic": "/ˈhidləsli/"
+  },
+  {
+    "word": "naturally",
+    "type": "ADVERB",
+    "meaning": "naturalmente",
+    "example": "She smiled naturally when she saw her old friend.",
+    "phonetic": "/ˈnætʃərəli/"
+  },
+  {
+    "word": "savagely",
+    "type": "ADVERB",
+    "meaning": "ferozmente",
+    "example": "The wolves fought savagely over the food.",
+    "phonetic": "/ˈsævɪdʒli/"
+  },
+  {
+    "word": "arrangement",
+    "type": "NOUN",
+    "meaning": "arreglo, disposicion",
+    "example": "The arrangement of the chairs made it easy for everyone to see.",
+    "phonetic": "/əˈreɪndʒmənt/"
+  },
+  {
+    "word": "autumn",
+    "type": "NOUN",
+    "meaning": "otono",
+    "example": "The leaves turn red and gold in autumn.",
+    "phonetic": "/ˈɔtəm/"
+  },
+  {
+    "word": "fleck",
+    "type": "NOUN",
+    "meaning": "mota, mancha pequena",
+    "example": "There was a tiny fleck of paint on his glasses.",
+    "phonetic": "/flɛk/"
+  },
+  {
+    "word": "futility",
+    "type": "NOUN",
+    "meaning": "inutilidad",
+    "example": "The broken pump showed the futility of trying to drain the basement without proper equipment.",
+    "phonetic": "/fjuˈtɪləti/",
+    "sources": [
+      "https://dictionary.cambridge.org/pronunciation/english/futility"
+    ]
+  },
+  {
+    "word": "glance",
+    "type": "NOUN",
+    "meaning": "mirada rapida",
+    "example": "She took a quick glance at her watch.",
+    "phonetic": "/ɡlæns/"
+  },
+  {
+    "word": "hades",
+    "type": "NOUN",
+    "meaning": "infierno, hades",
+    "example": "The ancient story describes a journey into Hades.",
+    "phonetic": "/ˈheɪdiz/",
+    "sources": [
+      "https://dictionary.cambridge.org/us/dictionary/english/hades",
+      "https://dictionary.cambridge.org/pronunciation/english/hades"
+    ],
+    "notes": "Nombre propio; el ejemplo ilustra el lugar mitológico y evita equipararlo sin matiz con el infierno."
+  },
+  {
+    "word": "hummingbird",
+    "type": "NOUN",
+    "meaning": "colibri",
+    "example": "A hummingbird hovered beside the bright red flower.",
+    "phonetic": "/ˈhʌmɪŋˌbɝd/"
+  },
+  {
+    "word": "lath",
+    "type": "NOUN",
+    "meaning": "liston delgado",
+    "example": "The carpenter nailed a wooden lath to the wall frame.",
+    "phonetic": "/læθ/",
+    "sources": [
+      "https://dictionary.cambridge.org/us/dictionary/english/lath",
+      "https://dictionary.cambridge.org/us/pronunciation/english/lath"
+    ]
+  },
+  {
+    "word": "nerve",
+    "type": "NOUN",
+    "meaning": "nervio, valor",
+    "example": "She finally found the nerve to speak in front of the class.",
+    "phonetic": "/nɝv/"
+  },
+  {
+    "word": "nightgown",
+    "type": "NOUN",
+    "meaning": "camison",
+    "example": "She put on a warm nightgown before going to bed.",
+    "phonetic": "/ˈnaɪtɡaʊn/"
+  },
+  {
+    "word": "pleas",
+    "type": "NOUN",
+    "meaning": "ruegos, suplicas",
+    "example": "The children's pleas persuaded their parents to adopt the puppy.",
+    "phonetic": "/pliz/",
+    "notes": "Plural de plea."
+  },
+  {
+    "word": "sand",
+    "type": "NOUN",
+    "meaning": "arena",
+    "example": "The children built a castle out of wet sand.",
+    "phonetic": "/sænd/"
+  },
+  {
+    "word": "sidewalk",
+    "type": "NOUN",
+    "meaning": "acera",
+    "example": "We walked along the sidewalk to the bookstore.",
+    "phonetic": "/ˈsaɪdˌwɔk/"
+  },
+  {
+    "word": "whoops",
+    "type": "NOUN",
+    "meaning": "exclamacion de sorpresa o error",
+    "example": "Whoops! I sent the message to the wrong person.",
+    "phonetic": "/wʊps/",
+    "targetSection": "INTERJECTION",
+    "sources": [
+      "https://dictionary.cambridge.org/us/dictionary/english/whoops?topic=sounds-used-as-interjections",
+      "https://dictionary.cambridge.org/us/pronunciation/english/whoops"
+    ],
+    "notes": "Con el significado registrado es interjección/exclamación; NOUN sería otro sentido (plural de whoop), que no corresponde aquí."
+  },
+  {
+    "word": "wireless",
+    "type": "NOUN",
+    "meaning": "radio, comunicacion inalambrica",
+    "example": "Wireless has made it easier to connect devices without cables.",
+    "phonetic": "/ˈwaɪrləs/",
+    "notes": "Ejemplo del sustantivo que designa comunicación inalámbrica; el sentido radio suele ser británico y anticuado."
+  },
+  {
+    "word": "wives",
+    "type": "NOUN",
+    "meaning": "esposas",
+    "example": "The two brothers arrived with their wives.",
+    "phonetic": "/waɪvz/",
+    "notes": "Plural irregular de wife."
+  },
+  {
+    "word": "asleep",
+    "type": "ADJECTIVE",
+    "meaning": "dormido",
+    "example": "The baby was already asleep when we got home.",
+    "phonetic": "/əˈslip/"
+  },
+  {
+    "word": "half-witted",
+    "type": "ADJECTIVE",
+    "meaning": "tonto, corto de entendimiento",
+    "example": "It was a half-witted plan that nobody wanted to follow.",
+    "phonetic": "/ˌhæfˈwɪtɪd/",
+    "notes": "Adjetivo despectivo; el ejemplo califica un plan."
+  },
+  {
+    "word": "hasty",
+    "type": "ADJECTIVE",
+    "meaning": "apresurado",
+    "example": "Do not make a hasty decision before reading the details.",
+    "phonetic": "/ˈheɪsti/"
+  },
+  {
+    "word": "scattered",
+    "type": "ADJECTIVE",
+    "meaning": "disperso, esparcido",
+    "example": "Scattered papers covered the floor after the window blew open.",
+    "phonetic": "/ˈskætɚd/"
+  },
+  {
+    "word": "regarding",
+    "type": "ADVERB",
+    "meaning": "con respecto a",
+    "example": "I have a question regarding tomorrow's schedule.",
+    "phonetic": "/rɪˈɡɑrdɪŋ/",
+    "targetSection": "PREPOSITION",
+    "sources": [
+      "https://dictionary.cambridge.org/us/dictionary/english/regarding"
+    ],
+    "notes": "Es una preposición, no un adverbio. Coordinar con el registro regarding de conectores y conservar el significado y ejemplo."
+  },
+  {
+    "word": "relaying",
+    "type": "ADVERB",
+    "meaning": "retransmitiendo, pasando informacion",
+    "example": "The reporter is relaying the latest information to the studio.",
+    "phonetic": "/rɪˈleɪɪŋ/",
+    "targetSection": "VERB",
+    "sources": [
+      "https://dictionary.cambridge.org/us/dictionary/english/relaying",
+      "https://dictionary.cambridge.org/us/pronunciation/english/relay"
+    ],
+    "notes": "Participio presente/forma -ing de relay; no es adverbio. Si se normaliza la entrada verbal: relay, relayed, relayed; significado transmitir, retransmitir; fonética de la base /rɪˈleɪ/."
+  },
+  {
+    "word": "ought",
+    "type": "ADVERB",
+    "meaning": "deberia, deber",
+    "example": "You ought to check your answers before submitting the test.",
+    "phonetic": "/ɔt/",
+    "targetSection": "MODAL_VERB",
+    "sources": [
+      "https://dictionary.cambridge.org/us/dictionary/english/ought",
+      "https://dictionary.cambridge.org/us/dictionary/english/ought-to"
+    ],
+    "notes": "Modal/semimodal usado habitualmente como ought to + infinitivo; no es adverbio ni verbo regular con pasado inventado."
+  },
+  {
+    "word": "gnawing",
+    "type": "NOUN",
+    "meaning": "sensacion que carcome; roedura",
+    "example": "The constant gnawing of doubt kept her awake.",
+    "phonetic": "/ˈnɔɪŋ/",
+    "notes": "Uso nominal metafórico de la acción de carcomer; gnawing también puede ser participio/adjetivo en otros contextos."
+  },
+  {
+    "word": "seeking",
+    "type": "NOUN",
+    "meaning": "busqueda",
+    "example": "The seeking of knowledge is a lifelong pursuit.",
+    "phonetic": "/ˈsikɪŋ/",
+    "notes": "Uso nominal del gerundio de seek; no confundir con su uso participial en is seeking."
+  }
+]

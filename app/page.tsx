@@ -36,10 +36,6 @@ export default function Home() {
         <h1 className="text-5xl font-bold mb-4 max-w-2xl leading-tight">
           Aprende Inglés de Forma <span className="text-blue-400">Completa</span>
         </h1>
-        <p className="text-zinc-400 text-lg max-w-xl">
-          Una plataforma integral para aprender inglés desde el nivel A1 hasta C2. Gramática,
-          vocabulario, verbos, phrasal verbs, ejercicios y mucho más.
-        </p>
         <div className="flex flex-wrap gap-4 mt-8">
           <Link
             href="/routine"
@@ -151,7 +147,6 @@ export default function Home() {
         style={{ borderTop: "1px solid rgba(59,130,246,0.15)" }}
       >
         <h2 className="text-3xl font-bold mb-3">¿Listo para comenzar?</h2>
-        <p className="text-zinc-400 mb-8">Explora nuestro contenido y mejora tu inglés hoy mismo.</p>
         <div className="flex gap-4">
           <Link
             href="/level-test"
