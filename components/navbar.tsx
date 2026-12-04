@@ -21,7 +21,7 @@ const NAV_LINKS = [
   { href: "/level-test", label: "Test de Nivel" },
 ] as const;
 
-export function Navbar() {
+export function Navbar({ sectionColor = "59 130 246" }: { sectionColor?: string }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -53,7 +53,7 @@ export function Navbar() {
           <span className="text-white">English Learning</span>
         </Link>
 
-        <div className="hidden lg:flex items-center gap-2 text-sm text-zinc-300">
+        <div className="hidden xl:flex items-center gap-2 text-sm text-zinc-300">
           <motion.div
             className="flex items-center gap-2"
             variants={{ show: { transition: { staggerChildren: 0.06, delayChildren: 0.06 } } }}
@@ -71,6 +71,7 @@ export function Navbar() {
                 >
                   <Link
                     href={l.href}
+                    aria-current={isActive ? "page" : undefined}
                     className={cn(
                       "relative px-4 py-1.5 rounded-full transition-colors",
                       "hover:text-white nav-underline"
@@ -82,8 +83,8 @@ export function Navbar() {
                         layoutId="nav-active-pill"
                         className="absolute inset-0 rounded-full"
                         style={{
-                          background: "rgba(59,130,246,0.2)",
-                          border: "1px solid rgba(59,130,246,0.3)",
+                          background: `rgb(${sectionColor} / 20%)`,
+                          border: `1px solid rgb(${sectionColor} / 30%)`,
                         }}
                         transition={{ type: "spring", stiffness: 520, damping: 38 }}
                       />
@@ -99,7 +100,7 @@ export function Navbar() {
         </div>
 
         <button
-          className="lg:hidden text-zinc-200 hover:text-white transition-colors"
+          className="xl:hidden inline-flex size-11 shrink-0 items-center justify-center text-zinc-200 hover:text-white transition-colors"
           onClick={() => setMobileOpen((v) => !v)}
           aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
         >
@@ -113,7 +114,7 @@ export function Navbar() {
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0, transition: { duration: 0.22, ease: easeOutCubic } }}
             exit={{ opacity: 0, y: -10, transition: { duration: 0.16, ease: easeOutCubic } }}
-            className="lg:hidden px-6 sm:px-8 pb-4"
+            className="xl:hidden max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain px-4 sm:px-8 pb-4"
           >
             <div
               className="rounded-2xl p-3"
@@ -137,14 +138,15 @@ export function Navbar() {
                     >
                       <Link
                         href={l.href}
+                        aria-current={isActive ? "page" : undefined}
                         onClick={() => setMobileOpen(false)}
                         className={cn(
-                          "block px-4 py-2 rounded-xl text-sm transition-colors",
+                          "flex min-h-11 items-center px-3 py-2 rounded-xl text-sm transition-colors",
                           isActive ? "text-white" : "text-zinc-300 hover:text-white"
                         )}
                         style={
                           isActive
-                            ? { background: "rgba(59,130,246,0.18)", border: "1px solid rgba(59,130,246,0.26)" }
+                            ? { background: `rgb(${sectionColor} / 18%)`, border: `1px solid rgb(${sectionColor} / 26%)` }
                             : { background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)" }
                         }
                       >

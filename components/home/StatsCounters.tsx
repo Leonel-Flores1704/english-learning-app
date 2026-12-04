@@ -122,7 +122,7 @@ export function StatsCounters({ grammarTopics }: { grammarTopics: number }) {
             variants={{
               show: { transition: { staggerChildren: 0.08, delayChildren: 0.06 } },
             }}
-            className="grid grid-cols-2 lg:grid-cols-4 gap-4"
+            className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4"
           >
             {stats.map((s) => {
               const cardBody = (
@@ -146,7 +146,7 @@ export function StatsCounters({ grammarTopics }: { grammarTopics: number }) {
 
               if (!inView) {
                 return (
-                  <div key={s.key} className="rounded-2xl p-5" style={cardStyle}>
+                  <div key={s.key} className="rounded-2xl p-3 sm:p-5" style={cardStyle}>
                     {cardBody}
                   </div>
                 );
@@ -161,7 +161,7 @@ export function StatsCounters({ grammarTopics }: { grammarTopics: number }) {
                   }}
                   initial="hidden"
                   animate="show"
-                  className="rounded-2xl p-5"
+                  className="rounded-2xl p-3 sm:p-5"
                   style={cardStyle}
                 >
                   {cardBody}

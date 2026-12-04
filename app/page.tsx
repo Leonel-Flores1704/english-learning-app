@@ -9,34 +9,35 @@ import {
   ClipboardList,
   GraduationCap,
   BookMarked,
-  ScrollText,
   SpellCheck,
 } from "lucide-react";
 import { motion } from "framer-motion";
 import { StatsCounters } from "@/components/home/StatsCounters";
 import { GRAMMAR_TOPICS } from "@/lib/grammar/topics";
 import { easeOutCubic } from "@/lib/easing";
-import { InView } from "@/components/motion/InView";
+import { useRowEntrance } from "@/components/motion/useRowEntrance";
+import cardStyles from "./vocabulary/cards.module.css";
 import { cn } from "@/lib/utils";
 import { clearGlowVars, setGlowVars } from "@/lib/glow";
 
 export default function Home() {
+  const observeCard = useRowEntrance();
   const pathname = usePathname();
   return (
     <div>
       {/* Hero */}
       <motion.section
-        initial={{ opacity: 0, y: 14 }}
+        initial={false}
         animate={{ opacity: 1, y: 0, transition: { duration: 0.55, ease: easeOutCubic } }}
-        className="flex flex-col items-center justify-center text-center py-24 px-4"
+        className="flex flex-col items-center justify-center text-center py-12 sm:py-24 px-4"
       >
         <p className="text-blue-400 text-sm font-medium tracking-widest uppercase mb-4">
           Plataforma de Inglés
         </p>
-        <h1 className="text-5xl font-bold mb-4 max-w-2xl leading-tight">
+        <h1 className="text-3xl sm:text-5xl font-bold mb-4 max-w-2xl leading-tight">
           Aprende Inglés de Forma <span className="text-blue-400">Completa</span>
         </h1>
-        <div className="flex flex-wrap gap-4 mt-8">
+        <div className="flex flex-wrap justify-center gap-3 mt-6 sm:gap-4 sm:mt-8">
           <Link
             href="/routine"
             className="text-white px-6 py-3 rounded-full font-medium transition-all hover:opacity-90 hover:scale-[1.04] active:scale-[0.96] inline-block"
@@ -104,16 +105,10 @@ export default function Home() {
             title: "Test de Nivel",
             desc: "Descubre tu nivel de inglés",
           },
-          {
-            href: "/requirements",
-            icon: <ScrollText className="text-blue-400" size={22} />,
-            title: "Requerimientos",
-            desc: "Base de funcionalidades, contenido y gramática (A1–C2)",
-          },
         ].map((card) => {
           const selected = pathname === card.href;
           return (
-            <InView key={card.href} motionProps={{ layout: true }}>
+            <motion.article key={card.href} layout ref={observeCard} className={cardStyles.tile}>
             <Link
               href={card.href}
               className={cn("rounded-2xl p-6 block card-interactive", selected && "card-selected")}
@@ -137,7 +132,7 @@ export default function Home() {
               <h2 className="font-semibold text-lg mb-2">{card.title}</h2>
               <p className="text-zinc-400 text-sm leading-relaxed">{card.desc}</p>
             </Link>
-            </InView>
+            </motion.article>
         )})}
       </motion.section>
 
@@ -147,7 +142,7 @@ export default function Home() {
         style={{ borderTop: "1px solid rgba(59,130,246,0.15)" }}
       >
         <h2 className="text-3xl font-bold mb-3">¿Listo para comenzar?</h2>
-        <div className="flex gap-4">
+        <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
           <Link
             href="/level-test"
             className="text-white px-6 py-2.5 rounded-full font-medium transition-all hover:opacity-90 hover:scale-[1.04] active:scale-[0.96] inline-block"
