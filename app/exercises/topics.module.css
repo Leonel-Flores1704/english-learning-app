@@ -1,0 +1,37 @@
+﻿.stage {
+  display: grid;
+  gap: 1rem;
+  background-image: linear-gradient(90deg, #38bdf810 1px, transparent 1px), linear-gradient(#38bdf810 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  padding-block: 1rem;
+}
+.row {
+  min-width: 0;
+  overflow: clip;
+  mask-image: linear-gradient(90deg, transparent, black 5%, black 95%, transparent);
+}
+.track { display: flex; width: max-content; animation: slide 48s linear infinite; }
+.row:nth-child(2) .track { animation-direction: reverse; }
+.group { display: flex; gap: .85rem; padding-right: .85rem; }
+.card {
+  width: 10rem;
+  min-height: 5.25rem;
+  padding: .6rem;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .3rem;
+  text-align: center;
+  line-height: 1.25;
+  background: radial-gradient(ellipse at top, #123655, #09172c 80%);
+  border: 1px solid #38bdf842;
+  border-radius: .8rem;
+}
+.row:focus-visible .track { animation-play-state: paused; }
+@media (hover: hover) { .row:hover .track { animation-play-state: paused; } }
+@keyframes slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .row { overflow-x: auto; scrollbar-width: none; mask-image: none; }
+  .track { animation: none; }
+  .group[aria-hidden="true"] { display: none; }
+}

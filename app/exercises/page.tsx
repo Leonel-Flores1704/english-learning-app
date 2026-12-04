@@ -1,7 +1,8 @@
 "use client";
 
+import styles from "./topics.module.css";
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, CheckCircle2, RefreshCw, Shuffle, Sparkles, Trophy, XCircle } from "lucide-react";
+import { BookOpen, CheckCircle2, RefreshCw, Shuffle, Trophy, XCircle } from "lucide-react";
 
 import {
   createFreshDeck,
@@ -17,11 +18,6 @@ import {
 const STORAGE_KEY = "english-app.exercises.deck.v2";
 
 type Mode = "menu" | "active" | "finished";
-
-const pageBg = {
-  background:
-    "radial-gradient(1200px circle at 20% 0%, rgba(37,99,235,0.20), rgba(2,6,23,0.98) 52%, rgba(2,6,23,1) 100%)",
-};
 
 const cardStyle = {
   background: "linear-gradient(145deg, rgba(15,23,42,0.72) 0%, rgba(15,23,42,0.92) 100%)",
@@ -56,6 +52,37 @@ function loadDeckFromStorage() {
   } catch {
     return createFreshDeck();
   }
+}
+
+function TopicCarousel() {
+  const middle = Math.ceil(QUESTION_TYPE_DEFINITIONS.length / 2);
+  const rows = [QUESTION_TYPE_DEFINITIONS.slice(0, middle), QUESTION_TYPE_DEFINITIONS.slice(middle)];
+
+  return (
+    <section aria-labelledby="practice-topics" className="min-w-0 rounded-3xl p-5 sm:p-8" style={cardStyle}>
+      <h2 id="practice-topics" className="mb-5 text-center text-xl font-bold">
+        Tipos incluidos ? {QUESTION_TYPE_DEFINITIONS.length}
+      </h2>
+      <div className={styles.stage}>
+        {rows.map((topics, index) => (
+          <div key={index} className={styles.row} tabIndex={0} aria-label={index ? "Segunda fila de temas" : "Primera fila de temas"} role="group">
+            <div className={styles.track}>
+              {[false, true].map(copy => (
+                <ul key={String(copy)} aria-hidden={copy || undefined} className={styles.group}>
+                  {topics.map(topic => (
+                    <li key={topic.type} className={styles.card}>
+                      <span className="text-sm font-semibold text-sky-300">{topic.level}</span>
+                      <span>{topic.title}</span>
+                    </li>
+                  ))}
+                </ul>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
 }
 
 export default function ExercisesPage() {
@@ -175,15 +202,15 @@ export default function ExercisesPage() {
 
   if (!deckReady) {
     return (
-      <div className="min-h-screen text-white" style={pageBg}>
-        <div className="max-w-6xl mx-auto px-6 sm:px-10 py-10">
-          <div className="rounded-3xl p-10" style={cardStyle}>
+      <div className="min-h-screen text-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-10 py-10">
+          <div className="rounded-3xl p-5 sm:p-10" style={cardStyle}>
             <div className="flex items-center gap-3 mb-4">
               <Shuffle className="text-sky-300" size={22} />
               <p className="text-sm uppercase tracking-[0.28em] text-sky-200/80">Cargando banco</p>
             </div>
             <h1 className="text-4xl font-bold mb-3">Ejercicios prácticos</h1>
-            <p className="text-zinc-400">Preparando las 2,000 preguntas del banco y la rotación sin repeticiones.</p>
+            <p className="text-zinc-400">Preparando las {TOTAL_BANK_SIZE} preguntas del banco y la rotación sin repeticiones.</p>
           </div>
         </div>
       </div>
@@ -191,122 +218,37 @@ export default function ExercisesPage() {
   }
 
   return (
-    <div className="min-h-screen text-white" style={pageBg}>
-      <div className="max-w-6xl mx-auto px-6 sm:px-10 py-10">
+    <div className="min-h-screen text-white">
+      <div className="max-w-6xl mx-auto px-4 sm:px-10 py-10">
         {mode === "menu" ? (
-          <div className="space-y-8">
-            <section className="grid gap-6 lg:grid-cols-[1.3fr_0.7fr] items-stretch">
-              <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
-                <div className="flex items-center gap-3 mb-5">
-                  <BookOpen className="text-sky-300" size={26} />
-                  <span className="text-sm uppercase tracking-[0.28em] text-sky-200/80">Banco de práctica</span>
+          <div className="space-y-4">
+            <section className="flex flex-col gap-4 rounded-2xl px-5 py-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between" style={cardStyle}>
+              <div>
+                <div className="flex items-center gap-2">
+                  <BookOpen size={20} className="shrink-0 text-sky-300" aria-hidden="true" />
+                  <h1 className="text-xl font-semibold tracking-tight">Banco de práctica</h1>
                 </div>
-                <h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
-                  Ejercicios aleatorios, sin repeticiones y con variedad real.
-                </h1>
-                <p className="text-zinc-400 mt-4 text-lg max-w-2xl">
-                  Cada vez que pulses comenzar se arma una ronda nueva con 30 preguntas distintas, tomadas de un banco de
-                  alrededor de 2,000 preguntas y rotadas sin repetir hasta agotar cada tipo.
+                <p className="mt-1 text-sm text-slate-300">
+                  {TOTAL_BANK_SIZE} ejercicios · {SESSION_SIZE} por ronda · Una pregunta por tema
                 </p>
-
-                <div className="flex flex-wrap gap-3 mt-6">
-                  <button
-                    onClick={beginSession}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm transition-all hover:opacity-95 disabled:opacity-40"
-                    style={primaryButton}
-                    disabled={!deckReady}
-                  >
-                    Comenzar ejercicios
-                    <Shuffle size={16} />
-                  </button>
-                  <button
-                    onClick={resetBank}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm transition-all hover:opacity-95"
-                    style={secondaryButton}
-                  >
-                    Reiniciar banco
-                    <RefreshCw size={16} />
-                  </button>
-                </div>
-
-                <div className="mt-8 grid gap-4 sm:grid-cols-3">
-                  {[
-                    { label: "Banco total", value: `${TOTAL_BANK_SIZE.toLocaleString()}` },
-                    { label: "Por ronda", value: `${SESSION_SIZE}` },
-                    { label: "Tipos distintos", value: `${QUESTION_TYPE_DEFINITIONS.length}` },
-                  ].map((item) => (
-                    <div key={item.label} className="rounded-2xl p-5" style={{ background: "rgba(255,255,255,0.04)" }}>
-                      <p className="text-3xl font-bold text-sky-300">{item.value}</p>
-                      <p className="text-sm text-zinc-400 mt-1">{item.label}</p>
-                    </div>
-                  ))}
-                </div>
               </div>
-
-              <div className="rounded-3xl p-8 sm:p-10 flex flex-col justify-between" style={cardStyle}>
-                <div>
-                  <div className="flex items-center gap-3 mb-4">
-                    <Sparkles className="text-amber-300" size={22} />
-                    <h2 className="text-2xl font-bold">Qué hace esta ronda</h2>
-                  </div>
-                  <ul className="space-y-4 text-zinc-300">
-                    <li className="flex items-start gap-3">
-                      <span className="text-sky-300 mt-1">•</span>
-                      <span>Selecciona 30 preguntas de 30 tipos distintos.</span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <span className="text-sky-300 mt-1">•</span>
-                      <span>Baraja el orden de la ronda cada vez que empiezas.</span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <span className="text-sky-300 mt-1">•</span>
-                      <span>Guarda la rotación para no repetir hasta agotar el banco.</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div className="mt-8 rounded-2xl p-5" style={{ background: "rgba(255,255,255,0.04)" }}>
-                  <p className="text-sm uppercase tracking-[0.24em] text-zinc-500 mb-3">Tipos incluidos</p>
-                  <div className="flex flex-wrap gap-2">
-                    {QUESTION_TYPE_DEFINITIONS.map((definition) => (
-                      <span
-                        key={definition.type}
-                        className="px-3 py-1.5 rounded-full text-xs sm:text-sm"
-                        style={{ background: "rgba(59,130,246,0.12)", color: "#bfdbfe" }}
-                      >
-                        {definition.title}
-                      </span>
-                    ))}
-                  </div>
-                </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <button onClick={beginSession} disabled={!deckReady} className="inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-sm font-semibold text-white hover:brightness-110 disabled:opacity-40" style={primaryButton}>
+                  <Shuffle size={16} aria-hidden="true" /> Comenzar ronda
+                </button>
+                <button onClick={resetBank} className="inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm text-slate-300 hover:bg-white/5 hover:text-white">
+                  <RefreshCw size={15} aria-hidden="true" /> Reiniciar banco
+                </button>
               </div>
             </section>
 
-            <section className="grid gap-4 md:grid-cols-3">
-              {[
-                {
-                  title: "Más variedad",
-                  text: "Cada tipo trae variantes generadas con sujetos, verbos y contextos distintos.",
-                },
-                {
-                  title: "Sin repeticiones",
-                  text: "La app consume una cola persistente para evitar que salgan las mismas preguntas seguidas.",
-                },
-                {
-                  title: "Respuesta guiada",
-                  text: "Cada ejercicio muestra opciones y una explicación clara al verificar.",
-                },
-              ].map((item) => (
-                <div key={item.title} className="rounded-2xl p-6" style={cardStyle}>
-                  <p className="font-semibold mb-2">{item.title}</p>
-                  <p className="text-sm text-zinc-400">{item.text}</p>
-                </div>
-              ))}
-            </section>
+            <TopicCarousel />
+
+
           </div>
         ) : mode === "finished" ? (
           <div className="max-w-2xl mx-auto">
-            <div className="rounded-3xl p-8 sm:p-10 text-center" style={cardStyle}>
+            <div className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10 text-center" style={cardStyle}>
               <div className="flex justify-center mb-5">
                 <Trophy className="text-amber-300" size={56} />
               </div>
@@ -341,7 +283,7 @@ export default function ExercisesPage() {
           </div>
         ) : currentQuestion ? (
           <div className="max-w-3xl mx-auto">
-            <div className="flex items-center justify-between gap-4 mb-5">
+            <div className="flex flex-wrap items-center justify-between gap-4 mb-5">
               <p className="text-sm text-zinc-400">
                 Pregunta {current + 1} de {totalQuestions}
               </p>
