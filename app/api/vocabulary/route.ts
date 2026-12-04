@@ -1,3 +1,4 @@
+import { createEntry, entryText } from "@/lib/content-entry";
 import { z } from "zod";
 
 import { prisma } from "@/lib/prisma";
@@ -8,8 +9,8 @@ const LevelSchema = z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]);
 const WordTypeSchema = z.enum(["NOUN", "ADJECTIVE", "ADVERB", "CONJUNCTION"]);
 
 const CreateVocabularySchema = z.object({
-  word: z.string().min(1).max(80),
-  meaning: z.string().min(1).max(500),
+  word: entryText(80),
+  meaning: entryText(500),
   example: z.string().max(500).optional(),
   level: LevelSchema.optional(),
   type: WordTypeSchema,
@@ -58,17 +59,15 @@ export async function POST(request: Request) {
     );
   }
 
-  const item = await prisma.vocabulary.create({
+  return createEntry(prisma.vocabulary.create({
     data: {
-      word: parsed.data.word.trim(),
-      meaning: parsed.data.meaning.trim(),
+      word: parsed.data.word,
+      meaning: parsed.data.meaning,
       example: parsed.data.example?.trim() || null,
       level: parsed.data.level ?? null,
       type: parsed.data.type,
       image: parsed.data.image || null,
     },
-  });
-
-  return Response.json({ item }, { status: 201 });
+  }));
 }
 

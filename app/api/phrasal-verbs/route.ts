@@ -1,3 +1,4 @@
+import { createEntry, entryText } from "@/lib/content-entry";
 import { z } from "zod";
 
 import { prisma } from "@/lib/prisma";
@@ -12,8 +13,9 @@ const CategorySchema = z.enum([
 ]);
 
 const CreatePhrasalVerbSchema = z.object({
-  verb: z.string().min(1).max(80),
-  meaning: z.string().min(1).max(500),
+  verb: entryText(80),
+  image: z.string().url().max(2048).regex(/^https:\/\//i).optional(),
+  meaning: entryText(500),
   example: z.string().max(500).optional(),
   category: CategorySchema,
   level: LevelSchema.optional(),
@@ -61,16 +63,15 @@ export async function POST(request: Request) {
     );
   }
 
-  const item = await prisma.phrasalVerb.create({
+  return createEntry(prisma.phrasalVerb.create({
     data: {
-      verb: parsed.data.verb.trim(),
-      meaning: parsed.data.meaning.trim(),
+      verb: parsed.data.verb,
+      image: parsed.data.image ?? null,
+      meaning: parsed.data.meaning,
       example: parsed.data.example?.trim() || null,
       category: parsed.data.category,
       level: parsed.data.level ?? null,
     },
-  });
-
-  return Response.json({ item }, { status: 201 });
+  }));
 }
 

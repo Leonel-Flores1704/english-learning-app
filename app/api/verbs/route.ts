@@ -1,3 +1,4 @@
+import { createEntry, entryText } from "@/lib/content-entry";
 import { z } from "zod";
 
 import { prisma } from "@/lib/prisma";
@@ -5,13 +6,14 @@ import { prisma } from "@/lib/prisma";
 export const runtime = "nodejs";
 
 const LevelSchema = z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]);
-const VerbTypeSchema = z.enum(["REGULAR", "IRREGULAR", "MODAL", "PHRASAL"]);
+const VerbTypeSchema = z.enum(["REGULAR", "IRREGULAR", "MODAL"]);
 
 const CreateVerbSchema = z.object({
-  base: z.string().min(1).max(80),
+  base: entryText(80),
   pastSimple: z.string().max(80).optional(),
   pastParticiple: z.string().max(80).optional(),
-  meaning: z.string().min(1).max(500),
+  image: z.string().url().max(2048).regex(/^https:\/\//i).optional(),
+  meaning: entryText(500),
   level: LevelSchema.optional(),
   type: VerbTypeSchema.optional(),
   examples: z.array(z.string().max(200)).optional(),
@@ -60,18 +62,17 @@ export async function POST(request: Request) {
     );
   }
 
-  const item = await prisma.verb.create({
+  return createEntry(prisma.verb.create({
     data: {
-      base: parsed.data.base.trim(),
+      base: parsed.data.base,
       pastSimple: parsed.data.pastSimple?.trim() || null,
       pastParticiple: parsed.data.pastParticiple?.trim() || null,
-      meaning: parsed.data.meaning.trim(),
+      image: parsed.data.image ?? null,
+      meaning: parsed.data.meaning,
       level: parsed.data.level ?? null,
       type: parsed.data.type ?? "REGULAR",
       examples: parsed.data.examples?.map((e) => e.trim()).filter(Boolean) ?? [],
       audioUrl: parsed.data.audioUrl?.trim() || null,
     },
-  });
-
-  return Response.json({ item }, { status: 201 });
+  }));
 }
