@@ -29,7 +29,6 @@ enum VerbType {
   REGULAR
   IRREGULAR
   MODAL
-  PHRASAL
 }
 
 enum ExerciseType {
@@ -100,6 +99,7 @@ model Progress {
 // ====================================================================
 
 model Verb {
+  image          String?
   id             String   @id @default(cuid())
   base           String // Ej. threaten
   pastSimple     String? // Ej. threatened
@@ -114,6 +114,7 @@ model Verb {
 }
 
 model PhrasalVerb {
+  image     String?
   id        String              @id @default(cuid())
   verb      String // Ej. "take up"
   meaning   String // Ej. "Ocupar (espacio/tiempo)"
