@@ -17,11 +17,6 @@ export default async function GrammarTopicPage({
   const detail = getGrammarDetail(topic);
   const levelColor = LEVEL_COLORS[topic.level];
 
-  const pageBg = {
-    background:
-      "radial-gradient(1200px circle at 30% 0%, rgba(37,99,235,0.18), rgba(2,8,24,0.92) 55%, rgba(2,8,24,0.96) 100%)",
-  } as const;
-
   const cardStyle = {
     background: "linear-gradient(145deg, rgba(15,23,42,0.55) 0%, rgba(13,27,62,0.78) 100%)",
     border: "1px solid rgba(59,130,246,0.18)",
@@ -53,9 +48,9 @@ export default async function GrammarTopicPage({
   );
 
   return (
-    <div style={pageBg}>
-      <div className="max-w-6xl mx-auto px-6 sm:px-10 py-10">
-        <div className="flex items-center justify-between gap-4 mb-8">
+    <div>
+      <div className="max-w-6xl mx-auto px-4 sm:px-10 py-10">
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div className="flex items-start gap-4">
             {titleIcon}
             <div>

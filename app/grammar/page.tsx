@@ -1,19 +1,26 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
+import { clearGlowVars, setGlowVars } from "@/lib/glow";
 import { AnimatePresence, motion } from "framer-motion";
 import { easeOutCubic } from "@/lib/easing";
 import { GRAMMAR_TOPICS, LEVEL_COLORS, type GrammarCategory, type Level } from "@/lib/grammar/topics";
 import { cn } from "@/lib/utils";
-import { clearGlowVars, setGlowVars } from "@/lib/glow";
-import { InView } from "@/components/motion/InView";
+import styles from "./topics.module.css";
+import { useRowEntrance } from "@/components/motion/useRowEntrance";
+
+const categoryColors: Record<GrammarCategory, string> = {
+  "Conectores": "#5eead4",
+  "Tiempos Verbales": "#93c5fd",
+  "Estructuras Centrales": "#c4b5fd",
+  "Avanzado (C1-C2)": "#f0abfc",
+};
 
 export default function GrammarPage() {
-  const router = useRouter();
+  const observeCard = useRowEntrance();
   const [filterLevel, setFilterLevel] = useState<Level | "Todos">("Todos");
   const [filterCategory, setFilterCategory] = useState<GrammarCategory | "Todas">("Todas");
-  const [selectedTopicId, setSelectedTopicId] = useState<string | null>(null);
 
   const levels: (Level | "Todos")[] = ["Todos", "A1", "A2", "B1", "B2", "C1", "C2"];
   const categories: (GrammarCategory | "Todas")[] = [
@@ -38,14 +45,15 @@ export default function GrammarPage() {
     border: "1px solid rgba(59,130,246,0.2)",
   };
 
-  const filterBtn = (active: boolean) => ({
-    background: active ? "#3b82f6" : "rgba(255,255,255,0.05)",
-    color: active ? "#ffffff" : "#94a3b8",
-    border: `1px solid ${active ? "#3b82f6" : "rgba(255,255,255,0.1)"}`,
+  const filterBtn = (active: boolean, color: string) => ({
+    background: color + (active ? "25" : "09"),
+    color,
+    border: `1px solid ${color}${active ? "55" : "24"}`,
+    fontWeight: active ? 600 : 400,
   });
 
   return (
-    <div className="max-w-6xl mx-auto px-6 sm:px-10 py-12">
+    <div className="max-w-6xl mx-auto px-4 sm:px-10 py-12">
       <motion.header
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0, transition: { duration: 0.5, ease: easeOutCubic } }}
@@ -77,7 +85,8 @@ export default function GrammarPage() {
                   whileHover={{ scale: 1.04 }}
                   whileTap={{ scale: 0.96 }}
                   className="px-4 py-2 rounded-full text-sm transition-all hover:opacity-90"
-                  style={filterBtn(filterLevel === lvl)}
+                  aria-pressed={filterLevel === lvl}
+                  style={filterBtn(filterLevel === lvl, lvl === "Todos" ? "#cbd5e1" : LEVEL_COLORS[lvl])}
                 >
                   {lvl}
                 </motion.button>
@@ -95,7 +104,8 @@ export default function GrammarPage() {
                   whileHover={{ scale: 1.04 }}
                   whileTap={{ scale: 0.96 }}
                   className="px-4 py-2 rounded-full text-sm transition-all hover:opacity-90"
-                  style={filterBtn(filterCategory === cat)}
+                  aria-pressed={filterCategory === cat}
+                  style={filterBtn(filterCategory === cat, cat === "Todas" ? "#cbd5e1" : categoryColors[cat])}
                 >
                   {cat}
                 </motion.button>
@@ -110,20 +120,9 @@ export default function GrammarPage() {
         <motion.section layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 pb-10">
           <AnimatePresence mode="popLayout">
             {filtered.map((topic) => (
-              <InView key={topic.id} motionProps={{ layout: true }}>
-                <motion.article
-                  onClick={() => {
-                    setSelectedTopicId(topic.id);
-                    router.push(`/grammar/${topic.id}`);
-                  }}
-                  onMouseMove={setGlowVars}
-                  onMouseLeave={clearGlowVars}
-                  className={cn(
-                    "rounded-2xl p-6 cursor-pointer card-interactive",
-                    selectedTopicId === topic.id && "card-selected"
-                  )}
-                  style={cardStyle}
-                >
+              <motion.article key={topic.id} layout ref={observeCard} className={styles.topic}>
+                <Link href={`/grammar/${topic.id}`} className={styles.card}
+                  onMouseMove={setGlowVars} onMouseLeave={clearGlowVars}>
               <div className="flex items-start justify-between gap-3 mb-3">
                 <h2 className="text-lg font-semibold">{topic.title}</h2>
                 <span
@@ -138,24 +137,18 @@ export default function GrammarPage() {
                 </span>
               </div>
 
-              <div className="text-xs text-zinc-400 mb-3">{topic.category}</div>
+              <div className="text-xs mb-3" style={{ color: categoryColors[topic.category] }}>{topic.category}</div>
 
               <p className="text-sm text-zinc-300 leading-relaxed mb-4">{topic.summary}</p>
 
               {topic.examples?.length ? (
-                <div
-                  className="rounded-xl p-3"
-                  style={{
-                    background: "rgba(255,255,255,0.03)",
-                    border: "1px solid rgba(59,130,246,0.1)",
-                  }}
-                >
+                <div className={styles.example}>
                   <p className="text-xs text-zinc-400 mb-1">Ejemplo:</p>
                   <p className="text-sm italic text-zinc-300">{topic.examples[0]}</p>
                 </div>
               ) : null}
-                </motion.article>
-              </InView>
+                </Link>
+              </motion.article>
             ))}
           </AnimatePresence>
         </motion.section>

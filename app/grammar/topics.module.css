@@ -1,0 +1,58 @@
+.topic { --accent: 129 140 248; }
+.topic:nth-child(4n + 2) { --accent: 94 205 218; }
+.topic:nth-child(4n + 3) { --accent: 196 152 247; }
+.topic:nth-child(4n) { --accent: 114 207 179; }
+
+.card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: clamp(1.125rem, 2vw, 1.5rem);
+  border: 1px solid rgb(148 173 199 / 25%);
+  border-radius: 1.5rem;
+  background: linear-gradient(145deg, rgba(30,58,120,0.4), rgba(15,23,42,0.6));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 4%);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 200ms cubic-bezier(.2,.8,.2,1);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(700px circle at var(--mx, 50%) var(--my, 20%), rgb(var(--accent) / 22%), transparent 45%);
+  opacity: 0;
+  transition: opacity 220ms ease-out;
+}
+
+@media (hover: hover) {
+  .card:hover::before { opacity: 1; }
+}
+
+.card:is(:hover, :focus-visible, :active) {
+  border-color: rgb(var(--accent) / 85%);
+  box-shadow:
+    0 0 0 1px rgb(var(--accent) / 60%),
+    0 0 15px 3px rgb(var(--accent) / 50%),
+    0 0 35px 8px rgb(var(--accent) / 25%),
+    0 0 70px 15px rgb(var(--accent) / 10%),
+    0 20px 50px rgb(0 0 0 / 42%);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:is(:hover, :focus-visible) {
+    transform: translateY(-3px) scale(1.025);
+  }
+}
+
+.example {
+  margin-top: auto;
+  padding: .75rem 1rem;
+  border: 1px solid rgb(174 196 220 / 13%);
+  border-radius: .85rem;
+  background: rgb(175 198 222 / 6%);
+}
