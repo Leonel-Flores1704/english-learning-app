@@ -54,12 +54,13 @@ export interface ExerciseQuestion extends Omit<ExerciseBlueprint, "distractors">
 }
 
 export interface ExerciseDeck {
+  version: 3;
   remainingByType: Record<ExerciseType, string[]>;
 }
 
 export const SESSION_SIZE = QUESTION_TYPE_DEFINITIONS.length;
 export const VARIANTS_PER_TYPE = 67;
-export const TOTAL_BANK_SIZE = SESSION_SIZE * VARIANTS_PER_TYPE;
+
 
 type QuestionTypeDefinition = (typeof QUESTION_TYPE_DEFINITIONS)[number];
 
@@ -698,9 +699,26 @@ function buildQuestionForType(definition: QuestionTypeDefinition, variant: numbe
   }
 }
 
-export const QUESTION_BANK = QUESTION_TYPE_DEFINITIONS.flatMap((definition) =>
-  Array.from({ length: VARIANTS_PER_TYPE }, (_, variant) => buildQuestionForType(definition, variant))
-);
+const legacyGroups = new Map<string, string[]>();
+const questionsByType = new Map<ExerciseType, string[]>();
+export const QUESTION_BANK = QUESTION_TYPE_DEFINITIONS.flatMap((definition) => {
+  const unique = new Map<string, ExerciseBlueprint>();
+  for (let variant = 0; variant < VARIANTS_PER_TYPE; variant++) {
+    const question = buildQuestionForType(definition, variant);
+    const key = JSON.stringify([question.prompt.trim(), question.correctAnswer.trim()]);
+    const original = unique.get(key);
+    if (original) {
+      legacyGroups.get(original.id)!.push(question.id);
+    } else {
+      unique.set(key, question);
+      legacyGroups.set(question.id, [question.id]);
+    }
+  }
+  const questions = [...unique.values()];
+  questionsByType.set(definition.type, questions.map(question => question.id));
+  return questions;
+});
+export const TOTAL_BANK_SIZE = QUESTION_BANK.length;
 
 export const QUESTION_BY_ID = Object.fromEntries(QUESTION_BANK.map((question) => [question.id, question])) as Record<
   string,
@@ -711,16 +729,16 @@ export function createFreshDeck(): ExerciseDeck {
   const remainingByType = {} as Record<ExerciseType, string[]>;
 
   for (const definition of QUESTION_TYPE_DEFINITIONS) {
-    const ids = QUESTION_BANK.filter((question) => question.type === definition.type).map((question) => question.id);
+    const ids = questionsByType.get(definition.type)!;
     remainingByType[definition.type] = shuffleArray(ids);
   }
 
-  return { remainingByType };
+  return { version: 3, remainingByType };
 }
 
 export function normalizeDeck(raw: unknown): ExerciseDeck | null {
   if (!raw || typeof raw !== "object") return null;
-  const candidate = raw as Partial<Record<"remainingByType", unknown>>;
+  const candidate = raw as Partial<Record<"remainingByType" | "version", unknown>>;
   if (!candidate.remainingByType || typeof candidate.remainingByType !== "object") return null;
 
   const remainingByType = {} as Record<ExerciseType, string[]>;
@@ -728,22 +746,33 @@ export function normalizeDeck(raw: unknown): ExerciseDeck | null {
   for (const definition of QUESTION_TYPE_DEFINITIONS) {
     const value = (candidate.remainingByType as Record<string, unknown>)[definition.type];
     if (!Array.isArray(value)) return null;
-    const ids = value.filter((entry): entry is string => typeof entry === "string" && entry in QUESTION_BY_ID);
+    const pending = new Set(value);
+    const ids = [...pending].filter((entry): entry is string =>
+      typeof entry === "string" && QUESTION_BY_ID[entry]?.type === definition.type &&
+      (candidate.version === 3 || legacyGroups.get(entry)!.every(id => pending.has(id)))
+    );
     remainingByType[definition.type] = ids;
   }
 
-  return { remainingByType };
+  return { version: 3, remainingByType };
 }
 
 export function drawSession(deck: ExerciseDeck) {
-  const nextDeck = createFreshDeck();
+  const nextDeck: ExerciseDeck = { version: 3, remainingByType: { ...deck.remainingByType } };
   const selectedBlueprints: ExerciseBlueprint[] = [];
 
   for (const definition of QUESTION_TYPE_DEFINITIONS) {
     const currentPool = deck.remainingByType[definition.type];
-    const sourcePool = currentPool.length ? currentPool : nextDeck.remainingByType[definition.type];
+    const sourcePool = currentPool.length ? currentPool : shuffleArray(questionsByType.get(definition.type)!);
     const nextId = sourcePool[0];
-    nextDeck.remainingByType[definition.type] = sourcePool.slice(1);
+    let remaining = sourcePool.slice(1);
+    if (!remaining.length) {
+      remaining = shuffleArray(questionsByType.get(definition.type)!);
+      if (remaining.length > 1 && remaining[0] === nextId) {
+        remaining.push(remaining.shift()!);
+      }
+    }
+    nextDeck.remainingByType[definition.type] = remaining;
     const blueprint = QUESTION_BY_ID[nextId];
     if (blueprint) {
       selectedBlueprints.push(blueprint);
