@@ -14,11 +14,6 @@ const RECENT_LIMIT = 5;
 type AnswerState = Record<string, string>;
 type CheckedState = Record<string, boolean>;
 
-const pageBg = {
-  background:
-    "radial-gradient(1100px circle at 10% 0%, rgba(168,85,247,0.18), rgba(2,6,23,0.96) 48%, rgba(2,6,23,1) 100%)",
-};
-
 const cardStyle = {
   background: "linear-gradient(145deg, rgba(15,23,42,0.76) 0%, rgba(15,23,42,0.92) 100%)",
   border: "1px solid rgba(168,85,247,0.18)",
@@ -131,9 +126,9 @@ export default function ReadingPage() {
 
   if (!ready || !passage) {
     return (
-      <div className="min-h-screen text-white" style={pageBg}>
-        <div className="max-w-6xl mx-auto px-6 sm:px-10 py-10">
-          <div className="rounded-3xl p-10" style={cardStyle}>
+      <div className="min-h-screen text-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-10 py-10">
+          <div className="rounded-3xl p-5 sm:p-10" style={cardStyle}>
             <div className="flex items-center gap-3 mb-4">
               <Sparkles className="text-violet-300" size={22} />
               <p className="text-sm uppercase tracking-[0.28em] text-violet-200/80">Cargando lectura</p>
@@ -147,49 +142,30 @@ export default function ReadingPage() {
   }
 
   return (
-    <div className="min-h-screen text-white" style={pageBg}>
-      <div className="max-w-6xl mx-auto px-6 sm:px-10 py-10 space-y-8">
-        <section>
-          <div className="rounded-3xl p-8 sm:p-10 flex flex-col justify-between" style={cardStyle}>
-            <div>
-              <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
-                <div className="flex items-center gap-3">
-                  <Sparkles className="text-amber-300" size={22} />
-                  <h2 className="text-2xl font-bold">Datos de esta lectura</h2>
-                </div>
-                <button
-                  onClick={loadNewPassage}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm transition-all hover:opacity-95"
-                  style={primaryButton}
-                >
-                  Nueva lectura
-                  <RefreshCw size={16} />
-                </button>
+    <div className="min-h-screen text-white">
+      <div className="max-w-6xl mx-auto px-4 sm:px-10 py-5 sm:py-6 space-y-4">
+        <section aria-label="Datos de la lectura" className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 rounded-2xl px-4 py-2.5" style={cardStyle}>
+          <dl className="flex flex-wrap items-baseline gap-x-5 gap-y-1 text-sm">
+            {[
+              ["Nivel", passage.level],
+              ["Longitud", passage.length === "short" ? "Corto" : "Largo"],
+              ["Tema", passage.topic],
+              ["Palabra clave", passage.targetWord],
+            ].map(([label, value]) => (
+              <div key={label} className="flex items-baseline gap-1.5">
+                <dt className="text-xs text-zinc-400">{label}</dt>
+                <dd className="font-medium text-violet-100">{value}</dd>
               </div>
-              <div className="grid gap-3 md:grid-cols-3">
-                <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
-                  <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Nivel</p>
-                  <p className="text-lg font-semibold text-violet-200">{passage.level}</p>
-                </div>
-                <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
-                  <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Longitud</p>
-                  <p className="text-lg font-semibold text-zinc-100">{passage.length === "short" ? "Corto" : "Largo"}</p>
-                </div>
-                <div className="rounded-2xl px-5 py-4" style={{ background: "rgba(255,255,255,0.04)" }}>
-                  <p className="text-xs uppercase tracking-[0.24em] text-zinc-500 mb-1">Tema</p>
-                  <p className="text-lg font-semibold text-zinc-100">{passage.topic}</p>
-                </div>
-              </div>
-            </div>
-
-            <p className="mt-5 text-sm text-zinc-500">
-              Palabra clave para vocabulario: <span className="text-violet-200 font-medium">{passage.targetWord}</span>
-            </p>
-          </div>
+            ))}
+          </dl>
+          <button onClick={loadNewPassage}
+            className="inline-flex min-h-10 items-center gap-2 rounded-full border border-violet-400/70 bg-violet-500/25 px-3 text-sm font-semibold text-violet-100 shadow-sm transition-colors hover:border-violet-300 hover:bg-violet-500/40 active:bg-violet-500/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-300">
+            <RefreshCw size={15} aria-hidden="true" /> Nueva lectura
+          </button>
         </section>
 
         <section className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(360px,0.78fr)] items-start">
-          <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
+          <div className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10" style={cardStyle}>
             <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
               <div>
                 <p className="text-xs uppercase tracking-[0.28em] text-zinc-500 mb-2">Lectura actual</p>
