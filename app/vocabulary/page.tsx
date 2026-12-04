@@ -4,7 +4,8 @@ import { useEffect, useMemo, useState } from "react";
 import { BookMarked, Plus, X, RotateCcw, ChevronLeft, ChevronRight, Volume2, Search, Dumbbell } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { toast } from "@/lib/toast";
-import { InView } from "@/components/motion/InView";
+import styles from "./cards.module.css";
+import { useRowEntrance } from "@/components/motion/useRowEntrance";
 import { Modal } from "@/components/ui/modal";
 import { PracticeModal } from "@/components/practice/practice-modal";
 import { ModernSelect } from "@/components/ui/modern-select";
@@ -46,12 +47,6 @@ const WORD_TYPE_LABEL: Record<WordType, string> = {
 
 const WORD_TYPES: WordType[] = ["NOUN", "ADJECTIVE", "ADVERB", "CONJUNCTION"];
 const LEVEL_OPTIONS = ["A1", "A2", "B1", "B2", "C1", "C2"].map((level) => ({ value: level, label: level }));
-const FILTER_TYPE_OPTIONS = [
-    { value: "Todos los tipos", label: "Todos los tipos" },
-    ...WORD_TYPES.map((type) => ({ value: type, label: WORD_TYPE_LABEL[type] })),
-    { value: "CONNECTOR", label: "Conector" },
-];
-
 const TYPE_COLORS: Record<WordType, string> = {
     NOUN: "rgba(234,179,8,0.2)",
     ADJECTIVE: "rgba(34,197,94,0.2)",
@@ -72,7 +67,20 @@ const LEVEL_COLORS: Record<Level, string> = {
     C1: "#c084fc", C2: "#a855f7",
 };
 
+const neutralColor = "#cbd5e1";
+const connectorColor = "#a5b4fc";
+
+function pillStyle(color: string, active: boolean) {
+    return {
+        color,
+        background: color + (active ? "30" : "09"),
+        border: `1px solid ${color}${active ? "77" : "24"}`,
+        fontWeight: active ? 600 : 400,
+    };
+}
+
 export default function VocabularyPage() {
+    const observeCard = useRowEntrance();
     const [words, setWords] = useState<Word[]>([]);
     const [connectors, setConnectors] = useState<Connector[]>([]);
     const [loading, setLoading] = useState(true);
@@ -374,7 +382,7 @@ export default function VocabularyPage() {
                     <div className="flex flex-wrap gap-2">
                         {(["A1", "A2", "B1", "B2", "C1", "C2"] as Level[]).map(l => (
                             <button key={l} onClick={() => setRepasarLevel(prev => (prev === l ? "" : l))} className="px-3 py-1 rounded-full text-sm font-medium transition-all hover:scale-[1.04] active:scale-[0.96]"
-                                style={{ background: repasarLevel === l ? LEVEL_COLORS[l] : "rgba(255,255,255,0.05)", color: repasarLevel === l ? "#020818" : "#94a3b8", border: `1px solid ${repasarLevel === l ? LEVEL_COLORS[l] : "rgba(255,255,255,0.1)"}` }}>
+                                aria-pressed={repasarLevel === l} style={pillStyle(LEVEL_COLORS[l], repasarLevel === l)}>
                                 {l}
                             </button>
                         ))}
@@ -420,20 +428,24 @@ export default function VocabularyPage() {
                             <div className="flex flex-wrap gap-2">
                                 {(["Todos", "A1", "A2", "B1", "B2", "C1", "C2"] as const).map(l => (
                                     <button key={l} onClick={() => setFilterLevel(l as Level | "Todos")} className="px-4 py-1.5 rounded-full text-sm font-medium transition-all hover:scale-[1.04] active:scale-[0.96]"
-                                        style={{ background: filterLevel === l ? "#22c55e" : "rgba(255,255,255,0.05)", color: filterLevel === l ? "#020818" : "#94a3b8", border: `1px solid ${filterLevel === l ? "#22c55e" : "rgba(255,255,255,0.1)"}` }}>
+                                        aria-pressed={filterLevel === l} style={pillStyle(l === "Todos" ? neutralColor : LEVEL_COLORS[l], filterLevel === l)}>
                                         {l}
                                     </button>
                                 ))}
                             </div>
                         </div>
-                        <div className="flex-1 w-full max-w-xs">
+                        <div className="flex-1">
                             <p className="text-sm text-zinc-400 mb-2">Tipo</p>
-                            <ModernSelect
-                                value={filterType}
-                                onChange={(value) => setFilterType(value as ExtendedFilterType)}
-                                options={FILTER_TYPE_OPTIONS}
-                                placeholder="Todos los tipos"
-                            />
+                            <div className="flex flex-wrap gap-2">
+                                {(["Todos los tipos", ...WORD_TYPES, "CONNECTOR"] as const).map(type => (
+                                    <button key={type} type="button" aria-pressed={filterType === type}
+                                        onClick={() => setFilterType(type)}
+                                        className="rounded-full px-4 py-1.5 text-sm transition-all hover:scale-[1.04] active:scale-[0.96]"
+                                        style={pillStyle(type === "CONNECTOR" ? connectorColor : type === "Todos los tipos" ? neutralColor : TYPE_TEXT_COLORS[type], filterType === type)}>
+                                        {type === "CONNECTOR" ? "Conector" : type === "Todos los tipos" ? type : WORD_TYPE_LABEL[type]}
+                                    </button>
+                                ))}
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -448,7 +460,7 @@ export default function VocabularyPage() {
                     <AnimatePresence mode="popLayout" initial={false}>
                     {filterType === "CONNECTOR"
                         ? (filtered as Connector[]).map((c) => (
-                            <InView key={c.id} motionProps={{ layout: true }}>
+                            <motion.article key={c.id} layout ref={observeCard} className={styles.tile}>
                               <div
                                 onClick={() => setSelectedId(c.id)}
                                 onMouseMove={setGlowVars}
@@ -459,7 +471,7 @@ export default function VocabularyPage() {
                                 <h2 className="text-xl font-bold mb-2">{c.word}</h2>
                                 <div className="flex gap-2 mb-3">
                                     <span className="text-xs px-2.5 py-1 rounded-full font-medium"
-                                        style={{ background: "rgba(99,102,241,0.2)", color: "#a5b4fc" }}>
+                                        style={{ background: "rgba(99,102,241,0.2)", color: connectorColor }}>
                                         Conector
                                     </span>
                                     {c.level && (
@@ -478,10 +490,10 @@ export default function VocabularyPage() {
                                     </div>
                                 )}
                               </div>
-                            </InView>
+                            </motion.article>
                         ))
                         : (filtered as Word[]).map((w) => (
-                            <InView key={w.id} motionProps={{ layout: true }}>
+                            <motion.article key={w.id} layout ref={observeCard} className={styles.tile}>
                               <div
                                 onClick={() => setSelectedId(w.id)}
                                 onMouseMove={setGlowVars}
@@ -504,7 +516,7 @@ export default function VocabularyPage() {
                                     </div>
                                 )}
                               </div>
-                            </InView>
+                            </motion.article>
                         ))
                     }
                     </AnimatePresence>
@@ -601,7 +613,7 @@ export default function VocabularyPage() {
                     overlayClassName="bg-[#020818]/97"
                 >
                     <div
-                        className="relative rounded-[32px] p-5 sm:p-7 border glow-ring max-h-[calc(100vh-5rem)] overflow-y-auto"
+                        className="relative rounded-[32px] p-5 sm:p-7 border glow-ring max-h-[calc(100dvh-1rem)] sm:max-h-[calc(100dvh-5rem)] overflow-y-auto"
                         style={{
                             background:
                                 "linear-gradient(145deg, rgba(15,23,42,0.75) 0%, rgba(13,27,62,0.92) 60%, rgba(2,8,24,0.92) 100%)",
@@ -663,7 +675,7 @@ export default function VocabularyPage() {
                                     </div>
                                 )}
 
-                                <div className="flex items-end justify-between gap-4">
+                                <div className="flex flex-wrap items-end justify-between gap-4">
                                     <div className="min-w-0">
                                         <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-none truncate">{currentReview.word}</h3>
                                         <p className="text-sm text-zinc-300 mt-3">{currentReview.meaning}</p>
@@ -695,7 +707,7 @@ export default function VocabularyPage() {
                             </div>
 
                             <div className="mt-5 rounded-[22px] p-5 border glow-ring" style={{ background: "rgba(13,27,62,0.75)", borderColor: "rgba(59,130,246,0.18)" }}>
-                                <div className="flex items-center justify-between gap-3 mb-3">
+                                <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
                                     <p className="text-lg font-bold">Ejemplo</p>
                                     <button
                                         onClick={() => currentReview.example && speak(currentReview.example)}
@@ -719,7 +731,7 @@ export default function VocabularyPage() {
                                 )}
                             </div>
 
-                            <div className="mt-6 flex items-center justify-between gap-3">
+                            <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
                                 <button
                                     onClick={() => setReviewIndex(i => Math.max(0, i - 1))}
                                     disabled={reviewIndex === 0}

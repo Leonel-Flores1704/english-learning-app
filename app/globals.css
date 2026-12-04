@@ -296,3 +296,18 @@
   }
 }
 
+
+@media (prefers-reduced-motion: no-preference) {
+  .list-row-reveal {
+    transition: opacity 460ms ease-out, translate 460ms ease-out, background-color 180ms ease;
+  }
+  .list-row-pending {
+    opacity: 0;
+    translate: 0 18px;
+  }
+}
+
+.study-table-scroll {
+  color-scheme: dark;
+  scrollbar-color: #506ea5 #0c172d;
+}

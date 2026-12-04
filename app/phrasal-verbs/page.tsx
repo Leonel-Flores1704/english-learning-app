@@ -1,12 +1,13 @@
 "use client";
 
+import { useRowEntrance } from "@/components/motion/useRowEntrance";
 import { useEffect, useMemo, useState } from "react";
 import { Plus, X, ChevronLeft, ChevronRight, Volume2, RotateCcw, Dumbbell } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { toast } from "@/lib/toast";
 import { cn } from "@/lib/utils";
+import cardStyles from "../vocabulary/cards.module.css";
 import { clearGlowVars, setGlowVars } from "@/lib/glow";
-import { InView } from "@/components/motion/InView";
 import { Modal } from "@/components/ui/modal";
 import { ModernSelect } from "@/components/ui/modern-select";
 import { shuffleArray } from "@/lib/shuffle";
@@ -22,6 +23,7 @@ type PhrasalVerb = {
   id: string;
   verb: string;
   meaning: string;
+  image: string | null;
   example: string | null;
   phonetic: string | null;
   category: PhrasalVerbCategory;
@@ -51,12 +53,12 @@ const CATEGORY_LABEL: Record<PhrasalVerbCategory, string> = {
 };
 
 const LEVEL_OPTIONS = [
-  { value: "Todos", label: "Todos" },
+  { value: "Todos" as const, label: "Todos" },
   ...(["A1", "A2", "B1", "B2", "C1", "C2"] as Level[]).map((level) => ({ value: level, label: level })),
 ];
 
 const CATEGORY_OPTIONS = [
-  { value: "Todas", label: "Todas" },
+  { value: "Todas" as const, label: "Todas" },
   ...(
     [
       "INTRANSITIVE_INSEPARABLE",
@@ -70,7 +72,13 @@ const FORM_LEVEL_OPTIONS = [
   ...(["A1", "A2", "B1", "B2", "C1", "C2"] as Level[]).map((level) => ({ value: level, label: level })),
 ];
 
+function filterPillStyle(color: string, active: boolean) {
+  return { color, backgroundColor: color + (active ? "30" : "09"),
+    borderColor: color + (active ? "77" : "24"), fontWeight: active ? 600 : 400 };
+}
+
 export default function PhrasalVerbsPage() {
+  const observeRow = useRowEntrance();
   const [items, setItems] = useState<PhrasalVerb[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -78,6 +86,7 @@ export default function PhrasalVerbsPage() {
   const [saveError, setSaveError] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
+  const [view, setView] = useState<"Lista" | "Fichas">("Lista");
   const [filterLevel, setFilterLevel] = useState<Level | "Todos">("Todos");
   const [filterCategory, setFilterCategory] = useState<PhrasalVerbCategory | "Todas">("Todas");
   const [showForm, setShowForm] = useState(false);
@@ -96,12 +105,14 @@ export default function PhrasalVerbsPage() {
   const [form, setForm] = useState<{
     verb: string;
     meaning: string;
+    image: string;
     example: string;
     category: PhrasalVerbCategory;
     level: Level;
   }>({
     verb: "",
     meaning: "",
+    image: "",
     example: "",
     category: "INTRANSITIVE_INSEPARABLE",
     level: "A1",
@@ -283,6 +294,7 @@ export default function PhrasalVerbsPage() {
         body: JSON.stringify({
           verb: form.verb.trim(),
           meaning: form.meaning.trim(),
+          image: form.image.trim() || undefined,
           example: form.example.trim() || undefined,
           category: form.category,
           level: form.level,
@@ -300,6 +312,7 @@ export default function PhrasalVerbsPage() {
       setForm({
         verb: "",
         meaning: "",
+        image: "",
         example: "",
         category: "INTRANSITIVE_INSEPARABLE",
         level: "A1",
@@ -397,26 +410,32 @@ export default function PhrasalVerbsPage() {
 
         {/* Filters */}
         <section className="rounded-2xl p-6 mb-8" style={cardStyle}>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div>
-              <label className="text-sm text-zinc-300 mb-2 block">Nivel</label>
-              <ModernSelect
-                value={filterLevel}
-                onChange={(value) => setFilterLevel(value as Level | "Todos")}
-                options={LEVEL_OPTIONS}
-                placeholder="Todos"
-              />
-            </div>
-
-            <div>
-              <label className="text-sm text-zinc-300 mb-2 block">Categoría</label>
-              <ModernSelect
-                value={filterCategory}
-                onChange={(value) => setFilterCategory(value as PhrasalVerbCategory | "Todas")}
-                options={CATEGORY_OPTIONS}
-                placeholder="Todas"
-              />
-            </div>
+          <h3 className="mb-4 font-semibold">Filtros</h3>
+          <div className="grid gap-6 lg:grid-cols-2">
+            <fieldset>
+              <legend className="mb-2 text-sm text-zinc-400">Nivel</legend>
+              <div className="flex flex-wrap gap-2">
+                {LEVEL_OPTIONS.map(({ value, label }) => (
+                  <button key={value} type="button" aria-pressed={filterLevel === value}
+                    onClick={() => setFilterLevel(value)} className="rounded-full border px-4 py-1.5 text-sm transition-colors"
+                    style={filterPillStyle(value === "Todos" ? "#cbd5e1" : LEVEL_COLORS[value], filterLevel === value)}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend className="mb-2 text-sm text-zinc-400">Categoría</legend>
+              <div className="flex flex-wrap gap-2">
+                {CATEGORY_OPTIONS.map(({ value, label }) => (
+                  <button key={value} type="button" aria-pressed={filterCategory === value}
+                    onClick={() => setFilterCategory(value)} className="rounded-full border px-4 py-1.5 text-sm transition-colors"
+                    style={filterPillStyle(value === "Todas" ? "#cbd5e1" : CATEGORY_BADGE[value].text, filterCategory === value)}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+            </fieldset>
           </div>
         </section>
 
@@ -424,10 +443,53 @@ export default function PhrasalVerbsPage() {
           {loading ? "Cargando..." : `Mostrando ${filtered.length} phrasal verbs`}
         </div>
 
+        <div role="group" aria-label="Vista de phrasal verbs" className="mb-4 flex gap-2">
+          {(["Lista", "Fichas"] as const).map((mode) => (
+            <button key={mode} type="button" aria-pressed={view === mode} onClick={() => setView(mode)}
+              className={cn("rounded-lg border px-4 py-2 text-sm", view === mode ? "border-current bg-white/10 text-white" : "border-white/15 text-zinc-300")}>
+              {mode}
+            </button>
+          ))}
+        </div>
+        {view === "Lista" ? (
+          <div className="study-table-scroll mb-8 overflow-x-auto rounded-2xl" style={cardStyle}>
+            <table aria-label="Phrasal verbs" className="w-full min-w-[40rem] border-separate border-spacing-x-0 border-spacing-y-2 text-left text-sm">
+              <thead className="bg-[#ce55a3]/25 text-zinc-200">
+                <tr>
+                  {["Phrasal verb", "Significado", "Nivel", "Tipo"].map((heading) => (
+                    <th key={heading} scope="col" className="px-5 py-4 font-semibold">{heading}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {filtered.map((pv) => (
+                  <tr key={pv.id} ref={observeRow} className="odd:[&>td]:bg-[#bc9cda]/[0.07] even:[&>td]:bg-slate-950/35">
+                    <td className="rounded-l-xl px-5 py-4 font-semibold">{pv.verb}</td>
+                    <td className="px-5 py-4 text-zinc-300">{pv.meaning}</td>
+                    <td className="px-5 py-4">
+                      {pv.level ? (
+                        <span className="inline-block rounded-full border px-3 py-1 text-xs font-semibold"
+                          style={{ color: LEVEL_COLORS[pv.level], backgroundColor: LEVEL_COLORS[pv.level] + "20", borderColor: LEVEL_COLORS[pv.level] + "55" }}>
+                          {pv.level}
+                        </span>
+                      ) : "?"}
+                    </td>
+                    <td className="rounded-r-xl px-5 py-4">
+                      <span className="inline-block whitespace-nowrap rounded-full border px-3 py-1 text-xs font-medium"
+                        style={{ color: CATEGORY_BADGE[pv.category].text, backgroundColor: CATEGORY_BADGE[pv.category].bg, borderColor: CATEGORY_BADGE[pv.category].text + "55" }}>
+                        {CATEGORY_LABEL[pv.category]}
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
         <motion.section layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 pb-10">
           <AnimatePresence mode="popLayout" initial={false}>
           {filtered.map((pv) => (
-            <InView key={pv.id} motionProps={{ layout: true }}>
+            <motion.article key={pv.id} layout ref={observeRow} className={cardStyles.tile}>
               <div
                 onClick={() => setSelectedId(pv.id)}
                 onMouseMove={setGlowVars}
@@ -435,6 +497,8 @@ export default function PhrasalVerbsPage() {
                 className={cn("rounded-2xl p-6 card-interactive cursor-pointer", selectedId === pv.id && "card-selected")}
                 style={cardStyle}
               >
+              {pv.image && <img src={pv.image} alt={pv.meaning} loading="lazy"
+                className="mb-4 h-40 w-full rounded-xl bg-white object-contain" />}
               <div className="flex items-start justify-between gap-3 mb-3">
                 <h2 className="text-lg font-semibold">{pv.verb}</h2>
                 <span
@@ -464,6 +528,7 @@ export default function PhrasalVerbsPage() {
 
               <p className="text-sm text-zinc-300 leading-relaxed mb-4">{pv.meaning}</p>
 
+              {pv.phonetic && <p className="mb-3 text-sm italic text-zinc-400">{formatPhonetic(pv.phonetic)}</p>}
               {pv.example ? (
                 <div
                   className="rounded-xl p-3"
@@ -477,10 +542,11 @@ export default function PhrasalVerbsPage() {
                 </div>
               ) : null}
               </div>
-            </InView>
+            </motion.article>
           ))}
           </AnimatePresence>
         </motion.section>
+        )}
 
         {!loading && filtered.length === 0 && !loadError ? (
           <div
@@ -566,6 +632,11 @@ export default function PhrasalVerbsPage() {
                 />
               </div>
 
+              <label className="mb-6 block text-sm text-zinc-300">
+                URL de la imagen (opcional)
+                <input type="url" placeholder="https://…" style={inputStyle} value={form.image}
+                  onChange={(event) => setForm((prev) => ({ ...prev, image: event.target.value }))} />
+              </label>
               {saveError ? (
                 <div
                   className="rounded-xl px-4 py-3 mb-4 text-sm"
@@ -611,7 +682,7 @@ export default function PhrasalVerbsPage() {
         {currentReview ? (
           <Modal open={reviewOpen} onClose={closeReview} className="max-w-lg" overlayClassName="bg-[#020818]/97">
             <div
-              className="relative rounded-[32px] p-5 sm:p-7 border glow-ring max-h-[calc(100vh-5rem)] overflow-y-auto"
+              className="relative rounded-[32px] p-5 sm:p-7 border glow-ring max-h-[calc(100dvh-1rem)] sm:max-h-[calc(100dvh-5rem)] overflow-y-auto"
               style={{
                 background:
                   "linear-gradient(145deg, rgba(15,23,42,0.75) 0%, rgba(13,27,62,0.92) 60%, rgba(2,8,24,0.92) 100%)",
@@ -666,7 +737,7 @@ export default function PhrasalVerbsPage() {
                 onMouseMove={setGlowVars}
                 onMouseLeave={clearGlowVars}
               >
-                <div className="flex items-end justify-between gap-4">
+                <div className="flex flex-wrap items-end justify-between gap-4">
                   <div className="min-w-0">
                     <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-none">
                       {currentReview.verb}
@@ -698,7 +769,7 @@ export default function PhrasalVerbsPage() {
               </div>
 
               <div className="mt-5 rounded-[22px] p-5 border glow-ring" style={{ background: "rgba(13,27,62,0.75)", borderColor: "rgba(59,130,246,0.18)" }}>
-                <div className="flex items-center justify-between gap-3 mb-3">
+                <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
                   <p className="text-lg font-bold">Ejemplo</p>
                   <button
                     onClick={() => currentReview.example && speak(currentReview.example)}
@@ -723,7 +794,7 @@ export default function PhrasalVerbsPage() {
                 )}
               </div>
 
-              <div className="mt-6 flex items-center justify-between gap-3">
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
                 <button
                   onClick={() => setReviewIndex(() => Math.max(0, safeReviewIndex - 1))}
                   disabled={safeReviewIndex === 0}

@@ -1,5 +1,6 @@
 "use client";
 
+import { useRowEntrance } from "@/components/motion/useRowEntrance";
 import { useEffect, useMemo, useState } from "react";
 import { Check, Plus, SpellCheck, X, ChevronLeft, ChevronRight, Volume2, RotateCcw, Dumbbell } from "lucide-react";
 import { AnimatePresence, motion, type MotionStyle } from "framer-motion";
@@ -14,7 +15,7 @@ import { clearGlowVars, setGlowVars } from "@/lib/glow";
 import { shuffleArray } from "@/lib/shuffle";
 
 type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
-type VerbType = "REGULAR" | "IRREGULAR" | "MODAL" | "PHRASAL";
+type VerbType = "REGULAR" | "IRREGULAR" | "MODAL";
 
 type Verb = {
   id: string;
@@ -22,6 +23,7 @@ type Verb = {
   pastSimple: string | null;
   pastParticiple: string | null;
   meaning: string;
+  image: string | null;
   phonetic: string | null;
   level: Level | null;
   type: VerbType;
@@ -34,12 +36,11 @@ const TYPE_BADGE: Record<VerbType, { bg: string; text: string; label: string }> 
   REGULAR: { bg: "rgba(34,197,94,0.12)", text: "#4ade80", label: "Regular" },
   IRREGULAR: { bg: "rgba(59,130,246,0.12)", text: "#60a5fa", label: "Irregular" },
   MODAL: { bg: "rgba(234,179,8,0.12)", text: "#eab308", label: "Modal" },
-  PHRASAL: { bg: "rgba(168,85,247,0.12)", text: "#c084fc", label: "Phrasal" },
 };
 
 const VERB_TYPE_OPTIONS = [
-  { value: "Todos", label: "Todos" },
-  ...(["REGULAR", "IRREGULAR", "MODAL", "PHRASAL"] as VerbType[]).map((type) => ({
+  { value: "Todos" as const, label: "Todos" },
+  ...(["REGULAR", "IRREGULAR", "MODAL"] as VerbType[]).map((type) => ({
     value: type,
     label: TYPE_BADGE[type].label,
   })),
@@ -116,6 +117,7 @@ const SEEDED_NO_BY_BASE: Record<string, number> = SEEDED_VERB_NUMBERS.reduce(
 );
 
 export default function VerbsPage() {
+  const observeRow = useRowEntrance();
   const [items, setItems] = useState<Verb[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -125,6 +127,7 @@ export default function VerbsPage() {
   const [selectedRowId, setSelectedRowId] = useState<string | null>(null);
 
   const [filterType, setFilterType] = useState<VerbType | "Todos">("Todos");
+  const [view, setView] = useState<"Lista" | "Fichas">("Lista");
   const [query, setQuery] = useState("");
   const [showForm, setShowForm] = useState(false);
 
@@ -143,6 +146,7 @@ export default function VerbsPage() {
     base: string;
     pastSimple: string;
     pastParticiple: string;
+    image: string;
     meaning: string;
     type: VerbType;
     level: Level | "";
@@ -150,6 +154,7 @@ export default function VerbsPage() {
     base: "",
     pastSimple: "",
     pastParticiple: "",
+    image: "",
     meaning: "",
     type: "REGULAR",
     level: "",
@@ -339,6 +344,7 @@ export default function VerbsPage() {
           base: form.base.trim(),
           pastSimple: form.pastSimple.trim() || undefined,
           pastParticiple: form.pastParticiple.trim() || undefined,
+          image: form.image.trim() || undefined,
           meaning: form.meaning.trim(),
           type: form.type,
           level: form.level || undefined,
@@ -362,7 +368,8 @@ export default function VerbsPage() {
         base: "",
         pastSimple: "",
         pastParticiple: "",
-        meaning: "",
+        image: "",
+    meaning: "",
         type: "REGULAR",
         level: "",
       });
@@ -457,17 +464,26 @@ export default function VerbsPage() {
         ) : null}
 
         {/* Filters */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 rounded-2xl p-5" style={cardStyle}>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-6 rounded-2xl p-5" style={cardStyle}>
           <div>
             <p className="text-sm text-zinc-400 mb-2">Tipo</p>
-            <ModernSelect
-              value={filterType}
-              onChange={(value) => setFilterType(value as VerbType | "Todos")}
-              options={VERB_TYPE_OPTIONS}
-              placeholder="Todos"
-            />
+            <div role="group" aria-label="Tipo de verbo" className="flex flex-wrap gap-2">
+              {VERB_TYPE_OPTIONS.map(({ value, label }) => {
+                const active = filterType === value;
+                const color = value === "Todos" ? "#cbd5e1" : TYPE_BADGE[value].text;
+                return (
+                  <button key={value} type="button" aria-pressed={active}
+                    onClick={() => setFilterType(value)}
+                    className="rounded-full border px-4 py-1.5 text-sm transition-colors"
+                    style={{ color, backgroundColor: color + (active ? "30" : "09"),
+                      borderColor: color + (active ? "77" : "24"), fontWeight: active ? 600 : 400 }}>
+                    {label}
+                  </button>
+                );
+              })}
+            </div>
           </div>
-          <div className="md:col-span-2">
+          <div>
             <p className="text-sm text-zinc-400 mb-2">Buscar</p>
             <input
               placeholder="Buscar por verbo o significado..."
@@ -483,9 +499,17 @@ export default function VerbsPage() {
           {loading ? "Cargando..." : `Mostrando ${filtered.length} verbo${filtered.length !== 1 ? "s" : ""}`}
         </p>
 
-        {/* Table */}
+        <div className="mb-4 flex gap-2" role="group" aria-label="Vista de verbos">
+          {(["Lista", "Fichas"] as const).map((mode) => (
+            <button key={mode} type="button" aria-pressed={view === mode} onClick={() => setView(mode)}
+              className={`rounded-lg border px-4 py-2 text-sm ${view === mode ? "border-blue-400 bg-blue-500/20 text-blue-100" : "border-white/15 text-zinc-300"}`}>
+              {mode}
+            </button>
+          ))}
+        </div>
+        {view === "Lista" ? (
         <div className="rounded-2xl overflow-hidden" style={cardStyle}>
-          <div className="overflow-x-auto">
+          <div className="study-table-scroll overflow-x-auto">
             <table className="w-full text-sm border-separate border-spacing-y-2">
               <thead>
                 <tr
@@ -519,13 +543,7 @@ export default function VerbsPage() {
                     {filtered.map((v, idx) => (
                       <motion.tr
                         key={v.id}
-                        initial={{ opacity: 0, y: 8 }}
-                        animate={{
-                          opacity: 1,
-                          y: 0,
-                          transition: { duration: 0.25, ease: easeOutCubic, delay: idx * 0.05 },
-                        }}
-                        exit={{ opacity: 0, y: 8, transition: { duration: 0.18, ease: easeOutCubic } }}
+                        ref={observeRow}
                         onClick={() => setSelectedRowId(v.id)}
                         className={cn(
                           "transition-colors row-selectable cursor-pointer",
@@ -565,6 +583,27 @@ export default function VerbsPage() {
             </table>
           </div>
         </div>
+
+        ) : (
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {filtered.map((verb) => (
+              <article key={verb.id} ref={observeRow} className="overflow-hidden rounded-2xl" style={cardStyle}>
+                {verb.image && (
+                  <img src={verb.image} alt={verb.meaning} loading="lazy"
+                    className="h-40 w-full bg-white object-contain" />
+                )}
+                <div className="space-y-1 p-4">
+                  <span className="text-xs" style={{ color: TYPE_BADGE[verb.type].text }}>{TYPE_BADGE[verb.type].label} · {verb.level}</span>
+                  <h2 className="text-xl font-semibold">{verb.base}</h2>
+                  <p>{verb.meaning}</p>
+                  <p className="text-sm text-zinc-400">{verb.phonetic}</p>
+                  <p className="text-sm text-zinc-300">Pasado: {verb.pastSimple || "—"} · Participio: {verb.pastParticiple || "—"}</p>
+                  {verb.examples[0] && <p className="pt-1 text-sm italic text-zinc-400">{verb.examples[0]}</p>}
+                </div>
+              </article>
+            ))}
+          </div>
+        )}
 
         {!loading && filtered.length === 0 && !loadError ? (
           <div
@@ -654,6 +693,11 @@ export default function VerbsPage() {
                 />
               </div>
 
+              <label className="mb-6 block text-sm text-zinc-300">
+                URL de la imagen (opcional)
+                <input type="url" placeholder="https://…" style={inputStyle} value={form.image}
+                  onChange={(e) => setForm((f) => ({ ...f, image: e.target.value }))} />
+              </label>
               {saveError ? (
                 <div className="rounded-xl px-4 py-3 mb-4 text-sm" style={{ background: "rgba(239,68,68,0.12)", border: "1px solid rgba(239,68,68,0.25)" }}>
                   <span className="font-semibold text-red-300">Error:</span>{" "}
@@ -740,7 +784,7 @@ export default function VerbsPage() {
         {currentReview ? (
           <Modal open={reviewOpen} onClose={closeReview} className="max-w-lg" overlayClassName="bg-[#020818]/97">
             <div
-              className="relative rounded-[32px] p-5 sm:p-7 border glow-ring max-h-[calc(100vh-5rem)] overflow-y-auto"
+              className="relative rounded-[32px] p-5 sm:p-7 border glow-ring max-h-[calc(100dvh-1rem)] sm:max-h-[calc(100dvh-5rem)] overflow-y-auto"
               style={{
                 background:
                   "linear-gradient(145deg, rgba(15,23,42,0.75) 0%, rgba(13,27,62,0.92) 60%, rgba(2,8,24,0.92) 100%)",
@@ -783,7 +827,7 @@ export default function VerbsPage() {
                 onMouseMove={setGlowVars}
                 onMouseLeave={clearGlowVars}
               >
-                <div className="flex items-end justify-between gap-4">
+                <div className="flex flex-wrap items-end justify-between gap-4">
                   <div className="min-w-0">
                     <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-none truncate">
                       {currentReview.base}
@@ -822,7 +866,7 @@ export default function VerbsPage() {
               </div>
 
               <div className="mt-5 rounded-[22px] p-5 border glow-ring" style={{ background: "rgba(13,27,62,0.75)", borderColor: "rgba(59,130,246,0.18)" }}>
-                <div className="flex items-center justify-between gap-3 mb-3">
+                <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
                   <p className="text-lg font-bold">Ejemplo</p>
                   <button
                     onClick={() => currentReview.examples?.[0] && speak(currentReview.examples[0])}
@@ -846,7 +890,7 @@ export default function VerbsPage() {
                 )}
               </div>
 
-              <div className="mt-6 flex items-center justify-between gap-3">
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
                 <button
                   onClick={() => setReviewIndex(() => Math.max(0, safeReviewIndex - 1))}
                   disabled={safeReviewIndex === 0}

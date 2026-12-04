@@ -1,0 +1,20 @@
+.tile { --accent: 85 202 255; }
+.tile:nth-child(3n + 2) { --accent: 230 155 255; }
+.tile:nth-child(3n) { --accent: 93 229 160; }
+
+@layer utilities {
+  .tile > :global(.card-interactive)::before {
+    background: radial-gradient(700px circle at var(--mx, 50%) var(--my, 20%), rgb(var(--accent) / 22%), transparent 45%);
+  }
+
+  .tile > :global(.card-interactive):hover,
+  .tile > :global(.card-selected) {
+    border-color: rgb(var(--accent) / 85%) !important;
+    box-shadow:
+      0 0 0 1px rgb(var(--accent) / 60%),
+      0 0 15px 3px rgb(var(--accent) / 50%),
+      0 0 35px 8px rgb(var(--accent) / 25%),
+      0 0 70px 15px rgb(var(--accent) / 10%),
+      0 20px 50px rgb(0 0 0 / 42%) !important;
+  }
+}
