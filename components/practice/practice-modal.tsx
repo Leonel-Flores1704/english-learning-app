@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, X as CloseIcon, RefreshCcw, Shuffle } from "lucide-react";
 import { Modal } from "@/components/ui/modal";
 import { cn } from "@/lib/utils";
@@ -73,6 +73,10 @@ export function PracticeModal({
   const [matchedIds, setMatchedIds] = useState<Set<string>>(() => new Set());
   const [matchShake, setMatchShake] = useState(false);
 
+  const [correctPair, setCorrectPair] = useState<string | null>(null);
+  const pairTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(pairTimer.current), [open]);
+
   // Choice state
   const [choiceSelected, setChoiceSelected] = useState<string | null>(null);
   const [choiceCorrect, setChoiceCorrect] = useState<boolean | null>(null);
@@ -81,6 +85,8 @@ export function PracticeModal({
   const done = open && queue.length > 0 && remaining === 0;
 
   const resetRoundState = () => {
+    window.clearTimeout(pairTimer.current);
+    setCorrectPair(null);
     setMatchLeftSelected(null);
     setMatchRightSelected(null);
     setMatchedIds(new Set());
@@ -151,7 +157,7 @@ export function PracticeModal({
   };
 
   const onPickLeft = (id: string) => {
-    if (matchedIds.has(id)) return;
+    if (correctPair || matchedIds.has(id)) return;
     setMatchLeftSelected(id);
     setMatchRightSelected(null);
     setMatchShake(false);
@@ -159,19 +165,22 @@ export function PracticeModal({
 
   const onPickRight = (id: string) => {
     if (!matchLeftSelected) return;
-    if (matchedIds.has(id)) return;
+    if (correctPair || matchedIds.has(id)) return;
     setMatchRightSelected(id);
 
     if (id === matchLeftSelected) {
-      setMatchedIds((prev) => new Set([...prev, id]));
-      setMatchLeftSelected(null);
-      setMatchRightSelected(null);
+      setCorrectPair(id);
       setMatchShake(false);
-
-      const nextMatched = matchedIds.size + 1;
-      if (nextMatched >= roundItems.length && roundItems.length > 0) {
-        window.setTimeout(() => advance(roundItems.length), 220);
-      }
+      pairTimer.current = window.setTimeout(() => {
+        if (matchedIds.size + 1 === roundItems.length) {
+          advance(roundItems.length);
+        } else {
+          setMatchedIds((prev) => new Set([...prev, id]));
+          setCorrectPair(null);
+          setMatchLeftSelected(null);
+          setMatchRightSelected(null);
+        }
+      }, 420);
       return;
     }
 
@@ -193,24 +202,25 @@ export function PracticeModal({
     if (ok) window.setTimeout(() => advance(1), 260);
   };
 
+  const pairsLeft = roundItems.length - matchedIds.size;
   const headerSubtitle = queue.length === 0
     ? "No hay elementos para practicar."
     : done
       ? "¡Práctica completada!"
       : mode === "match"
-        ? `Match (${Math.min(matchSize, remaining)} pares)`
+        ? `Relacionar · ${pairsLeft} ${pairsLeft === 1 ? "par pendiente" : "pares pendientes"}`
         : "Opción múltiple";
 
   const progressText = queue.length === 0
     ? ""
     : done
       ? `${queue.length} / ${queue.length}`
-      : `${Math.min(queue.length, cursor)} / ${queue.length}`;
+      : `${Math.min(queue.length, cursor + (mode === "match" ? matchedIds.size : 0))} / ${queue.length}`;
 
   return (
     <Modal open={open} onClose={onClose} className="max-w-2xl" overlayClassName="bg-[#020818]/97">
       <div
-        className="relative rounded-[32px] p-5 sm:p-7 border glow-ring max-h-[calc(100vh-5rem)] overflow-y-auto"
+        className="relative rounded-[32px] p-5 sm:p-7 border glow-ring max-h-[calc(100dvh-1rem)] sm:max-h-[calc(100dvh-5rem)] overflow-y-auto overflow-x-hidden"
         style={{
           background:
             "linear-gradient(145deg, rgba(15,23,42,0.78) 0%, rgba(13,27,62,0.94) 60%, rgba(2,8,24,0.94) 100%)",
@@ -221,9 +231,9 @@ export function PracticeModal({
           <CloseIcon size={20} />
         </button>
 
-        <div className="flex items-start justify-between gap-4 pr-8">
+        <div className="flex flex-wrap items-start justify-between gap-2 pr-8 sm:gap-4">
           <div className="min-w-0">
-            <h2 className="text-2xl sm:text-3xl font-bold truncate">{title}</h2>
+            <h2 className="text-xl sm:text-3xl font-bold break-words">{title}</h2>
             <p className="text-sm text-zinc-400 mt-2">{headerSubtitle}</p>
           </div>
           {progressText ? (
@@ -272,28 +282,24 @@ export function PracticeModal({
               <div>
                 <p className="text-xs text-zinc-400 mb-2">{promptLabel}</p>
                 <div className="space-y-3">
-                  {roundItems.map((it) => {
-                    const isMatched = matchedIds.has(it.id);
+                  {roundItems.filter((it) => !matchedIds.has(it.id)).map((it) => {
+                    const correct = correctPair === it.id;
                     const isSelected = matchLeftSelected === it.id;
                     return (
                       <button
                         key={it.id}
                         onClick={() => onPickLeft(it.id)}
-                        disabled={isMatched}
                         className={cn(
-                          "w-full text-left rounded-2xl px-4 py-3 font-semibold transition-all",
-                          "disabled:opacity-50",
-                          isSelected && "ring-2 ring-sky-300/70"
+                          "w-full min-w-0 whitespace-normal [overflow-wrap:anywhere] text-left rounded-2xl px-4 py-3 font-semibold transition-all",
+                          correct ? "ring-2 ring-emerald-400 text-emerald-100 motion-safe:scale-[0.98]" : isSelected && "ring-2 ring-sky-300/70"
                         )}
                         style={{
-                          background: isMatched ? "rgba(34,197,94,0.14)" : "rgba(15,23,42,0.55)",
-                          border: isMatched ? "1px solid rgba(34,197,94,0.22)" : "1px solid rgba(59,130,246,0.12)",
+                          background: correct ? "rgba(16,185,129,0.24)" : "rgba(15,23,42,0.55)",
+                          border: "1px solid rgba(59,130,246,0.12)",
                         }}
                       >
-                        <div className="flex items-center justify-between gap-3">
-                          <span className="truncate">{it.prompt}</span>
-                          {isMatched ? <Check className="text-emerald-300" size={18} /> : null}
-                        </div>
+                        {correct && <Check aria-label="Correcto" size={17} className="mr-2 inline-block text-emerald-300" />}
+                        {it.prompt}
                       </button>
                     );
                   })}
@@ -303,25 +309,25 @@ export function PracticeModal({
               <div>
                 <p className="text-xs text-zinc-400 mb-2">{answerLabel}</p>
                 <div className={cn("space-y-3", matchShake && "animate-[shake_260ms_ease-in-out]")}>
-                  {rightOptions.map((opt) => {
-                    const isMatched = matchedIds.has(opt.id);
+                  {rightOptions.filter((opt) => !matchedIds.has(opt.id)).map((opt) => {
+                    const correct = correctPair === opt.id;
                     const isSelected = matchRightSelected === opt.id;
                     return (
                       <button
-                        key={`${opt.id}-${opt.text}`}
+                        key={`${opt.id}-${correct && <Check aria-label="Correcto" size={17} className="mr-2 inline-block text-emerald-300" />}
+                        {opt.text}`}
                         onClick={() => onPickRight(opt.id)}
-                        disabled={isMatched}
                         className={cn(
-                          "w-full text-left rounded-2xl px-4 py-3 font-semibold transition-all",
-                          "disabled:opacity-50",
-                          isSelected && "ring-2 ring-sky-300/70"
+                          "w-full min-w-0 whitespace-normal [overflow-wrap:anywhere] text-left rounded-2xl px-4 py-3 font-semibold transition-all",
+                          correct ? "ring-2 ring-emerald-400 text-emerald-100 motion-safe:scale-[0.98]" : isSelected && "ring-2 ring-sky-300/70"
                         )}
                         style={{
-                          background: isMatched ? "rgba(34,197,94,0.14)" : "rgba(15,23,42,0.55)",
-                          border: isMatched ? "1px solid rgba(34,197,94,0.22)" : "1px solid rgba(59,130,246,0.12)",
+                          background: correct ? "rgba(16,185,129,0.24)" : "rgba(15,23,42,0.55)",
+                          border: "1px solid rgba(59,130,246,0.12)",
                         }}
                       >
-                        <span className="truncate">{opt.text}</span>
+                        {correct && <Check aria-label="Correcto" size={17} className="mr-2 inline-block text-emerald-300" />}
+                        {opt.text}
                       </button>
                     );
                   })}
