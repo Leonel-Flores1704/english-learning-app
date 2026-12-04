@@ -1,0 +1,1822 @@
+[
+  {
+    "base": "accrue",
+    "type": "REGULAR",
+    "meaning": "acumularse, devengarse",
+    "pastSimple": "accrued",
+    "pastParticiple": "accrued",
+    "level": "C2",
+    "examples": [
+      "Interest accrues on the balance each month.",
+      "She has accrued ten days of paid leave this year."
+    ],
+    "phonetic": "/əˈkruː/",
+    "image": "https://cdn.langeek.co/photo/48239/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "accuse",
+    "type": "REGULAR",
+    "meaning": "Acusar",
+    "pastSimple": "accused",
+    "pastParticiple": "accused",
+    "level": "B2",
+    "examples": [
+      "They accused him of stealing.",
+      "She was falsely accused."
+    ],
+    "phonetic": "/əˈkjuz/",
+    "image": "https://cdn.langeek.co/photo/27427/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "admonish",
+    "type": "REGULAR",
+    "meaning": "amonestar, advertir",
+    "pastSimple": "admonished",
+    "pastParticiple": "admonished",
+    "level": "C2",
+    "examples": [
+      "The teacher admonished the students for interrupting each other.",
+      "She gently admonished her son to be more careful."
+    ],
+    "phonetic": "/ədˈmɑnɪʃ/",
+    "image": "https://cdn.langeek.co/photo/53451/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "agree",
+    "type": "REGULAR",
+    "meaning": "Estar de acuerdo",
+    "pastSimple": "agreed",
+    "pastParticiple": "agreed",
+    "level": "B2",
+    "examples": [
+      "I agree with your proposal.",
+      "They finally agreed on a price."
+    ],
+    "phonetic": "/əˈɡri/",
+    "image": "https://cdn.langeek.co/photo/20770/original/contract?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "amass",
+    "type": "REGULAR",
+    "meaning": "acumular",
+    "pastSimple": "amassed",
+    "pastParticiple": "amassed",
+    "level": "C1",
+    "examples": [
+      "He amassed a large collection of old photographs.",
+      "The team has amassed enough evidence to explain the problem."
+    ],
+    "phonetic": "/əˈmæs/",
+    "image": "https://cdn.langeek.co/photo/48239/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "announce",
+    "type": "REGULAR",
+    "meaning": "Anunciar / Anunciado",
+    "pastSimple": "announced",
+    "pastParticiple": "announced",
+    "level": "B2",
+    "examples": [
+      "The company announced a new product.",
+      "They will announce the winner tomorrow."
+    ],
+    "phonetic": "/əˈnaʊns/",
+    "image": "https://cdn.langeek.co/photo/27888/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "approach",
+    "type": "REGULAR",
+    "meaning": "Acercarse, aproximarse, abordar",
+    "pastSimple": "approached",
+    "pastParticiple": "approached",
+    "level": "B2",
+    "examples": [
+      "The train is approaching the station.",
+      "We need to approach this problem carefully."
+    ],
+    "phonetic": "/əˈproʊtʃ/",
+    "image": "https://cdn.langeek.co/photo/47080/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "argue",
+    "type": "REGULAR",
+    "meaning": "Discutir",
+    "pastSimple": "argued",
+    "pastParticiple": "argued",
+    "level": "B2",
+    "examples": [
+      "They argue about money all the time.",
+      "He argued that the policy was unfair."
+    ],
+    "phonetic": "/ˈɑrɡju/",
+    "image": "https://cdn.langeek.co/photo/65856/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "arouse",
+    "type": "REGULAR",
+    "meaning": "despertar, provocar",
+    "pastSimple": "aroused",
+    "pastParticiple": "aroused",
+    "level": "C1",
+    "examples": [
+      "The strange noise aroused our curiosity.",
+      "Her sudden departure has aroused suspicion."
+    ],
+    "phonetic": "/əˈraʊz/",
+    "image": "https://cdn.langeek.co/photo/62236/original/wake-up?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "beg",
+    "type": "REGULAR",
+    "meaning": "Suplicar, rogar, mendigar",
+    "pastSimple": "begged",
+    "pastParticiple": "begged",
+    "level": "B2",
+    "examples": [
+      "He begged for forgiveness.",
+      "She begged her parents to let her go."
+    ],
+    "phonetic": "/bɛɡ/",
+    "image": "https://cdn.langeek.co/photo/19659/original/beg?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "bet",
+    "type": "IRREGULAR",
+    "meaning": "apostar",
+    "pastSimple": "bet",
+    "pastParticiple": "bet",
+    "level": "B1",
+    "examples": [
+      "I bet you will enjoy this book.",
+      "He bet five dollars that his team would win."
+    ],
+    "phonetic": "/bɛt/",
+    "image": "https://cdn.langeek.co/photo/28379/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "blame",
+    "type": "REGULAR",
+    "meaning": "Culpar, echar la culpa",
+    "pastSimple": "blamed",
+    "pastParticiple": "blamed",
+    "level": "B1",
+    "examples": [
+      "Don't blame me for your mistakes.",
+      "The driver was blamed for the accident.",
+      "Don't blame me for your own mistakes."
+    ],
+    "phonetic": "/bleɪm/",
+    "image": "https://cdn.langeek.co/photo/27427/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "blink",
+    "type": "REGULAR",
+    "meaning": "parpadear",
+    "pastSimple": "blinked",
+    "pastParticiple": "blinked",
+    "level": "B1",
+    "examples": [
+      "She blinked several times in the bright sunlight.",
+      "Try to blink more often when you use a computer."
+    ],
+    "phonetic": "/blɪŋk/",
+    "image": "https://cdn.langeek.co/photo/23001/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "blow",
+    "type": "IRREGULAR",
+    "meaning": "soplar",
+    "pastSimple": "blew",
+    "pastParticiple": "blown",
+    "level": "A2",
+    "examples": [
+      "A strong wind blew through the open window.",
+      "The children have blown all the candles out."
+    ],
+    "phonetic": "/bloʊ/",
+    "image": "https://cdn.langeek.co/photo/61050/original/blow-out?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "breathe",
+    "type": "REGULAR",
+    "meaning": "Respirar",
+    "pastSimple": "breathed",
+    "pastParticiple": "breathed",
+    "level": "B2",
+    "examples": [
+      "Breathe deeply and relax.",
+      "He could hardly breathe in the smoke."
+    ],
+    "phonetic": "/brið/",
+    "image": "https://cdn.langeek.co/photo/17779/original/breathe?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "brew",
+    "type": "REGULAR",
+    "meaning": "Preparar (café/cerveza/pociones), tramar",
+    "pastSimple": "brewed",
+    "pastParticiple": "brewed",
+    "level": "B2",
+    "examples": [
+      "The witcher will brew a potion before the fight."
+    ],
+    "phonetic": "/bruː/",
+    "image": "https://cdn.langeek.co/photo/26992/original/tea?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "can",
+    "type": "MODAL",
+    "meaning": "Poder o saber hacer algo",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "A1",
+    "examples": [
+      "I can swim across the pool.",
+      "Can you open this jar?"
+    ],
+    "phonetic": "/kæn/",
+    "image": "https://cdn.langeek.co/photo/60688/original/swimming?type=jpeg",
+    "audioUrl": "/audio/modals/can.wav"
+  },
+  {
+    "base": "cast",
+    "type": "IRREGULAR",
+    "meaning": "lanzar, elegir elenco",
+    "pastSimple": "cast",
+    "pastParticiple": "cast",
+    "level": "B2",
+    "examples": [
+      "He cast his fishing line into the lake.",
+      "The director cast a local actor as the main character."
+    ],
+    "phonetic": "/kæst/",
+    "image": "https://cdn.langeek.co/photo/62150/original/throw?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "cater",
+    "type": "REGULAR",
+    "meaning": "Satisfacer, proveer / Satisface, provee",
+    "pastSimple": "catered",
+    "pastParticiple": "catered",
+    "level": "B2",
+    "examples": [
+      "The restaurant caters to vegetarians.",
+      "We hired a company to cater the wedding."
+    ],
+    "phonetic": "/ˈkeɪtər/",
+    "image": "https://cdn.langeek.co/photo/47971/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "cherish",
+    "type": "REGULAR",
+    "meaning": "apreciar, valorar",
+    "pastSimple": "cherished",
+    "pastParticiple": "cherished",
+    "level": "C1",
+    "examples": [
+      "I cherish the time I spend with my grandparents.",
+      "She has cherished that letter for many years."
+    ],
+    "phonetic": "/ˈtʃɛrɪʃ/",
+    "image": "https://cdn.langeek.co/photo/48059/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "chop",
+    "type": "REGULAR",
+    "meaning": "Cortar, picar, trocear",
+    "pastSimple": "chopped",
+    "pastParticiple": "chopped",
+    "level": "B2",
+    "examples": [
+      "Chop the onions finely.",
+      "He chopped down the old tree."
+    ],
+    "phonetic": "/tʃɑp/",
+    "image": "https://cdn.langeek.co/photo/20950/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "churn",
+    "type": "REGULAR",
+    "meaning": "batir, agitar",
+    "pastSimple": "churned",
+    "pastParticiple": "churned",
+    "level": "C1",
+    "examples": [
+      "They churned the cream until it became butter.",
+      "The boat's engine churned the water behind us."
+    ],
+    "phonetic": "/tʃɝn/",
+    "image": "https://cdn.langeek.co/photo/48021/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "clash",
+    "type": "REGULAR",
+    "meaning": "Chocar, enfrentarse",
+    "pastSimple": "clashed",
+    "pastParticiple": "clashed",
+    "level": "B2",
+    "examples": [
+      "The protesters clashed with the police.",
+      "Those colors clash terribly."
+    ],
+    "phonetic": "/klæʃ/",
+    "image": "https://cdn.langeek.co/photo/48143/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "clasp",
+    "type": "REGULAR",
+    "meaning": "Abrochar, Abrazar, sujetar",
+    "pastSimple": "clasped",
+    "pastParticiple": "clasped",
+    "level": "B2",
+    "examples": [
+      "He clasped my hand warmly.",
+      "She clasped the necklace around her neck."
+    ],
+    "phonetic": "/klæsp/",
+    "image": "https://cdn.langeek.co/photo/60821/original/hold?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "clutch",
+    "type": "REGULAR",
+    "meaning": "Agarrar, sujetar (generalmente por miedo o ansiedad)",
+    "pastSimple": "clutched",
+    "pastParticiple": "clutched",
+    "level": "B2",
+    "examples": [
+      "He clutched his chest in pain.",
+      "She clutched her purse tightly."
+    ],
+    "phonetic": "/klʌtʃ/",
+    "image": "https://cdn.langeek.co/photo/47054/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "collide",
+    "type": "REGULAR",
+    "meaning": "Chocar, colisionar",
+    "pastSimple": "collided",
+    "pastParticiple": "collided",
+    "level": "B2",
+    "examples": [
+      "Make sure the audio routes don't collide.",
+      "The two cars collided at the intersection."
+    ],
+    "phonetic": "/kəˈlaɪd/",
+    "image": "https://cdn.langeek.co/photo/30050/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "condemn",
+    "type": "REGULAR",
+    "meaning": "condenar",
+    "pastSimple": "condemned",
+    "pastParticiple": "condemned",
+    "level": "B2",
+    "examples": [
+      "The mayor condemned the attack on the library.",
+      "The judge condemned the prisoner to life in prison."
+    ],
+    "phonetic": "/kənˈdɛm/",
+    "image": "https://cdn.langeek.co/photo/55025/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "could",
+    "type": "MODAL",
+    "meaning": "Podía o sabía hacer algo; podría, para pedir algo con cortesía",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "A2",
+    "examples": [
+      "I could ride a bike when I was six.",
+      "Could you pass me the salt?"
+    ],
+    "phonetic": "/kʊd/",
+    "image": "https://cdn.langeek.co/photo/29364/original/?type=jpeg",
+    "audioUrl": "/audio/modals/could.wav"
+  },
+  {
+    "base": "crawl",
+    "type": "REGULAR",
+    "meaning": "gatear, arrastrarse",
+    "pastSimple": "crawled",
+    "pastParticiple": "crawled",
+    "level": "B1",
+    "examples": [
+      "The baby crawled across the living room.",
+      "We had to crawl under the fence to retrieve the ball."
+    ],
+    "phonetic": "/krɔl/",
+    "image": "https://cdn.langeek.co/photo/22953/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "criticize",
+    "type": "REGULAR",
+    "meaning": "criticar",
+    "pastSimple": "criticized",
+    "pastParticiple": "criticized",
+    "level": "B1",
+    "examples": [
+      "She criticized the plan because it was too expensive.",
+      "It is easier to criticize an idea than to improve it."
+    ],
+    "phonetic": "/ˈkrɪtɪsaɪz/",
+    "image": "https://cdn.langeek.co/photo/55010/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "deny",
+    "type": "REGULAR",
+    "meaning": "Negar",
+    "pastSimple": "denied",
+    "pastParticiple": "denied",
+    "level": "B2",
+    "examples": [
+      "He denied the allegations.",
+      "She was denied access to the building."
+    ],
+    "phonetic": "/dɪˈnaɪ/",
+    "image": "https://cdn.langeek.co/photo/46720/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "desire",
+    "type": "REGULAR",
+    "meaning": "Desear",
+    "pastSimple": "desired",
+    "pastParticiple": "desired",
+    "level": "B2",
+    "examples": [
+      "He desires a better job.",
+      "She has everything she could possibly desire."
+    ],
+    "phonetic": "/dɪˈzaɪər/",
+    "image": "https://cdn.langeek.co/photo/67937/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "devote",
+    "type": "REGULAR",
+    "meaning": "dedicar",
+    "pastSimple": "devoted",
+    "pastParticiple": "devoted",
+    "level": "B2",
+    "examples": [
+      "I devote twenty minutes a day to practicing English.",
+      "She devoted her career to helping children learn."
+    ],
+    "phonetic": "/dɪˈvoʊt/",
+    "image": "https://cdn.langeek.co/photo/59112/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "dig",
+    "type": "IRREGULAR",
+    "meaning": "Cavar, excavar",
+    "pastSimple": "dug",
+    "pastParticiple": "dug",
+    "level": "B2",
+    "examples": [
+      "The dog likes to dig in the yard.",
+      "We need to dig a deeper hole."
+    ],
+    "phonetic": "/dɪɡ/",
+    "image": "https://cdn.langeek.co/photo/22670/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "discharge",
+    "type": "REGULAR",
+    "meaning": "descargar, despedir",
+    "pastSimple": "discharged",
+    "pastParticiple": "discharged",
+    "level": "B2",
+    "examples": [
+      "The hospital discharged him after two days of observation.",
+      "The factory must not discharge waste into the river."
+    ],
+    "phonetic": "/dɪsˈtʃɑrdʒ/",
+    "image": "https://cdn.langeek.co/photo/58273/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "draw",
+    "type": "IRREGULAR",
+    "meaning": "Dibujar, atraer, sacar",
+    "pastSimple": "drew",
+    "pastParticiple": "drawn",
+    "level": "B2",
+    "examples": [
+      "She likes to draw portraits.",
+      "The game drew a large crowd."
+    ],
+    "phonetic": "/drɔ/",
+    "image": "https://cdn.langeek.co/photo/51686/original/drawing?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "earn",
+    "type": "REGULAR",
+    "meaning": "Ganar / Ganancia, beneficio, ganar",
+    "pastSimple": "earned",
+    "pastParticiple": "earned",
+    "level": "B2",
+    "examples": [
+      "She earns a good salary.",
+      "He earned their respect."
+    ],
+    "phonetic": "/ɜrn/",
+    "image": "https://cdn.langeek.co/photo/61758/original/earn?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "emerge",
+    "type": "REGULAR",
+    "meaning": "Surgir, emerger, aparecer",
+    "pastSimple": "emerged",
+    "pastParticiple": "emerged",
+    "level": "B2",
+    "examples": [
+      "The sun emerged from behind the clouds.",
+      "New details have emerged about the case."
+    ],
+    "phonetic": "/ɪˈmɜrdʒ/",
+    "image": "https://cdn.langeek.co/photo/50257/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "encompass",
+    "type": "REGULAR",
+    "meaning": "abarcar, incluir",
+    "pastSimple": "encompassed",
+    "pastParticiple": "encompassed",
+    "level": "C1",
+    "examples": [
+      "The course encompasses reading, writing, and conversation.",
+      "The original plan encompassed three different projects."
+    ],
+    "phonetic": "/ɪnˈkʌmpəs/",
+    "image": "https://cdn.langeek.co/photo/43192/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "encompasses",
+    "type": "REGULAR",
+    "meaning": "abarca, incluye",
+    "pastSimple": "encompassed",
+    "pastParticiple": "encompassed",
+    "level": "C1",
+    "examples": [
+      "Her new role encompasses training and customer support.",
+      "The park encompasses a lake and several walking trails."
+    ],
+    "phonetic": "/ɪnˈkʌmpəsɪz/",
+    "image": "https://cdn.langeek.co/photo/43192/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "encounter",
+    "type": "REGULAR",
+    "meaning": "Encontrar, toparse con, enfrentar",
+    "pastSimple": "encountered",
+    "pastParticiple": "encountered",
+    "level": "B2",
+    "examples": [
+      "We might encounter some problems along the way."
+    ],
+    "phonetic": "/ɪnˈkaʊntər/",
+    "image": "https://cdn.langeek.co/photo/59082/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "enforce",
+    "type": "REGULAR",
+    "meaning": "Hacer cumplir, imponer, aplicar (ley, etc.)",
+    "pastSimple": "enforced",
+    "pastParticiple": "enforced",
+    "level": "B2",
+    "examples": [
+      "The police enforce the law.",
+      "It is hard to enforce these new rules."
+    ],
+    "phonetic": "/ɪnˈfɔrs/",
+    "image": "https://cdn.langeek.co/photo/27692/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "engage",
+    "type": "REGULAR",
+    "meaning": "Comprometer, involucrar, contratar",
+    "pastSimple": "engaged",
+    "pastParticiple": "engaged",
+    "level": "B2",
+    "examples": [
+      "The new UI components engage the users better.",
+      "We need to engage with our customers."
+    ],
+    "phonetic": "/ɪnˈɡeɪdʒ/",
+    "image": "https://cdn.langeek.co/photo/72980/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "enhance",
+    "type": "REGULAR",
+    "meaning": "mejorar, realzar",
+    "pastSimple": "enhanced",
+    "pastParticiple": "enhanced",
+    "level": "B2",
+    "examples": [
+      "Fresh herbs enhance the flavor of this soup.",
+      "The new lighting has enhanced the appearance of the room."
+    ],
+    "phonetic": "/ɪnˈhæns/",
+    "image": "https://cdn.langeek.co/photo/51896/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "fade",
+    "type": "REGULAR",
+    "meaning": "Desvanecerse, decolorarse",
+    "pastSimple": "faded",
+    "pastParticiple": "faded",
+    "level": "B2",
+    "examples": [
+      "The colors of the painting will fade in the sun."
+    ],
+    "phonetic": "/feɪd/",
+    "image": "https://cdn.langeek.co/photo/52177/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "fetch",
+    "type": "REGULAR",
+    "meaning": "Ir a buscar, traer",
+    "pastSimple": "fetched",
+    "pastParticiple": "fetched",
+    "level": "B1",
+    "examples": [
+      "Could you fetch my glasses from the bedroom?"
+    ],
+    "phonetic": "/fɛtʃ/",
+    "image": "https://cdn.langeek.co/photo/31522/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "fit",
+    "type": "IRREGULAR",
+    "meaning": "Encajar, quedar bien (talla), ajustar",
+    "pastSimple": "fit",
+    "pastParticiple": "fit",
+    "level": "A2",
+    "examples": [
+      "This shirt doesn't fit me anymore."
+    ],
+    "phonetic": "/fɪt/",
+    "image": "https://cdn.langeek.co/photo/39185/original/fit?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "fulfill",
+    "type": "REGULAR",
+    "meaning": "Cumplir, realizar",
+    "pastSimple": "fulfilled",
+    "pastParticiple": "fulfilled",
+    "level": "B2",
+    "examples": [
+      "The new database schema fulfills all our requirements.",
+      "He fulfilled his promise."
+    ],
+    "phonetic": "/fʊlˈfɪl/",
+    "image": "https://cdn.langeek.co/photo/42416/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "furnish",
+    "type": "REGULAR",
+    "meaning": "Suministrar, amueblar / Suministra, amuebla",
+    "pastSimple": "furnished",
+    "pastParticiple": "furnished",
+    "level": "B2",
+    "examples": [
+      "They will furnish the apartment with modern furniture.",
+      "The hotel furnishes towels for all guests."
+    ],
+    "phonetic": "/ˈfɜrnɪʃ/",
+    "image": "https://cdn.langeek.co/photo/32624/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "gnaw",
+    "type": "REGULAR",
+    "meaning": "roer, carcomer",
+    "pastSimple": "gnawed",
+    "pastParticiple": "gnawed",
+    "level": "C1",
+    "examples": [
+      "The puppy gnawed on the wooden chair leg.",
+      "Doubts about the decision continued to gnaw at her."
+    ],
+    "phonetic": "/nɔ/",
+    "image": "https://cdn.langeek.co/photo/59503/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "grant",
+    "type": "REGULAR",
+    "meaning": "conceder, otorgar",
+    "pastSimple": "granted",
+    "pastParticiple": "granted",
+    "level": "B2",
+    "examples": [
+      "The school granted her a scholarship.",
+      "Only the administrator can grant access to this folder."
+    ],
+    "phonetic": "/ɡrænt/",
+    "image": "https://cdn.langeek.co/photo/31528/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "grasp",
+    "type": "REGULAR",
+    "meaning": "Comprender",
+    "pastSimple": "grasped",
+    "pastParticiple": "grasped",
+    "level": "B2",
+    "examples": [
+      "He grasped my arm firmly.",
+      "I finally grasped the concept."
+    ],
+    "phonetic": "/ɡræsp/",
+    "image": "https://cdn.langeek.co/photo/61086/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "grip",
+    "type": "REGULAR",
+    "meaning": "Agarrar, sujetar",
+    "pastSimple": "gripped",
+    "pastParticiple": "gripped",
+    "level": "B2",
+    "examples": [
+      "Grip the bat firmly.",
+      "Fear gripped the city."
+    ],
+    "phonetic": "/ɡrɪp/",
+    "image": "https://cdn.langeek.co/photo/47054/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "hand",
+    "type": "REGULAR",
+    "meaning": "entregar",
+    "pastSimple": "handed",
+    "pastParticiple": "handed",
+    "level": "A2",
+    "examples": [
+      "Could you hand me the blue notebook?",
+      "She handed the keys to the receptionist."
+    ],
+    "phonetic": "/hænd/",
+    "image": "https://cdn.langeek.co/photo/53085/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "handle",
+    "type": "REGULAR",
+    "meaning": "Manejar, gestionar, tratar",
+    "pastSimple": "handled",
+    "pastParticiple": "handled",
+    "level": "B2",
+    "examples": [
+      "Can you handle the backend logic?",
+      "Handle the glass carefully."
+    ],
+    "phonetic": "/ˈhændəl/",
+    "image": "https://cdn.langeek.co/photo/43614/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "harangue",
+    "type": "REGULAR",
+    "meaning": "arengar, sermonear",
+    "pastSimple": "harangued",
+    "pastParticiple": "harangued",
+    "level": "C2",
+    "examples": [
+      "The manager harangued the staff about arriving late.",
+      "He kept haranguing us instead of listening to our explanation."
+    ],
+    "phonetic": "/həˈræŋ/",
+    "image": "https://cdn.langeek.co/photo/37316/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "highlight",
+    "type": "REGULAR",
+    "meaning": "Resaltar, subrayar, destacar",
+    "pastSimple": "highlighted",
+    "pastParticiple": "highlighted",
+    "level": "B2",
+    "examples": [
+      "Please highlight the syntax errors in the code.",
+      "The report highlights the need for better security."
+    ],
+    "phonetic": "/ˈhaɪˌlaɪt/",
+    "image": "https://cdn.langeek.co/photo/52835/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "hire",
+    "type": "REGULAR",
+    "meaning": "Contratar, alquilar",
+    "pastSimple": "hired",
+    "pastParticiple": "hired",
+    "level": "B2",
+    "examples": [
+      "They plan to hire 50 new employees.",
+      "We hired a lawyer to help us."
+    ],
+    "phonetic": "/ˈhaɪər/",
+    "image": "https://cdn.langeek.co/photo/61764/original/hire?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "inquire",
+    "type": "REGULAR",
+    "meaning": "Preguntar, investigar, indagar",
+    "pastSimple": "inquired",
+    "pastParticiple": "inquired",
+    "level": "B2",
+    "examples": [
+      "I am calling to inquire about the job opening.",
+      "She inquired whether the train was on time."
+    ],
+    "phonetic": "/ɪnˈkwaɪər/",
+    "image": "https://cdn.langeek.co/photo/55232/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "jog",
+    "type": "REGULAR",
+    "meaning": "Trotar",
+    "pastSimple": "jogged",
+    "pastParticiple": "jogged",
+    "level": "B2",
+    "examples": [
+      "I jog every morning to stay fit.",
+      "A quick walk might jog your memory."
+    ],
+    "phonetic": "/dʒɑɡ/",
+    "image": "https://cdn.langeek.co/photo/62220/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "land",
+    "type": "REGULAR",
+    "meaning": "Aterrizar / Conseguir (un trabajo)",
+    "pastSimple": "landed",
+    "pastParticiple": "landed",
+    "level": "A2",
+    "examples": [
+      "The plane will land in 20 minutes.",
+      "She finally landed her dream job."
+    ],
+    "phonetic": "/lænd/",
+    "image": "https://cdn.langeek.co/photo/61654/original/land?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "lay",
+    "type": "IRREGULAR",
+    "meaning": "Poner, colocar, tender",
+    "pastSimple": "laid",
+    "pastParticiple": "laid",
+    "level": "B2",
+    "examples": [
+      "Lay the book on the table.",
+      "The chicken lays an egg every day."
+    ],
+    "phonetic": "/leɪ/",
+    "image": "https://cdn.langeek.co/photo/21224/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "leverage",
+    "type": "REGULAR",
+    "meaning": "Aprovechar, potenciar, sacar partido de",
+    "pastSimple": "leveraged",
+    "pastParticiple": "leveraged",
+    "level": "C1",
+    "examples": [
+      "We need to leverage our resources to win the project."
+    ],
+    "phonetic": "/ˈlɛvərɪdʒ/",
+    "image": "https://cdn.langeek.co/photo/60041/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "loathe",
+    "type": "REGULAR",
+    "meaning": "detestar",
+    "pastSimple": "loathed",
+    "pastParticiple": "loathed",
+    "level": "C1",
+    "examples": [
+      "I loathe waiting in long lines.",
+      "She has always loathed cruelty to animals."
+    ],
+    "phonetic": "/loʊð/",
+    "image": "https://cdn.langeek.co/photo/52101/original/disgust?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "may",
+    "type": "MODAL",
+    "meaning": "Puede que algo ocurra; poder hacer algo con permiso",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "A2",
+    "examples": [
+      "It may rain this afternoon.",
+      "May I sit here?"
+    ],
+    "phonetic": "/meɪ/",
+    "image": "https://cdn.langeek.co/photo/60690/original/?type=jpeg",
+    "audioUrl": "/audio/modals/may.wav"
+  },
+  {
+    "base": "might",
+    "type": "MODAL",
+    "meaning": "Podría ocurrir algo; quizá",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "B1",
+    "examples": [
+      "It might snow tonight.",
+      "We might stay home tomorrow."
+    ],
+    "phonetic": "/maɪt/",
+    "image": "https://cdn.langeek.co/photo/62148/original/snowfall?type=jpeg",
+    "audioUrl": "/audio/modals/might.wav"
+  },
+  {
+    "base": "must",
+    "type": "MODAL",
+    "meaning": "Deber o tener que; expresar una deducción firme",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "A2",
+    "examples": [
+      "Drivers must stop at a red light.",
+      "The lights are on; someone must be home."
+    ],
+    "phonetic": "/mʌst/",
+    "image": "https://cdn.langeek.co/photo/21493/original/?type=jpeg",
+    "audioUrl": "/audio/modals/must.wav"
+  },
+  {
+    "base": "nag",
+    "type": "REGULAR",
+    "meaning": "reprender insistentemente",
+    "pastSimple": "nagged",
+    "pastParticiple": "nagged",
+    "level": "C1",
+    "examples": [
+      "Please stop nagging me about the dishes.",
+      "A small doubt nagged at him throughout the meeting."
+    ],
+    "phonetic": "/næɡ/",
+    "image": "https://cdn.langeek.co/photo/28065/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "near",
+    "type": "REGULAR",
+    "meaning": "Acercarse / Se acercó",
+    "pastSimple": "neared",
+    "pastParticiple": "neared",
+    "level": "B2",
+    "examples": [
+      "The project is nearing completion.",
+      "As we neared the city, traffic got worse."
+    ],
+    "phonetic": "/nɪr/",
+    "image": "https://cdn.langeek.co/photo/47080/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "neglect",
+    "type": "REGULAR",
+    "meaning": "descuidar",
+    "pastSimple": "neglected",
+    "pastParticiple": "neglected",
+    "level": "B2",
+    "examples": [
+      "Do not neglect your health when work gets busy.",
+      "He neglected to mention that the office would be closed."
+    ],
+    "phonetic": "/nɪˈɡlɛkt/",
+    "image": "https://cdn.langeek.co/photo/52153/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "nod",
+    "type": "REGULAR",
+    "meaning": "asentir con la cabeza",
+    "pastSimple": "nodded",
+    "pastParticiple": "nodded",
+    "level": "B1",
+    "examples": [
+      "She nodded to show that she understood.",
+      "He nodded in agreement when I suggested a break."
+    ],
+    "phonetic": "/nɑd/",
+    "image": "https://cdn.langeek.co/photo/23009/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "notice",
+    "type": "REGULAR",
+    "meaning": "Notar, darse cuenta, observar",
+    "pastSimple": "noticed",
+    "pastParticiple": "noticed",
+    "level": "B2",
+    "examples": [
+      "Did you notice his new haircut?",
+      "I didn't notice any changes."
+    ],
+    "phonetic": "/ˈnoʊtɪs/",
+    "image": "https://cdn.langeek.co/photo/61236/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "nourish",
+    "type": "REGULAR",
+    "meaning": "nutrir",
+    "pastSimple": "nourished",
+    "pastParticiple": "nourished",
+    "level": "C1",
+    "examples": [
+      "Healthy meals nourish the body.",
+      "Good teachers nourish their students' curiosity."
+    ],
+    "phonetic": "/ˈnɝɪʃ/",
+    "image": "https://cdn.langeek.co/photo/59054/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "outperform",
+    "type": "REGULAR",
+    "meaning": "Superar en rendimiento",
+    "pastSimple": "outperformed",
+    "pastParticiple": "outperformed",
+    "level": "B2",
+    "examples": [
+      "The new deep learning model outperforms the old one.",
+      "Our company outperformed the competitors."
+    ],
+    "phonetic": "/ˌaʊtpərˈfɔrm/",
+    "image": "https://cdn.langeek.co/photo/59612/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "overcome",
+    "type": "REGULAR",
+    "meaning": "superar",
+    "pastSimple": "overcame",
+    "pastParticiple": "overcome",
+    "level": "B1",
+    "examples": [
+      "She overcame her fear of speaking in public.",
+      "We have overcome several technical problems this week."
+    ],
+    "phonetic": "/ˌoʊvɚˈkʌm/",
+    "image": "https://cdn.langeek.co/photo/40529/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "oversee",
+    "type": "IRREGULAR",
+    "meaning": "Supervisar, vigilar",
+    "pastSimple": "oversaw",
+    "pastParticiple": "overseen",
+    "level": "B2",
+    "examples": [
+      "He oversees the architectural engineering of the system.",
+      "She oversees the daily operations."
+    ],
+    "phonetic": "/ˌoʊvərˈsi/",
+    "image": "https://cdn.langeek.co/photo/59860/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "persuade",
+    "type": "REGULAR",
+    "meaning": "persuadir",
+    "pastSimple": "persuaded",
+    "pastParticiple": "persuaded",
+    "level": "B1",
+    "examples": [
+      "We persuaded him to join our study group.",
+      "She could not persuade me that the plan would work."
+    ],
+    "phonetic": "/pɚˈsweɪd/",
+    "image": "https://cdn.langeek.co/photo/52709/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "praise",
+    "type": "REGULAR",
+    "meaning": "elogiar",
+    "pastSimple": "praised",
+    "pastParticiple": "praised",
+    "level": "B1",
+    "examples": [
+      "The teacher praised her for asking a thoughtful question.",
+      "Customers have praised the team's quick response."
+    ],
+    "phonetic": "/preɪz/",
+    "image": "https://cdn.langeek.co/photo/19374/original/admire?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "preen",
+    "type": "REGULAR",
+    "meaning": "Acicalarse, presumir",
+    "pastSimple": "preened",
+    "pastParticiple": "preened",
+    "level": "C2",
+    "examples": [
+      "The bird preened its beautiful feathers."
+    ],
+    "phonetic": "/priːn/",
+    "image": "https://cdn.langeek.co/photo/34361/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "realize",
+    "type": "REGULAR",
+    "meaning": "Darse cuenta",
+    "pastSimple": "realized",
+    "pastParticiple": "realized",
+    "level": "B2",
+    "examples": [
+      "I didn't realize it was so late.",
+      "She finally realized her dream of opening a bakery."
+    ],
+    "phonetic": "/ˈriəˌlaɪz/",
+    "image": "https://cdn.langeek.co/photo/61086/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "reap",
+    "type": "REGULAR",
+    "meaning": "cosechar, obtener",
+    "pastSimple": "reaped",
+    "pastParticiple": "reaped",
+    "level": "C1",
+    "examples": [
+      "The farmers reaped the wheat before the rain arrived.",
+      "You will reap the benefits of practicing every day."
+    ],
+    "phonetic": "/riːp/",
+    "image": "https://cdn.langeek.co/photo/19598/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "rebuke",
+    "type": "REGULAR",
+    "meaning": "reprender",
+    "pastSimple": "rebuked",
+    "pastParticiple": "rebuked",
+    "level": "C1",
+    "examples": [
+      "The coach rebuked the player for insulting the referee.",
+      "She calmly rebuked him for sharing private information."
+    ],
+    "phonetic": "/rɪˈbjuːk/",
+    "image": "https://cdn.langeek.co/photo/44012/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "regard",
+    "type": "REGULAR",
+    "meaning": "Considerar, ver, respetar",
+    "pastSimple": "regarded",
+    "pastParticiple": "regarded",
+    "level": "B2",
+    "examples": [
+      "He is highly regarded in his field.",
+      "Please regard this as a formal warning."
+    ],
+    "phonetic": "/rɪˈɡɑrd/",
+    "image": "https://cdn.langeek.co/photo/61058/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "regret",
+    "type": "REGULAR",
+    "meaning": "Arrepentirse, lamentar",
+    "pastSimple": "regretted",
+    "pastParticiple": "regretted",
+    "level": "B1",
+    "examples": [
+      "I regret not studying harder.",
+      "He will regret that decision.",
+      "I completely regret my decision."
+    ],
+    "phonetic": "/rɪˈɡrɛt/",
+    "image": "https://cdn.langeek.co/photo/48221/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "relay",
+    "type": "REGULAR",
+    "meaning": "transmitir, retransmitir",
+    "pastSimple": "relayed",
+    "pastParticiple": "relayed",
+    "level": "B2",
+    "examples": [
+      "Please relay this message to the rest of the team.",
+      "She relayed the instructions clearly over the radio."
+    ],
+    "phonetic": "/rɪˈleɪ/",
+    "image": "https://cdn.langeek.co/photo/44786/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "remind",
+    "type": "REGULAR",
+    "meaning": "Recordar (algo a alguien)",
+    "pastSimple": "reminded",
+    "pastParticiple": "reminded",
+    "level": "B1",
+    "examples": [
+      "Please remind me to call my mother."
+    ],
+    "phonetic": "/rɪˈmaɪnd/",
+    "image": "https://cdn.langeek.co/photo/27900/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "reside",
+    "type": "REGULAR",
+    "meaning": "Residir, radicar",
+    "pastSimple": "resided",
+    "pastParticiple": "resided",
+    "level": "C1",
+    "examples": [
+      "My grandparents reside in a quiet village near the mountains."
+    ],
+    "phonetic": "/rɪˈzaɪd/",
+    "image": "https://cdn.langeek.co/photo/73768/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "resound",
+    "type": "REGULAR",
+    "meaning": "Resonar, retumbar",
+    "pastSimple": "resounded",
+    "pastParticiple": "resounded",
+    "level": "B2",
+    "examples": [
+      "The hall resounded with cheers.",
+      "The music resounded throughout the building."
+    ],
+    "phonetic": "/rɪˈzaʊnd/",
+    "image": "https://cdn.langeek.co/photo/58849/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "reverberate",
+    "type": "REGULAR",
+    "meaning": "Resonar, repercutir",
+    "pastSimple": "reverberated",
+    "pastParticiple": "reverberated",
+    "level": "B2",
+    "examples": [
+      "The explosion reverberated through the valley.",
+      "His words reverberated in my mind."
+    ],
+    "phonetic": "/rɪˈvɜrbəˌreɪt/",
+    "image": "https://cdn.langeek.co/photo/58849/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "rise",
+    "type": "IRREGULAR",
+    "meaning": "Subir, levantarse, aumentar",
+    "pastSimple": "rose",
+    "pastParticiple": "risen",
+    "level": "B2",
+    "examples": [
+      "The sun rises in the east.",
+      "House prices continue to rise."
+    ],
+    "phonetic": "/raɪz/",
+    "image": "https://cdn.langeek.co/photo/61142/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "roam",
+    "type": "REGULAR",
+    "meaning": "Vagar",
+    "pastSimple": "roamed",
+    "pastParticiple": "roamed",
+    "level": "B2",
+    "examples": [
+      "Wild horses roam the plains.",
+      "We spent the afternoon roaming around the city."
+    ],
+    "phonetic": "/roʊm/",
+    "image": "https://cdn.langeek.co/photo/61658/original/wander?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "scold",
+    "type": "REGULAR",
+    "meaning": "reprender",
+    "pastSimple": "scolded",
+    "pastParticiple": "scolded",
+    "level": "B2",
+    "examples": [
+      "His mother scolded him for leaving the door open.",
+      "There is no need to scold her for an honest mistake."
+    ],
+    "phonetic": "/skoʊld/",
+    "image": "https://cdn.langeek.co/photo/43612/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "seek",
+    "type": "IRREGULAR",
+    "meaning": "Buscar, solicitar",
+    "pastSimple": "sought",
+    "pastParticiple": "sought",
+    "level": "B2",
+    "examples": [
+      "They are seeking new investors.",
+      "Seek professional advice if you are unsure."
+    ],
+    "phonetic": "/sik/",
+    "image": "https://cdn.langeek.co/photo/51380/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "shall",
+    "type": "MODAL",
+    "meaning": "Sirve para proponer u ofrecer algo con I o we",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "B1",
+    "examples": [
+      "Shall we leave now?",
+      "Shall I open the window?"
+    ],
+    "phonetic": "/ʃæl/",
+    "image": "https://cdn.langeek.co/photo/61708/original/leave?type=jpeg",
+    "audioUrl": "/audio/modals/shall.wav"
+  },
+  {
+    "base": "should",
+    "type": "MODAL",
+    "meaning": "Debería, para dar un consejo o expresar una expectativa",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "A2",
+    "examples": [
+      "You should rest after the race.",
+      "The package should arrive today."
+    ],
+    "phonetic": "/ʃʊd/",
+    "image": "https://cdn.langeek.co/photo/48615/original/rest?type=jpeg",
+    "audioUrl": "/audio/modals/should.wav"
+  },
+  {
+    "base": "shout",
+    "type": "REGULAR",
+    "meaning": "gritar",
+    "pastSimple": "shouted",
+    "pastParticiple": "shouted",
+    "level": "A2",
+    "examples": [
+      "She shouted for help when she saw the fire.",
+      "You do not need to shout; I can hear you."
+    ],
+    "phonetic": "/ʃaʊt/",
+    "image": "https://cdn.langeek.co/photo/61152/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "smash",
+    "type": "REGULAR",
+    "meaning": "Romper, golpear fuerte, aplastar",
+    "pastSimple": "smashed",
+    "pastParticiple": "smashed",
+    "level": "B2",
+    "examples": [
+      "He smashed the window with a rock.",
+      "The car smashed into a tree."
+    ],
+    "phonetic": "/smæʃ/",
+    "image": "https://cdn.langeek.co/photo/73486/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "sputter",
+    "type": "REGULAR",
+    "meaning": "chisporrotear, farfullar",
+    "pastSimple": "sputtered",
+    "pastParticiple": "sputtered",
+    "level": "C1",
+    "examples": [
+      "The old engine sputtered and then stopped.",
+      "He sputtered with anger when he heard the accusation."
+    ],
+    "phonetic": "/ˈspʌtɚ/",
+    "image": "https://cdn.langeek.co/photo/47566/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "stand",
+    "type": "IRREGULAR",
+    "meaning": "estar de pie",
+    "pastSimple": "stood",
+    "pastParticiple": "stood",
+    "level": "A1",
+    "examples": [
+      "We stood outside the station for ten minutes.",
+      "She has stood by the window since the bus arrived."
+    ],
+    "phonetic": "/stænd/",
+    "image": "https://cdn.langeek.co/photo/48645/original/stand?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "stretch",
+    "type": "REGULAR",
+    "meaning": "Estirarse",
+    "pastSimple": "stretched",
+    "pastParticiple": "stretched",
+    "level": "B2",
+    "examples": [
+      "Stretch your arms above your head.",
+      "The budget won't stretch that far."
+    ],
+    "phonetic": "/strɛtʃ/",
+    "image": "https://cdn.langeek.co/photo/28129/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "struggle",
+    "type": "REGULAR",
+    "meaning": "Luchar, esforzarse, batallar",
+    "pastSimple": "struggled",
+    "pastParticiple": "struggled",
+    "level": "B2",
+    "examples": [
+      "She struggled to open the jar.",
+      "Many families struggle to pay the bills."
+    ],
+    "phonetic": "/ˈstrʌɡəl/",
+    "image": "https://cdn.langeek.co/photo/70803/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "study",
+    "type": "REGULAR",
+    "meaning": "estudiar",
+    "pastSimple": "studied",
+    "pastParticiple": "studied",
+    "level": "A1",
+    "examples": [
+      "I study English for half an hour every evening.",
+      "She studied the instructions before assembling the desk."
+    ],
+    "phonetic": "/ˈstʌdi/",
+    "image": "https://cdn.langeek.co/photo/60718/original/read?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "suit",
+    "type": "REGULAR",
+    "meaning": "Venir bien, convenir, ser adecuado",
+    "pastSimple": "suited",
+    "pastParticiple": "suited",
+    "level": "B2",
+    "examples": [
+      "That jacket suits you well.",
+      "We can arrange a time to suit your schedule."
+    ],
+    "phonetic": "/sut/",
+    "image": "https://cdn.langeek.co/photo/71664/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "sweep",
+    "type": "IRREGULAR",
+    "meaning": "barrer, arrasar",
+    "pastSimple": "swept",
+    "pastParticiple": "swept",
+    "level": "B1",
+    "examples": [
+      "He swept the kitchen floor after dinner.",
+      "Strong winds have swept across the coast all morning."
+    ],
+    "phonetic": "/swiːp/",
+    "image": "https://cdn.langeek.co/photo/21114/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "threaten",
+    "type": "REGULAR",
+    "meaning": "Amenazar / Amenazado, en peligro",
+    "pastSimple": "threatened",
+    "pastParticiple": "threatened",
+    "level": "B2",
+    "examples": [
+      "The dark clouds threaten rain.",
+      "He threatened to call the police."
+    ],
+    "phonetic": "/ˈθrɛtən/",
+    "image": "https://cdn.langeek.co/photo/28071/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "tie",
+    "type": "REGULAR",
+    "meaning": "atar, empatar",
+    "pastSimple": "tied",
+    "pastParticiple": "tied",
+    "level": "A2",
+    "examples": [
+      "She tied a ribbon around the gift.",
+      "The two teams tied in the final game of the season."
+    ],
+    "phonetic": "/taɪ/",
+    "image": "https://cdn.langeek.co/photo/61158/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "tour",
+    "type": "REGULAR",
+    "meaning": "recorrer, hacer un tour",
+    "pastSimple": "toured",
+    "pastParticiple": "toured",
+    "level": "A2",
+    "examples": [
+      "We toured the museum with a local guide.",
+      "The band will tour the United States next summer."
+    ],
+    "phonetic": "/tʊr/",
+    "image": "https://cdn.langeek.co/photo/68362/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "treat",
+    "type": "REGULAR",
+    "meaning": "Tratar, invitar",
+    "pastSimple": "treated",
+    "pastParticiple": "treated",
+    "level": "B2",
+    "examples": [
+      "She treats her employees well.",
+      "He was treated for minor injuries."
+    ],
+    "phonetic": "/trit/",
+    "image": "https://cdn.langeek.co/photo/43708/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "tremble",
+    "type": "REGULAR",
+    "meaning": "Temblar",
+    "pastSimple": "trembled",
+    "pastParticiple": "trembled",
+    "level": "B2",
+    "examples": [
+      "Her hands began to tremble.",
+      "The ground trembled during the earthquake."
+    ],
+    "phonetic": "/ˈtrɛmbəl/",
+    "image": "https://cdn.langeek.co/photo/47014/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "troubleshoot",
+    "type": "IRREGULAR",
+    "meaning": "Solucionar problemas, diagnosticar fallas",
+    "pastSimple": "troubleshot",
+    "pastParticiple": "troubleshot",
+    "level": "B2",
+    "examples": [
+      "I need to troubleshoot this network issue.",
+      "We spent hours troubleshooting the software bug."
+    ],
+    "phonetic": "/ˈtrʌbəlˌʃut/",
+    "image": "https://cdn.langeek.co/photo/53134/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "unravel",
+    "type": "REGULAR",
+    "meaning": "Desenredar, desentrañar",
+    "pastSimple": "unraveled",
+    "pastParticiple": "unraveled",
+    "level": "C1",
+    "examples": [
+      "The detective slowly unraveled the mystery."
+    ],
+    "phonetic": "/ˌʌnˈrævəl/",
+    "image": "https://cdn.langeek.co/photo/29862/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "unseat",
+    "type": "REGULAR",
+    "meaning": "Destituir, derrocar, quitar del puesto",
+    "pastSimple": "unseated",
+    "pastParticiple": "unseated",
+    "level": "C2",
+    "examples": [
+      "The rebels tried to unseat the current government."
+    ],
+    "phonetic": "/ˌʌnˈsiːt/",
+    "image": "https://cdn.langeek.co/photo/61766/original/fire?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "urge",
+    "type": "REGULAR",
+    "meaning": "instar, urgir",
+    "pastSimple": "urged",
+    "pastParticiple": "urged",
+    "level": "B2",
+    "examples": [
+      "Her friends urged her to apply for the scholarship.",
+      "The guide urged everyone to stay on the marked path."
+    ],
+    "phonetic": "/ɝdʒ/",
+    "image": "https://cdn.langeek.co/photo/72992/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "usher",
+    "type": "REGULAR",
+    "meaning": "acompanar, guiar hacia un lugar",
+    "pastSimple": "ushered",
+    "pastParticiple": "ushered",
+    "level": "C1",
+    "examples": [
+      "The receptionist ushered us into the meeting room.",
+      "A volunteer ushered the guests to their seats."
+    ],
+    "phonetic": "/ˈʌʃɚ/",
+    "image": "https://cdn.langeek.co/photo/48247/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "visualize",
+    "type": "REGULAR",
+    "meaning": "visualizar",
+    "pastSimple": "visualized",
+    "pastParticiple": "visualized",
+    "level": "B2",
+    "examples": [
+      "Try to visualize the room before you move the furniture.",
+      "She visualized herself giving a confident presentation."
+    ],
+    "phonetic": "/ˈvɪʒuəlaɪz/",
+    "image": "https://cdn.langeek.co/photo/28073/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "will",
+    "type": "MODAL",
+    "meaning": "Indica futuro o voluntad de hacer algo",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "A1",
+    "examples": [
+      "I will help you with those bags.",
+      "The train will arrive at noon."
+    ],
+    "phonetic": "/wɪl/",
+    "image": "https://cdn.langeek.co/photo/49457/original/?type=jpeg",
+    "audioUrl": "/audio/modals/will.wav"
+  },
+  {
+    "base": "wink",
+    "type": "REGULAR",
+    "meaning": "hacer un guino",
+    "pastSimple": "winked",
+    "pastParticiple": "winked",
+    "level": "B1",
+    "examples": [
+      "He winked at me to show that he was joking.",
+      "She smiled and winked before revealing the surprise."
+    ],
+    "phonetic": "/wɪŋk/",
+    "image": "https://cdn.langeek.co/photo/71376/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "wipe",
+    "type": "REGULAR",
+    "meaning": "Limpiar, secar, borrar",
+    "pastSimple": "wiped",
+    "pastParticiple": "wiped",
+    "level": "B2",
+    "examples": [
+      "Wipe the table with a clean cloth.",
+      "He wiped the sweat from his forehead."
+    ],
+    "phonetic": "/waɪp/",
+    "image": "https://cdn.langeek.co/photo/60800/original/clean?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "wonder",
+    "type": "REGULAR",
+    "meaning": "Preguntarse, maravillarse",
+    "pastSimple": "wondered",
+    "pastParticiple": "wondered",
+    "level": "B2",
+    "examples": [
+      "I wonder what happened to him.",
+      "She wondered if it would rain."
+    ],
+    "phonetic": "/ˈwʌndər/",
+    "image": "https://cdn.langeek.co/photo/52099/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "would",
+    "type": "MODAL",
+    "meaning": "Expresa una acción hipotética o una petición cortés",
+    "pastSimple": null,
+    "pastParticiple": null,
+    "level": "A2",
+    "examples": [
+      "I would travel more if I had time.",
+      "Would you close the door, please?"
+    ],
+    "phonetic": "/wʊd/",
+    "image": "https://cdn.langeek.co/photo/49467/original/travel?type=jpeg",
+    "audioUrl": "/audio/modals/would.wav"
+  },
+  {
+    "base": "wound",
+    "type": "REGULAR",
+    "meaning": "herir",
+    "pastSimple": "wounded",
+    "pastParticiple": "wounded",
+    "level": "B2",
+    "examples": [
+      "A piece of broken glass wounded his hand.",
+      "Her unfair comments wounded his pride."
+    ],
+    "phonetic": "/wuːnd/",
+    "image": "https://cdn.langeek.co/photo/61740/original/cut?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "base": "yield",
+    "type": "REGULAR",
+    "meaning": "Producir, rendir, ceder el paso",
+    "pastSimple": "yielded",
+    "pastParticiple": "yielded",
+    "level": "C1",
+    "examples": [
+      "The apple tree yielded plenty of fruit this year."
+    ],
+    "phonetic": "/jiːld/",
+    "image": "https://cdn.langeek.co/photo/36295/original/?type=jpeg",
+    "audioUrl": null
+  }
+]

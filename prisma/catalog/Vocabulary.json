@@ -1,0 +1,3402 @@
+[
+  {
+    "word": "aggressive",
+    "type": "ADJECTIVE",
+    "meaning": "Agresivo",
+    "level": "B2",
+    "example": "The dog barked in an aggressive manner.",
+    "phonetic": "/əˈɡrɛsɪv/",
+    "image": "https://cdn.langeek.co/photo/60252/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "ashamed",
+    "type": "ADJECTIVE",
+    "meaning": "avergonzado",
+    "level": "B1",
+    "example": "He felt ashamed of lying to his best friend.",
+    "phonetic": "/əˈʃeɪmd/",
+    "image": "https://cdn.langeek.co/photo/67628/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "asleep",
+    "type": "ADJECTIVE",
+    "meaning": "dormido",
+    "level": "A1",
+    "example": "The baby was already asleep when we got home.",
+    "phonetic": "/əˈslip/",
+    "image": "https://cdn.langeek.co/photo/28347/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "assertive",
+    "type": "ADJECTIVE",
+    "meaning": "Asertivo, seguro de sí mismo",
+    "level": "C1",
+    "example": "You need to be more assertive in business meetings.",
+    "phonetic": "/əˈsɜːrtɪv/",
+    "image": "https://miro.medium.com/0*4rhIeUpVbu-tx1gN",
+    "audioUrl": null
+  },
+  {
+    "word": "barren",
+    "type": "ADJECTIVE",
+    "meaning": "esteril, arido",
+    "level": "C1",
+    "example": "Very few plants could survive in the barren soil.",
+    "phonetic": "/ˈbærən/",
+    "image": "https://cdn.langeek.co/photo/26978/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "benevolent",
+    "type": "ADJECTIVE",
+    "meaning": "Benévolo",
+    "level": "C1",
+    "example": "He was a benevolent leader who cared about his people.",
+    "phonetic": "/bɪˈnɛvələnt/",
+    "image": "https://cdn.langeek.co/photo/20253/original/generous?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "brief",
+    "type": "ADJECTIVE",
+    "meaning": "breve",
+    "level": "B1",
+    "example": "We had a brief conversation before the meeting.",
+    "phonetic": "/brif/",
+    "image": "https://cdn.langeek.co/photo/73211/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "brimming",
+    "type": "ADJECTIVE",
+    "meaning": "Rebosante, lleno hasta el borde",
+    "level": "C1",
+    "example": "She was brimming with confidence before the interview.",
+    "phonetic": "/ˈbrɪmɪŋ/",
+    "image": "https://thumbs.dreamstime.com/b/brimming-glass-cold-dark-beer-inside-365550470.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "charming",
+    "type": "ADJECTIVE",
+    "meaning": "Encantador",
+    "level": "B1",
+    "example": "What a charming little town!",
+    "phonetic": "/ˈtʃɑːrmɪŋ/",
+    "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2022/09/Charming.jpg?w=1200&h=675&fit=crop",
+    "audioUrl": null
+  },
+  {
+    "word": "cheerful",
+    "type": "ADJECTIVE",
+    "meaning": "Alegre, animado",
+    "level": "A2",
+    "example": "She is always cheerful and smiling in the morning.",
+    "phonetic": "/ˈtʃɪərfəl/",
+    "image": "https://thepreachersword.com/wp-content/uploads/2017/05/cheerful.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "comforting",
+    "type": "ADJECTIVE",
+    "meaning": "Reconfortante, consolador",
+    "level": "B2",
+    "example": "It is comforting to know that you are safe.",
+    "phonetic": "/ˈkʌmfərtɪŋ/",
+    "image": "https://cdn.psychologytoday.com/sites/default/files/styles/image-article_inline_full_caption/public/field_blog_entry_images/Antonio%20Guillem_Empathy_Shutterstock%20-%20Edited.jpg?itok=GAYuByLa",
+    "audioUrl": null
+  },
+  {
+    "word": "courteous",
+    "type": "ADJECTIVE",
+    "meaning": "cortes",
+    "level": "B2",
+    "example": "The courteous receptionist welcomed every guest with a smile.",
+    "phonetic": "/ˈkɝtiəs/",
+    "image": "https://cdn.langeek.co/photo/17551/original/polite?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "deepest",
+    "type": "ADJECTIVE",
+    "meaning": "mas profundo",
+    "level": "B1",
+    "example": "We measured the deepest part of the lake.",
+    "phonetic": "/ˈdipɪst/",
+    "image": "https://cdn.langeek.co/photo/28445/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "dizzy",
+    "type": "ADJECTIVE",
+    "meaning": "Mareado",
+    "level": "B2",
+    "example": "Looking down from the tall building made me feel dizzy.",
+    "phonetic": "/ˈdɪzi/",
+    "image": "https://cornerstonephysio.com/wp-content/uploads/2016/10/understanding-dizziness-e1595085004948.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "dreadful",
+    "type": "ADJECTIVE",
+    "meaning": "terrible, espantoso",
+    "level": "B1",
+    "example": "The dreadful weather forced us to cancel our picnic.",
+    "phonetic": "/ˈdrɛdfəl/",
+    "image": "https://cdn.langeek.co/photo/61852/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "dry",
+    "type": "ADJECTIVE",
+    "meaning": "seco",
+    "level": "A1",
+    "example": "The clothes are dry and ready to fold.",
+    "phonetic": "/draɪ/",
+    "image": "https://cdn.langeek.co/photo/62060/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "due",
+    "type": "ADJECTIVE",
+    "meaning": "Pendiente, debido, esperado",
+    "level": "B1",
+    "example": "The rent is due at the end of the month.",
+    "phonetic": "/djuː/",
+    "image": "https://breakintoenglish.com/wp-content/uploads/2026/02/Due-to-1024x559.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "eager",
+    "type": "ADJECTIVE",
+    "meaning": "ansioso, entusiasmado",
+    "level": "B1",
+    "example": "The children were eager to open their presents.",
+    "phonetic": "/ˈiɡɚ/",
+    "image": "https://cdn.langeek.co/photo/20203/original/excitement?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "earnest",
+    "type": "ADJECTIVE",
+    "meaning": "Serio, sincero, formal",
+    "level": "C1",
+    "example": "He is an earnest young man who always tries his best.",
+    "phonetic": "/ˈɜːrnɪst/",
+    "image": "https://m.media-amazon.com/images/I/71bsCt1u-hL.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "enormous",
+    "type": "ADJECTIVE",
+    "meaning": "Enorme",
+    "level": "B1",
+    "example": "They live in an enormous house in the suburbs.",
+    "phonetic": "/ɪˈnɔːrməs/",
+    "image": "https://images.csmonitor.com/csm/2016/10/1009639_1_1021-australia-dinosaur_standard.jpg?alias=standard_900x600",
+    "audioUrl": null
+  },
+  {
+    "word": "ephemeral",
+    "type": "ADJECTIVE",
+    "meaning": "Efímero, de corta duración",
+    "level": "C2",
+    "example": "Fame in the modern world is often ephemeral.",
+    "phonetic": "/ɪˈfɛmərəl/",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ca7f8f9cb718e797d994a791",
+    "audioUrl": null
+  },
+  {
+    "word": "euphoric",
+    "type": "ADJECTIVE",
+    "meaning": "eufórico",
+    "level": "C1",
+    "example": "The team felt euphoric after winning the championship.",
+    "phonetic": "/juˈfɔrɪk/",
+    "image": "https://cdn.langeek.co/photo/42560/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "fading",
+    "type": "ADJECTIVE",
+    "meaning": "Desvaneciente, que se apaga",
+    "level": "B2",
+    "example": "We walked home in the fading light of the sun.",
+    "phonetic": "/ˈfeɪdɪŋ/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-RuzmuNOVgUTqK3okT7SmHfpExvMe2gSkT6fDC9GT8URp--M2qznpTyeU&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "fancy",
+    "type": "ADJECTIVE",
+    "meaning": "Elegante, lujoso",
+    "level": "A2",
+    "example": "We went to a fancy restaurant for our anniversary.",
+    "phonetic": "/ˈfænsi/",
+    "image": "https://i.pinimg.com/736x/c5/4f/5e/c54f5e018203aafee0f565da817cd37d.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "feeble",
+    "type": "ADJECTIVE",
+    "meaning": "debil",
+    "level": "C1",
+    "example": "The injured bird made a feeble attempt to fly.",
+    "phonetic": "/ˈfibəl/",
+    "image": "https://cdn.langeek.co/photo/49149/original/weak?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "fluffy",
+    "type": "ADJECTIVE",
+    "meaning": "Esponjoso, mullido",
+    "level": "B1",
+    "example": "The little girl was holding a fluffy white kitten.",
+    "phonetic": "/ˈflʌfi/",
+    "image": "https://images.squarespace-cdn.com/content/v1/556b4e25e4b0af62cdb63a5b/1506173507741-Q9AB7DGUMX7I9LD58059/fluffy.jpg?format=2500w",
+    "audioUrl": null
+  },
+  {
+    "word": "forward",
+    "type": "ADJECTIVE",
+    "meaning": "Hacia adelante, delantero",
+    "level": "A2",
+    "example": "We need to make some forward planning.",
+    "phonetic": "/ˈfɔːrwərd/",
+    "image": "https://exploringthebusinessbrain.com/wp-content/uploads/2018/05/AdobeStock_140944676-1080x720.jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "futile",
+    "type": "ADJECTIVE",
+    "meaning": "futil, inutil",
+    "level": "C1",
+    "example": "It was futile to argue after the decision had been made.",
+    "phonetic": "/ˈfjutəl/",
+    "image": "https://cdn.langeek.co/photo/45750/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "greater",
+    "type": "ADJECTIVE",
+    "meaning": "Mayor, Más grande, Superior",
+    "level": "A2",
+    "example": "The second half of the movie was of greater interest.",
+    "phonetic": "/ˈɡreɪtər/",
+    "image": "https://i.pinimg.com/564x/16/80/2a/16802a6d11b424f3c490bfb324020732.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "grumpy",
+    "type": "ADJECTIVE",
+    "meaning": "gruñón",
+    "level": "B1",
+    "example": "He gets grumpy when he has not had enough sleep.",
+    "phonetic": "/ˈɡrʌmpi/",
+    "image": "https://cdn.langeek.co/photo/73494/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "guilty",
+    "type": "ADJECTIVE",
+    "meaning": "Culpable",
+    "level": "B1",
+    "example": "I feel guilty about forgetting her birthday.",
+    "phonetic": "/ˈɡɪlti/",
+    "image": "https://play-lh.googleusercontent.com/RQOXxu2hhdHYPEgIC6IgU9Q5Ht6qtfZAg4_3cAG9hqOYbTU_PPmFYB-LM_49PS2yG1nD_KSphxJPGLmH11Uj",
+    "audioUrl": null
+  },
+  {
+    "word": "half-witted",
+    "type": "ADJECTIVE",
+    "meaning": "tonto, corto de entendimiento",
+    "level": "C2",
+    "example": "It was a half-witted plan that nobody wanted to follow.",
+    "phonetic": "/ˌhæfˈwɪtɪd/",
+    "image": "https://cdn.langeek.co/photo/62522/original/unintelligent?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "handicapped",
+    "type": "ADJECTIVE",
+    "meaning": "discapacitado",
+    "level": "B2",
+    "example": "The old brochure used the phrase 'handicapped visitors'; the new version says 'visitors with disabilities'.",
+    "phonetic": "/ˈhændikæpt/",
+    "image": "https://cdn.langeek.co/photo/31564/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hasty",
+    "type": "ADJECTIVE",
+    "meaning": "apresurado",
+    "level": "B1",
+    "example": "Do not make a hasty decision before reading the details.",
+    "phonetic": "/ˈheɪsti/",
+    "image": "https://cdn.langeek.co/photo/61276/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "heavy",
+    "type": "ADJECTIVE",
+    "meaning": "pesado",
+    "level": "A1",
+    "example": "This suitcase is too heavy for me to lift.",
+    "phonetic": "/ˈhɛvi/",
+    "image": "https://cdn.langeek.co/photo/48443/original/heavy?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hollow",
+    "type": "ADJECTIVE",
+    "meaning": "hueco",
+    "level": "B1",
+    "example": "A small owl was living inside the hollow tree.",
+    "phonetic": "/ˈhɑloʊ/",
+    "image": "https://cdn.langeek.co/photo/71453/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "homely",
+    "type": "ADJECTIVE",
+    "meaning": "Hogareño, sencillo, acogedor (UK) / Poco atractivo (US)",
+    "level": "B2",
+    "example": "It is a homely little restaurant with great food.",
+    "phonetic": "/ˈhoʊmli/",
+    "image": "https://cdn.langeek.co/photo/28830/original/plain?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "huge",
+    "type": "ADJECTIVE",
+    "meaning": "Enorme, gigante",
+    "level": "A2",
+    "example": "They live in a huge house near the lake.",
+    "phonetic": "/hjudʒ/",
+    "image": "https://c8.alamy.com/comp/D7C2W7/huge-big-aubergine-egg-plant-boulogne-sur-mer-france-europe-eu-D7C2W7.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "lame",
+    "type": "ADJECTIVE",
+    "meaning": "Cojo, patético, poco convincente",
+    "level": "B2",
+    "example": "That is a really lame excuse for being late.",
+    "phonetic": "/leɪm/",
+    "image": "https://thumbs.dreamstime.com/b/presidente-saliente-usando-la-muleta-87861808.jpg?w=576",
+    "audioUrl": null
+  },
+  {
+    "word": "lavish",
+    "type": "ADJECTIVE",
+    "meaning": "lujoso, generoso",
+    "level": "C1",
+    "example": "They celebrated their anniversary with a lavish dinner.",
+    "phonetic": "/ˈlævɪʃ/",
+    "image": "https://cdn.langeek.co/photo/45844/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "long-term",
+    "type": "ADJECTIVE",
+    "meaning": "A largo plazo",
+    "level": "B2",
+    "example": "They are making long-term plans for the company.",
+    "phonetic": "/ˌlɒŋ ˈtɜːrm/",
+    "image": "https://modernmoney.ca/wp-content/uploads/2022/10/shutterstock_2133356363-scaled.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "luminous",
+    "type": "ADJECTIVE",
+    "meaning": "Luminoso",
+    "level": "C1",
+    "example": "The room was decorated with luminous stars.",
+    "phonetic": "/ˈluːmɪnəs/",
+    "image": "https://www.northlandscapes.com/files/images/portfolio-2019/northlandscapes-luminous-signals-chapter-01-01.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "lurid",
+    "type": "ADJECTIVE",
+    "meaning": "escabroso, chillon",
+    "level": "C2",
+    "example": "The article included lurid details of the crime.",
+    "phonetic": "/ˈlʊrɪd/",
+    "image": "https://cdn.langeek.co/photo/34089/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "marvelous",
+    "type": "ADJECTIVE",
+    "meaning": "Maravilloso",
+    "level": "B1",
+    "example": "We had a marvelous time at the party.",
+    "phonetic": "/ˈmɑːrvələs/",
+    "image": "https://m.media-amazon.com/images/M/MV5BNWE4NWY3OTktOTI3Ni00NmYyLWE4MzctYzMwOGI4YzY0ODU2XkEyXkFqcGc@._V1_.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "mellifluous",
+    "type": "ADJECTIVE",
+    "meaning": "Melifluo, dulce y suave al oído",
+    "level": "C2",
+    "example": "She had a rich, mellifluous voice.",
+    "phonetic": "/mɛˈlɪfluəs/",
+    "image": "https://englishpluspodcast.com/wp-content/uploads/2023/08/Mellifluous-jpg.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "mightiest",
+    "type": "ADJECTIVE",
+    "meaning": "el mas poderoso",
+    "level": "B2",
+    "example": "In the legend, the mightiest warrior defended the village.",
+    "phonetic": "/ˈmaɪtiɪst/",
+    "image": "https://cdn.langeek.co/photo/49139/original/strong?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "mighty",
+    "type": "ADJECTIVE",
+    "meaning": "poderoso",
+    "level": "B2",
+    "example": "A mighty storm swept across the coast.",
+    "phonetic": "/ˈmaɪti/",
+    "image": "https://cdn.langeek.co/photo/49139/original/strong?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "miraculous",
+    "type": "ADJECTIVE",
+    "meaning": "Milagroso",
+    "level": "C1",
+    "example": "He made a miraculous recovery from his illness.",
+    "phonetic": "/mɪˈrækjələs/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Z7CjksdkERlN3hYNFFszS1uio8pEY6OemnM32W18-MWRvJlUaAFUXGns&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "nauseated",
+    "type": "ADJECTIVE",
+    "meaning": "nauseado",
+    "level": "C1",
+    "example": "I felt nauseated after the long, winding bus ride.",
+    "phonetic": "/ˈnɔziˌeɪtɪd/",
+    "image": "https://cdn.langeek.co/photo/31209/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "perplexing",
+    "type": "ADJECTIVE",
+    "meaning": "desconcertante",
+    "level": "C1",
+    "example": "The detective faced a perplexing mystery with very few clues.",
+    "phonetic": "/pɚˈplɛksɪŋ/",
+    "image": "https://cdn.langeek.co/photo/48609/original/difficult?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "poor",
+    "type": "ADJECTIVE",
+    "meaning": "Pobre, malo (en calidad)",
+    "level": "A1",
+    "example": "The soil in this area is very poor for farming.",
+    "phonetic": "/pʊər/",
+    "image": "https://magnoliatribune.com/wp-content/uploads/2024/02/259DF660-9886-41BA-8D91-B0731273AC9D.jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "profitable",
+    "type": "ADJECTIVE",
+    "meaning": "rentable",
+    "level": "B2",
+    "example": "The bakery became profitable after its first year.",
+    "phonetic": "/ˈprɑfɪtəbəl/",
+    "image": "https://cdn.langeek.co/photo/69039/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "proper",
+    "type": "ADJECTIVE",
+    "meaning": "adecuado, correcto",
+    "level": "B1",
+    "example": "You need the proper tools to repair this machine.",
+    "phonetic": "/ˈprɑpɚ/",
+    "image": "https://cdn.langeek.co/photo/35794/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "quixotic",
+    "type": "ADJECTIVE",
+    "meaning": "Quijotesco, idealista",
+    "level": "C2",
+    "example": "It was a quixotic project that was bound to fail.",
+    "phonetic": "/kwɪkˈsɒtɪk/",
+    "image": "https://www.wineverygame.com/words/images/quixotic.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "rash",
+    "type": "ADJECTIVE",
+    "meaning": "Imprudente, precipitado",
+    "level": "B2",
+    "example": "It was a rash decision to quit his job.",
+    "phonetic": "/ræʃ/",
+    "image": "https://www.shutterstock.com/image-vector/girl-cutting-breach-shes-sitting-260nw-1271634166.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "raw",
+    "type": "ADJECTIVE",
+    "meaning": "Crudo, sin procesar",
+    "level": "B1",
+    "example": "You should not eat raw meat.",
+    "phonetic": "/rɔ/",
+    "image": "https://static.independent.co.uk/2022/04/18/10/iStock-1212824120.jpg?width=1200",
+    "audioUrl": null
+  },
+  {
+    "word": "sagging",
+    "type": "ADJECTIVE",
+    "meaning": "hundido, caido",
+    "level": "C1",
+    "example": "The old sofa had sagging cushions.",
+    "phonetic": "/ˈsæɡɪŋ/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kette_Kettenkurve_Catenary_2008_PD.JPG/500px-Kette_Kettenkurve_Catenary_2008_PD.JPG",
+    "audioUrl": null
+  },
+  {
+    "word": "sandy",
+    "type": "ADJECTIVE",
+    "meaning": "arenoso",
+    "level": "B1",
+    "example": "We walked along a sandy beach at sunset.",
+    "phonetic": "/ˈsændi/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Dunas_de_Maspalomas.jpg/500px-Dunas_de_Maspalomas.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "scattered",
+    "type": "ADJECTIVE",
+    "meaning": "disperso, esparcido",
+    "level": "B1",
+    "example": "Scattered papers covered the floor after the window blew open.",
+    "phonetic": "/ˈskætɚd/",
+    "image": "https://cdn.langeek.co/photo/48725/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "several",
+    "type": "ADJECTIVE",
+    "meaning": "varios",
+    "level": "B1",
+    "example": "Several students stayed after class to ask questions.",
+    "phonetic": "/ˈsɛvərəl/",
+    "image": "https://cdn.langeek.co/photo/43286/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "shallow",
+    "type": "ADJECTIVE",
+    "meaning": "poco profundo, superficial",
+    "level": "A2",
+    "example": "The children played in the shallow end of the pool.",
+    "phonetic": "/ˈʃæloʊ/",
+    "image": "https://cdn.langeek.co/photo/28461/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "sharp",
+    "type": "ADJECTIVE",
+    "meaning": "afilado, agudo",
+    "level": "A2",
+    "example": "Be careful with that sharp knife.",
+    "phonetic": "/ʃɑrp/",
+    "image": "https://cdn.langeek.co/photo/28620/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "shipwrecked",
+    "type": "ADJECTIVE",
+    "meaning": "naufrago",
+    "level": "B2",
+    "example": "The shipwrecked sailors waited on the island for help.",
+    "phonetic": "/ˈʃɪpˌrɛkt/",
+    "image": "https://static.arasaac.org/pictograms/15820/15820_500.png",
+    "audioUrl": null
+  },
+  {
+    "word": "silly",
+    "type": "ADJECTIVE",
+    "meaning": "tonto",
+    "level": "A2",
+    "example": "We laughed at the silly joke.",
+    "phonetic": "/ˈsɪli/",
+    "image": "https://cdn.langeek.co/photo/17871/original/foolish?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "sober",
+    "type": "ADJECTIVE",
+    "meaning": "Sobrio, serio",
+    "level": "C1",
+    "example": "He was in a sober mood after hearing the bad news.",
+    "phonetic": "/ˈsoʊbər/",
+    "image": "https://www.intrepidrecovery.com/wp-content/uploads/2020/05/10-reasons-to-stay-sober.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "solemn",
+    "type": "ADJECTIVE",
+    "meaning": "Solemne, serio, formal",
+    "level": "C1",
+    "example": "The judge spoke to the jury in a solemn voice.\nHe made a solemn promise to protect her.",
+    "phonetic": "/ˈsɒləm/",
+    "image": "https://cdn.langeek.co/photo/61734/original/serious?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "stingy",
+    "type": "ADJECTIVE",
+    "meaning": "Tacaño, avaro",
+    "level": "B2",
+    "example": "He is too stingy to buy a round of drinks.",
+    "phonetic": "/ˈstɪndʒi/",
+    "image": "https://t3.ftcdn.net/jpg/04/53/78/70/360_F_453787035_i3NLcklkyIVUInH6D2uOdwLe0ueoFDuK.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "stricken",
+    "type": "ADJECTIVE",
+    "meaning": "afligido, golpeado",
+    "level": "C1",
+    "example": "The stricken family received support from their neighbors.",
+    "phonetic": "/ˈstrɪkən/",
+    "image": "https://cdn.langeek.co/photo/62898/original/patient?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "stunning",
+    "type": "ADJECTIVE",
+    "meaning": "Impresionante, deslumbrante",
+    "level": "B1",
+    "example": "She looked stunning in her new dress.",
+    "phonetic": "/ˈstʌnɪŋ/",
+    "image": "https://cdn.mos.cms.futurecdn.net/kSGwcKHUDFt9AWp3HF3d89.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "suitable",
+    "type": "ADJECTIVE",
+    "meaning": "Adecuado, apropiado",
+    "level": "B1",
+    "example": "This movie is not suitable for young children.",
+    "phonetic": "/ˈsuːɪtəbəl/",
+    "image": "https://transcode-v2.app.engoo.com/image/fetch/f_auto,c_lfill,h_128,dpr_3/https://assets.app.engoo.com/images/4SES7t0HGO9n3umykKKEqj.png",
+    "audioUrl": null
+  },
+  {
+    "word": "sullen",
+    "type": "ADJECTIVE",
+    "meaning": "Hosco, malhumorado",
+    "level": "C1",
+    "example": "He sat in sullen silence after being scolded.",
+    "phonetic": "/ˈsʌlən/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJPlQ-G4qYWvjldo07Bzn6h6wFEIQWndU9MXDgskWVqNby9Fg0dsI6RwQ&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "surly",
+    "type": "ADJECTIVE",
+    "meaning": "Áspero, malhumorado, grosero",
+    "level": "C2",
+    "example": "The surly waiter glared at us when we asked for water.",
+    "phonetic": "/ˈsɜːrli/",
+    "image": "https://cdn.langeek.co/photo/73494/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "surrounded",
+    "type": "ADJECTIVE",
+    "meaning": "Rodeado",
+    "level": "B1",
+    "example": "The castle is surrounded by a deep moat.",
+    "phonetic": "/səˈraʊndɪd/",
+    "image": "https://h7.alamy.com/comp/BFH6B8/young-man-surrounded-by-crowd-BFH6B8.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "teal",
+    "type": "ADJECTIVE",
+    "meaning": "Verde azulado, turquesa oscuro",
+    "level": "C1",
+    "example": "She wore a beautiful teal dress to the party.",
+    "phonetic": "/tiːl/",
+    "image": "https://i.pinimg.com/736x/b3/01/5f/b3015f1a58255893351b6166d2dda0c6.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "thick",
+    "type": "ADJECTIVE",
+    "meaning": "grueso, espeso",
+    "level": "A2",
+    "example": "A thick layer of snow covered the road.",
+    "phonetic": "/θɪk/",
+    "image": "https://cdn.langeek.co/photo/32676/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "tight",
+    "type": "ADJECTIVE",
+    "meaning": "Apretado, ajustado, estrecho",
+    "level": "B1",
+    "example": "These shoes are too tight for me to run in.",
+    "phonetic": "/taɪt/",
+    "image": "https://t3.ftcdn.net/jpg/04/78/76/08/360_F_478760808_9XXZ0fy8RLw3Oc4e1f7DZ2cogS4kRnS7.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "tranquil",
+    "type": "ADJECTIVE",
+    "meaning": "Tranquilo",
+    "level": "C1",
+    "example": "We walked through a very tranquil garden.",
+    "phonetic": "/ˈtræŋkwɪl/",
+    "image": "https://static8.depositphotos.com/1000528/914/i/450/depositphotos_9141112-stock-photo-zen-stones.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "ubiquitous",
+    "type": "ADJECTIVE",
+    "meaning": "Omnipresente",
+    "level": "C2",
+    "example": "Smartphones have become ubiquitous in our society.",
+    "phonetic": "/juːˈbɪkwɪtəs/",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPyv-gqhr8h1o4ltudVc_nAuN0XNuxJ6cSx9NnCLxhNR0cuknZXb5EDSza0AVdWiW7IjJ02C9q5HC_MWJSZaCd7ygObEclc-4XdvaSdEpJTdYDm0A993_-BG5NCtYuOSexHQiD/s1600/escoger1.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "uncanny",
+    "type": "ADJECTIVE",
+    "meaning": "extrano, inquietante",
+    "level": "C1",
+    "example": "The empty house had an uncanny silence.",
+    "phonetic": "/ʌnˈkæni/",
+    "image": "https://cdn.langeek.co/photo/49077/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "unfair",
+    "type": "ADJECTIVE",
+    "meaning": "Injusto",
+    "level": "B1",
+    "example": "It is unfair to punish him for something he didn't do.",
+    "phonetic": "/ʌnˈfɛr/",
+    "image": "https://voca-land.sgp1.cdn.digitaloceanspaces.com/0/1757662469432/ffd9e61d.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "untapped",
+    "type": "ADJECTIVE",
+    "meaning": "No aprovechado, Sin explorar",
+    "level": "C1",
+    "example": "The country has vast untapped oil reserves.",
+    "phonetic": "/ˌʌnˈtæpt/",
+    "image": "https://static01.nyt.com/images/2022/09/11/opinion/08rush-1A/08rush-1A-facebookJumbo.jpg?year=2022&h=549&w=1050&s=cfde046e2f9967f182b93d39693e1174764a13732af450f2856b108f6f9a6607&k=ZQJBKqZ0VN",
+    "audioUrl": null
+  },
+  {
+    "word": "vague",
+    "type": "ADJECTIVE",
+    "meaning": "vago, impreciso",
+    "level": "B2",
+    "example": "His directions were too vague for us to find the house.",
+    "phonetic": "/veɪɡ/",
+    "image": "https://cdn.langeek.co/photo/45645/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "washed out",
+    "type": "ADJECTIVE",
+    "meaning": "Desteñido, exhausto",
+    "level": "C1",
+    "example": "He looked completely washed out after the exam.",
+    "phonetic": "/ˈwɒʃt aʊt/",
+    "image": "https://i.pinimg.com/736x/0a/ea/41/0aea411798db38ac6c9708290a0fe566.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "weak",
+    "type": "ADJECTIVE",
+    "meaning": "Débil",
+    "level": "A2",
+    "example": "I felt very weak after the illness.",
+    "phonetic": "/wiːk/",
+    "image": "https://t4.ftcdn.net/jpg/04/42/51/83/360_F_442518386_uQx6qrPEQhpcptonU7dnVqJ8beNaUgXR.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "wet",
+    "type": "ADJECTIVE",
+    "meaning": "mojado",
+    "level": "A1",
+    "example": "My shoes are wet from walking in the rain.",
+    "phonetic": "/wɛt/",
+    "image": "https://cdn.langeek.co/photo/62076/original/image?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "wild",
+    "type": "ADJECTIVE",
+    "meaning": "salvaje",
+    "level": "A2",
+    "example": "Wild horses roam freely across the valley.",
+    "phonetic": "/waɪld/",
+    "image": "https://cdn.langeek.co/photo/27343/original/wild?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "wise",
+    "type": "ADJECTIVE",
+    "meaning": "Sabio, prudente",
+    "level": "B1",
+    "example": "She gave me some very wise advice.",
+    "phonetic": "/waɪz/",
+    "image": "https://cdn.langeek.co/photo/60212/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "woven",
+    "type": "ADJECTIVE",
+    "meaning": "Tejido, entrelazado",
+    "level": "C1",
+    "example": "She bought a beautiful woven basket at the market.",
+    "phonetic": "/ˈwoʊvən/",
+    "image": "https://images.stockcake.com/public/a/4/1/a4150c1d-7850-4c47-bbfb-6d83f1c719ad_large/intricate-woven-texture-stockcake.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "arguably",
+    "type": "ADVERB",
+    "meaning": "posiblemente, discutiblemente",
+    "level": "B2",
+    "example": "This is arguably her best novel so far.",
+    "phonetic": "/ˈɑrɡjuəbli/",
+    "image": "https://cdn.langeek.co/photo/61432/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "broadly",
+    "type": "ADVERB",
+    "meaning": "Ampliamente, en términos generales",
+    "level": "B2",
+    "example": "Broadly speaking, I agree with your proposal.",
+    "phonetic": "/ˈbrɔːdli/",
+    "image": "https://mir-s3-cdn-cf.behance.net/projects/404/fa1b02141936717.Y3JvcCwxOTk5LDE1NjQsMCwyMTc.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "heedlessly",
+    "type": "ADVERB",
+    "meaning": "imprudentemente",
+    "level": "C2",
+    "example": "He stepped heedlessly into the street without checking for traffic.",
+    "phonetic": "/ˈhidləsli/",
+    "image": "https://cdn.langeek.co/photo/51272/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hereafter",
+    "type": "ADVERB",
+    "meaning": "de ahora en adelante, en el mas alla",
+    "level": "C1",
+    "example": "The organization will hereafter be known as the Community Arts Center.",
+    "phonetic": "/ˌhɪrˈæftɚ/",
+    "image": "https://cdn.langeek.co/photo/17360/original/future?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "instead",
+    "type": "ADVERB",
+    "meaning": "en lugar de eso",
+    "level": "A2",
+    "example": "We were too tired to cook, so we ordered pizza instead.",
+    "phonetic": "/ɪnˈstɛd/",
+    "image": "https://cdn.langeek.co/photo/43410/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "moreover",
+    "type": "ADVERB",
+    "meaning": "ademas",
+    "level": "B2",
+    "example": "The apartment is spacious; moreover, it is close to the station.",
+    "phonetic": "/mɔrˈoʊvɚ/",
+    "image": "https://cdn.langeek.co/photo/61366/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "naturally",
+    "type": "ADVERB",
+    "meaning": "naturalmente",
+    "level": "A2",
+    "example": "She smiled naturally when she saw her old friend.",
+    "phonetic": "/ˈnætʃərəli/",
+    "image": "https://cdn.langeek.co/photo/68432/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "on average",
+    "type": "ADVERB",
+    "meaning": "En promedio",
+    "level": "B1",
+    "example": "On average, we receive 50 emails a day.",
+    "phonetic": "/ɑn ˈævərɪdʒ/",
+    "image": "https://www.jonnyhatesmarketing.com/wp-content/uploads/2019/11/average.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "ought",
+    "type": "ADVERB",
+    "meaning": "deberia, deber",
+    "level": "B1",
+    "example": "You ought to check your answers before submitting the test.",
+    "phonetic": "/ɔt/",
+    "image": "https://cdn.langeek.co/photo/61258/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "perhaps",
+    "type": "ADVERB",
+    "meaning": "Quizás, tal vez",
+    "level": "A2",
+    "example": "Perhaps it will rain tomorrow.",
+    "phonetic": "/pərˈhæps/",
+    "image": "https://daily.wordreference.com/wp-content/uploads/2017/09/perhaps.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "quite",
+    "type": "ADVERB",
+    "meaning": "Bastante, muy",
+    "level": "A2",
+    "example": "The movie was quite good, I really enjoyed it.",
+    "phonetic": "/kwaɪt/",
+    "image": "https://www.grammar-monster.com/easily_confused/pics/quiet_or_quite.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "regarding",
+    "type": "ADVERB",
+    "meaning": "con respecto a",
+    "level": "B1",
+    "example": "I have a question regarding tomorrow's schedule.",
+    "phonetic": "/rɪˈɡɑrdɪŋ/",
+    "image": "https://cdn.langeek.co/photo/68801/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "regardless",
+    "type": "ADVERB",
+    "meaning": "sin importar, de todos modos",
+    "level": "B2",
+    "example": "It was raining, but we continued our walk regardless.",
+    "phonetic": "/rɪˈɡɑrdləs/",
+    "image": "https://cdn.langeek.co/photo/63483/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "relaying",
+    "type": "ADVERB",
+    "meaning": "retransmitiendo, pasando informacion",
+    "level": "B2",
+    "example": "The reporter is relaying the latest information to the studio.",
+    "phonetic": "/rɪˈleɪɪŋ/",
+    "image": "https://cdn.langeek.co/photo/23733/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "savagely",
+    "type": "ADVERB",
+    "meaning": "ferozmente",
+    "level": "C1",
+    "example": "The wolves fought savagely over the food.",
+    "phonetic": "/ˈsævɪdʒli/",
+    "image": "https://cdn.langeek.co/photo/20934/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "seldom",
+    "type": "ADVERB",
+    "meaning": "rara vez",
+    "level": "B1",
+    "example": "She seldom watches television during the week.",
+    "phonetic": "/ˈsɛldəm/",
+    "image": "https://cdn.langeek.co/photo/16861/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "surely",
+    "type": "ADVERB",
+    "meaning": "seguramente",
+    "level": "B1",
+    "example": "Surely the package will arrive before Friday.",
+    "phonetic": "/ˈʃʊrli/",
+    "image": "https://cdn.langeek.co/photo/43400/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "accuracy",
+    "type": "NOUN",
+    "meaning": "Exactitud, precisión",
+    "level": "B2",
+    "example": "We need to check the accuracy of these financial reports.",
+    "phonetic": "/ˈækjərəsi/",
+    "image": "https://www.thoughtco.com/thmb/n_LMI2HUxaEjsS--adAJT3hNi_w=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-84754796-5693f0bd5f9b58eba493964c.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "agency",
+    "type": "NOUN",
+    "meaning": "agencia",
+    "level": "B1",
+    "example": "The travel agency helped us plan our vacation.",
+    "phonetic": "/ˈeɪdʒənsi/",
+    "image": "https://cdn.langeek.co/photo/69207/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "aims",
+    "type": "NOUN",
+    "meaning": "Objetivos, propósitos",
+    "level": "B1",
+    "example": "One of his main aims is to learn a new language.",
+    "phonetic": "/eɪmz/",
+    "image": "https://cdn.langeek.co/photo/47935/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "allowance",
+    "type": "NOUN",
+    "meaning": "Subsidio, asignación, permiso",
+    "level": "B2",
+    "example": "Her parents give her a weekly allowance of twenty dollars.",
+    "phonetic": "/əˈlaʊəns/",
+    "image": "https://static01.nyt.com/images/2019/10/04/business/04Adviser-illo/04Adviser-illo-superJumbo.jpg?quality=75&auto=webp",
+    "audioUrl": null
+  },
+  {
+    "word": "amateurs",
+    "type": "NOUN",
+    "meaning": "Aficionados, amateur",
+    "level": "B2",
+    "example": "The tournament is open to both professionals and amateurs.",
+    "phonetic": "/ˈæmətərz/",
+    "image": "https://i.ytimg.com/vi/qBpdvOGT2oU/maxresdefault.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "ambition",
+    "type": "NOUN",
+    "meaning": "Ambición",
+    "level": "B2",
+    "example": "Her ultimate ambition is to become a successful software engineer.",
+    "phonetic": "/æmˈbɪʃən/",
+    "image": "https://michaelbrockbank.com/wp-content/uploads/2022/01/Having-Ambition.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "appraisal",
+    "type": "NOUN",
+    "meaning": "evaluacion, tasacion",
+    "level": "B2",
+    "example": "The appraisal showed that the house was worth more than we expected.",
+    "phonetic": "/əˈpreɪzəl/",
+    "image": "https://cdn.langeek.co/photo/71482/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "approach",
+    "type": "NOUN",
+    "meaning": "Enfoque, método, estrategia",
+    "level": "B2",
+    "example": "We need to find a new approach to solve this complex problem.",
+    "phonetic": "/əˈproʊtʃ/",
+    "image": "https://www.long-thoughts.com/img/approach.jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "appropriateness",
+    "type": "NOUN",
+    "meaning": "adecuación, idoneidad o lo apropiado",
+    "level": "C1",
+    "example": "They questioned the appropriateness of his jokes during the formal meeting.",
+    "phonetic": "/əˈproʊpriətnəs/",
+    "image": "https://cdn.langeek.co/photo/35794/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "argument",
+    "type": "NOUN",
+    "meaning": "argumento, discusion",
+    "level": "A2",
+    "example": "She presented a strong argument for extending the library's hours.",
+    "phonetic": "/ˈɑrɡjəmənt/",
+    "image": "https://cdn.langeek.co/photo/65177/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "armour",
+    "type": "NOUN",
+    "meaning": "armadura",
+    "level": "B2",
+    "example": "The museum displays a knight's suit of armour.",
+    "phonetic": "/ˈɑrmər/",
+    "image": "https://cdn.langeek.co/photo/30042/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "arrangement",
+    "type": "NOUN",
+    "meaning": "arreglo, disposicion",
+    "level": "B1",
+    "example": "The arrangement of the chairs made it easy for everyone to see.",
+    "phonetic": "/əˈreɪndʒmənt/",
+    "image": "https://cdn.langeek.co/photo/27423/original/relaxed?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "assets",
+    "type": "NOUN",
+    "meaning": "Activos, bienes, recursos",
+    "level": "B2",
+    "example": "The company's total assets exceed two million dollars.",
+    "phonetic": "/ˈæsɛts/",
+    "image": "https://cdn.tavexbullion.co.uk/wp-content/uploads/2024/08/29102431/types-of-assets-e1724923576351.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "assumption",
+    "type": "NOUN",
+    "meaning": "Suposición, presunción",
+    "level": "B2",
+    "example": "We made an assumption based on the available data.",
+    "phonetic": "/əˈsʌmpʃən/",
+    "image": "https://a.lup.dev/wp-content/uploads/2016/09/assumption.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "atonement",
+    "type": "NOUN",
+    "meaning": "expiacion, reparacion",
+    "level": "C1",
+    "example": "He offered to repair the fence as an act of atonement.",
+    "phonetic": "/əˈtoʊnmənt/",
+    "image": "https://cdn.langeek.co/photo/35698/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "autumn",
+    "type": "NOUN",
+    "meaning": "otono",
+    "level": "A1",
+    "example": "The leaves turn red and gold in autumn.",
+    "phonetic": "/ˈɔtəm/",
+    "image": "https://cdn.langeek.co/photo/48651/original/autumn?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "backdrop",
+    "type": "NOUN",
+    "meaning": "Telón de fondo, entorno",
+    "level": "C1",
+    "example": "The mountains provided a beautiful backdrop for the wedding.",
+    "phonetic": "/ˈbækdrɒp/",
+    "image": "https://partybearyfun.sg//image/cache/catalog/Balloon%20Setup/Corporate/IMG_6898-600x600.JPG",
+    "audioUrl": null
+  },
+  {
+    "word": "backlash",
+    "type": "NOUN",
+    "meaning": "Reacción violenta, fuerte rechazo",
+    "level": "C1",
+    "example": "The company faced a massive public backlash after the scandal.",
+    "phonetic": "/ˈbæklæʃ/",
+    "image": "https://lianedavey.com/wp-content/uploads/2016/09/when-feedback-causes-backlash-1080x675.webp?ver=1751524386",
+    "audioUrl": null
+  },
+  {
+    "word": "backpropagation",
+    "type": "NOUN",
+    "meaning": "Retropropagación (Término de IA)",
+    "level": "C2",
+    "example": "Backpropagation is used to train neural networks.",
+    "phonetic": "/ˌbækˌprɒpəˈɡeɪʃən/",
+    "image": "https://mukulrathi.com/static/2c1d7428583927bc8ad4c2f14d770b75/eab5c/backprop.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "baker",
+    "type": "NOUN",
+    "meaning": "panadero",
+    "level": "A2",
+    "example": "The baker starts making bread before sunrise.",
+    "phonetic": "/ˈbeɪkər/",
+    "image": "https://cdn.langeek.co/photo/61466/original/baker?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "barkentines",
+    "type": "NOUN",
+    "meaning": "barcos de vela tipo bricbarca",
+    "level": "C2",
+    "example": "Two barkentines sailed into the harbor with their sails raised.",
+    "phonetic": "/ˈbɑrkənˌtinz/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Belgian_barquentine_Mercator._Trinidad%2C_c._1960.jpg/500px-Belgian_barquentine_Mercator._Trinidad%2C_c._1960.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "Barrymore",
+    "type": "NOUN",
+    "meaning": "apellido o nombre propio",
+    "level": "C1",
+    "example": "The name Barrymore appeared on the theater poster.",
+    "phonetic": "/ˈbɛrimɔr/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Lionel%2C_Ethel%2C_and_John_Barrymore_cph.3b04450.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "bearing",
+    "type": "NOUN",
+    "meaning": "Rumbo, orientación, relación, comportamiento",
+    "level": "C1",
+    "example": "The compass helped them find their bearing in the dense forest.",
+    "phonetic": "/ˈbɛrɪŋ/",
+    "image": "https://thumbs.dreamstime.com/b/br%C3%BAjula-vintage-sobre-mapa-mundi-antiguo-433759593.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "behavior",
+    "type": "NOUN",
+    "meaning": "Comportamiento, conducta",
+    "level": "B1",
+    "example": "The teacher praised the student for his excellent behavior.",
+    "phonetic": "/bɪˈheɪvjər/",
+    "image": "https://promova.com/content/behavior_vocabulary_f2b281b9c2.png",
+    "audioUrl": null
+  },
+  {
+    "word": "bidding",
+    "type": "NOUN",
+    "meaning": "oferta, subasta, mandato",
+    "level": "B2",
+    "example": "The bidding started at fifty dollars.",
+    "phonetic": "/ˈbɪdɪŋ/",
+    "image": "https://cdn.langeek.co/photo/60652/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "bill",
+    "type": "NOUN",
+    "meaning": "Factura, cuenta, proyecto de ley",
+    "level": "A2",
+    "example": "Can we please have the bill for our dinner?",
+    "phonetic": "/bɪl/",
+    "image": "https://cdn.langeek.co/photo/63206/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "binning",
+    "type": "NOUN",
+    "meaning": "clasificacion o descarte en contenedores",
+    "level": "B2",
+    "example": "The careless binning of reusable materials creates unnecessary waste.",
+    "phonetic": "/ˈbɪnɪŋ/",
+    "image": "https://cdn.langeek.co/photo/20857/original/trash-can?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "blade",
+    "type": "NOUN",
+    "meaning": "Hoja (de espada/cuchillo), cuchilla",
+    "level": "B2",
+    "example": "The blade of the sword was incredibly sharp.",
+    "phonetic": "/bleɪd/",
+    "image": "https://i.blogs.es/cab9e9/blade-series-1/1200_800.jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "blankets",
+    "type": "NOUN",
+    "meaning": "mantas",
+    "level": "A2",
+    "example": "We packed extra blankets for the cold night.",
+    "phonetic": "/ˈblæŋkɪts/",
+    "image": "https://cdn.langeek.co/photo/27034/original/blanket?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "bloodbath",
+    "type": "NOUN",
+    "meaning": "Baño de sangre, masacre",
+    "level": "C2",
+    "example": "The gang war turned the streets into a bloodbath.",
+    "phonetic": "/ˈblʌdˌbæθ/",
+    "image": "https://m.media-amazon.com/images/I/61qkWXYxARL._AC_SY445_.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "booth",
+    "type": "NOUN",
+    "meaning": "puesto, cabina",
+    "level": "B1",
+    "example": "We bought our tickets at the booth near the entrance.",
+    "phonetic": "/buθ/",
+    "image": "https://cdn.langeek.co/photo/18421/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "boundary",
+    "type": "NOUN",
+    "meaning": "limite, frontera",
+    "level": "B2",
+    "example": "A wooden fence marks the boundary of the garden.",
+    "phonetic": "/ˈbaʊndəri/",
+    "image": "https://cdn.langeek.co/photo/68077/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "bounds",
+    "type": "NOUN",
+    "meaning": "Límites",
+    "level": "C1",
+    "example": "His joy knew no bounds when he won the prize.",
+    "phonetic": "/baʊndz/",
+    "image": "https://usapickleball.org/wp-content/uploads/2025/10/in-or-out1-1024x679.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "breeds",
+    "type": "NOUN",
+    "meaning": "razas, tipos",
+    "level": "B2",
+    "example": "Several breeds of dogs took part in the show.",
+    "phonetic": "/bridz/",
+    "image": "https://cdn.langeek.co/photo/20593/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "broadswords",
+    "type": "NOUN",
+    "meaning": "espadas anchas",
+    "level": "C2",
+    "example": "The display case contained two old broadswords.",
+    "phonetic": "/ˈbrɔdˌsɔrdz/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Donald_McBane%2C_Scottish_Fencing_Master.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "budgets",
+    "type": "NOUN",
+    "meaning": "Presupuestos",
+    "level": "B2",
+    "example": "The marketing and sales departments have separate budgets.",
+    "phonetic": "/ˈbʌdʒɪts/",
+    "image": "https://www.daniaaccounting.com/wp-content/uploads/2022/09/Budget.jpg?x65792",
+    "audioUrl": null
+  },
+  {
+    "word": "bulwark",
+    "type": "NOUN",
+    "meaning": "baluarte, defensa",
+    "level": "C2",
+    "example": "The stone wall served as a bulwark against attack.",
+    "phonetic": "/ˈbʊlwərk/",
+    "image": "https://static.arasaac.org/pictograms/8266/8266_500.png",
+    "audioUrl": null
+  },
+  {
+    "word": "bundles",
+    "type": "NOUN",
+    "meaning": "paquetes, fardos",
+    "level": "B1",
+    "example": "She tied the newspapers into bundles.",
+    "phonetic": "/ˈbʌndəlz/",
+    "image": "https://cdn.langeek.co/photo/20077/original/package?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "butcher",
+    "type": "NOUN",
+    "meaning": "carnicero",
+    "level": "A2",
+    "example": "The butcher wrapped the meat in paper.",
+    "phonetic": "/ˈbʊtʃər/",
+    "image": "https://cdn.langeek.co/photo/66674/original/butcher?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "cacophony",
+    "type": "NOUN",
+    "meaning": "Cacofonía",
+    "level": "C2",
+    "example": "The busy street was a cacophony of car horns and shouting people.",
+    "phonetic": "/kəˈkɒfəni/",
+    "image": "https://cdn.langeek.co/photo/61480/original/noise?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "cane",
+    "type": "NOUN",
+    "meaning": "Bastón, caña",
+    "level": "B2",
+    "example": "The old man walked slowly with a cane.",
+    "phonetic": "/keɪn/",
+    "image": "https://i.pinimg.com/736x/4f/a8/19/4fa819c70a22adabac3b506b702b842f.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "carnage",
+    "type": "NOUN",
+    "meaning": "Carnicería, matanza, masacre",
+    "level": "C2",
+    "example": "The battlefield was a scene of absolute carnage.",
+    "phonetic": "/ˈkɑrnɪdʒ/",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGRY8Pg4CK3MaAzG0oITM5JZlBdWVacW8HTnhktMFFtEFbXlx66f63KBhbcXpx19atrWqR0qx6ESe2ejNjq9a2pgk0Jt6EbX0Ivi45hOHq1leaQ2i_W8c05Q6Eyi7VwcIx6Fku592zz8sN/s1600/crass.png",
+    "audioUrl": null
+  },
+  {
+    "word": "cavalry",
+    "type": "NOUN",
+    "meaning": "caballeria",
+    "level": "B2",
+    "example": "The cavalry crossed the valley on horseback.",
+    "phonetic": "/ˈkævəlri/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Edouard_Detaille_-_Vive_L%27Empereur_-_Google_Art_Project.jpg/500px-Edouard_Detaille_-_Vive_L%27Empereur_-_Google_Art_Project.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "cents",
+    "type": "NOUN",
+    "meaning": "Centavos",
+    "level": "A2",
+    "example": "The candy cost fifty cents at the local store.",
+    "phonetic": "/sɛnts/",
+    "image": "https://cdn.langeek.co/photo/17505/original/penny?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "chap",
+    "type": "NOUN",
+    "meaning": "tipo, muchacho",
+    "level": "B1",
+    "example": "The friendly chap next door helped carry my bags.",
+    "phonetic": "/tʃæp/",
+    "image": "https://cdn.langeek.co/photo/60862/original/boy?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "charm",
+    "type": "NOUN",
+    "meaning": "Encanto, atractivo",
+    "level": "B1",
+    "example": "The old city has a lot of historical charm.",
+    "phonetic": "/tʃɑrm/",
+    "image": "https://cdn.langeek.co/photo/47957/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "charter",
+    "type": "NOUN",
+    "meaning": "carta constitutiva",
+    "level": "C1",
+    "example": "The organization's charter sets out its purpose and basic rules.",
+    "phonetic": "/ˈtʃɑrtɚ/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/King%27s_College_royal_charter_1827_leaf1.jpg/500px-King%27s_College_royal_charter_1827_leaf1.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "chief",
+    "type": "NOUN",
+    "meaning": "Jefe, líder",
+    "level": "B1",
+    "example": "The police chief announced a new strategy to reduce crime.",
+    "phonetic": "/tʃiːf/",
+    "image": "https://cdn.langeek.co/photo/50585/original/manager?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "child-rearing",
+    "type": "NOUN",
+    "meaning": "Crianza de los hijos",
+    "level": "C1",
+    "example": "They read several books on child-rearing before the baby arrived.",
+    "phonetic": "/ˈtʃaɪld ˌrɪərɪŋ/",
+    "image": "https://www.graduateprogram.org/wp-content/uploads/2022/12/Dec-28-What-Role-Does-Child-Rearing-Play-in-Student-Learning_web.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "chrysalis",
+    "type": "NOUN",
+    "meaning": "crisálida",
+    "level": "C1",
+    "example": "A butterfly emerged from the chrysalis this morning.",
+    "phonetic": "/ˈkrɪsəlɪs/",
+    "image": "https://cdn.langeek.co/photo/30654/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "citizens",
+    "type": "NOUN",
+    "meaning": "Ciudadanos",
+    "level": "B1",
+    "example": "All citizens have the right to vote in the election.",
+    "phonetic": "/ˈsɪtəzənz/",
+    "image": "https://www.synyo.com/wp-content/uploads/2016/09/CityRisks-02.png",
+    "audioUrl": null
+  },
+  {
+    "word": "clearances",
+    "type": "NOUN",
+    "meaning": "autorizaciones, espacios libres",
+    "level": "B2",
+    "example": "The crew received the necessary clearances before entering the restricted area.",
+    "phonetic": "/ˈklɪrənsɪz/",
+    "image": "https://cdn.langeek.co/photo/68047/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "clerk",
+    "type": "NOUN",
+    "meaning": "empleado, dependiente",
+    "level": "B1",
+    "example": "The clerk showed me where to find the notebooks.",
+    "phonetic": "/klɜrk/",
+    "image": "https://cdn.langeek.co/photo/71459/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "clustering",
+    "type": "NOUN",
+    "meaning": "Agrupamiento (Término de IA/Datos)",
+    "level": "C1",
+    "example": "Clustering is a common technique in machine learning.",
+    "phonetic": "/ˈklʌstərɪŋ/",
+    "image": "https://media.geeksforgeeks.org/wp-content/uploads/20250904105944868523/Clustering.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "clusters",
+    "type": "NOUN",
+    "meaning": "Grupos, racimos, conglomerados",
+    "level": "B2",
+    "example": "The stars formed distinct clusters in the night sky.",
+    "phonetic": "/ˈklʌstərz/",
+    "image": "https://prcomunicacion.com/wp-content/uploads/2015/07/cluster-dst-wp.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "coat",
+    "type": "NOUN",
+    "meaning": "abrigo, capa",
+    "level": "A1",
+    "example": "Put on your coat before you go outside.",
+    "phonetic": "/koʊt/",
+    "image": "https://cdn.langeek.co/photo/50956/original/coat?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "commitment",
+    "type": "NOUN",
+    "meaning": "Compromiso",
+    "level": "B2",
+    "example": "Marriage is a lifelong commitment between two people.",
+    "phonetic": "/kəˈmɪtmənt/",
+    "image": "https://cbn.com/sites/default/files/styles/1440x810_2x_16_9/public/fists-commitment-team_si.jpg?itok=fSOZ_rOJ",
+    "audioUrl": null
+  },
+  {
+    "word": "complaint",
+    "type": "NOUN",
+    "meaning": "queja",
+    "level": "B1",
+    "example": "The manager listened carefully to my complaint.",
+    "phonetic": "/kəmˈpleɪnt/",
+    "image": "https://cdn.langeek.co/photo/28065/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "concern",
+    "type": "NOUN",
+    "meaning": "preocupacion",
+    "level": "B1",
+    "example": "The rising cost of food is a serious concern for many families.",
+    "phonetic": "/kənˈsɝn/",
+    "image": "https://cdn.langeek.co/photo/61310/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "corridor",
+    "type": "NOUN",
+    "meaning": "pasillo, corredor",
+    "level": "A2",
+    "example": "Our classroom is at the end of the corridor.",
+    "phonetic": "/ˈkɔrɪdɚ/",
+    "image": "https://cdn.langeek.co/photo/18049/original/corridor?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "cottage",
+    "type": "NOUN",
+    "meaning": "cabana, casa de campo",
+    "level": "B1",
+    "example": "We rented a small cottage by the lake.",
+    "phonetic": "/ˈkɑtɪdʒ/",
+    "image": "https://cdn.langeek.co/photo/18253/original/cabin?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "counterfeit",
+    "type": "NOUN",
+    "meaning": "falsificacion",
+    "level": "B2",
+    "example": "The expert discovered that the painting was a counterfeit.",
+    "phonetic": "/ˈkaʊntərfɪt/",
+    "image": "https://cdn.langeek.co/photo/28662/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "crown",
+    "type": "NOUN",
+    "meaning": "corona",
+    "level": "A2",
+    "example": "The king wore a golden crown during the ceremony.",
+    "phonetic": "/kraʊn/",
+    "image": "https://cdn.langeek.co/photo/25633/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "cutoffs",
+    "type": "NOUN",
+    "meaning": "recortes, limites, pantalones cortados",
+    "level": "B2",
+    "example": "She wore denim cutoffs and a white T-shirt.",
+    "phonetic": "/ˈkʌtˌɔfs/",
+    "image": "https://cdn.langeek.co/photo/39691/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "dandruff",
+    "type": "NOUN",
+    "meaning": "caspa",
+    "level": "B2",
+    "example": "He noticed a few flakes of dandruff on his shirt.",
+    "phonetic": "/ˈdændrəf/",
+    "image": "https://cdn.langeek.co/photo/30239/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "demeanor",
+    "type": "NOUN",
+    "meaning": "Comportamiento, actitud, conducta",
+    "level": "C1",
+    "example": "Despite the crisis, the manager maintained a calm demeanor.",
+    "phonetic": "/dɪˈmiːnər/",
+    "image": "https://images.squarespace-cdn.com/content/v1/597b2afd15d5db2591753501/8a36bfee-59fc-42fd-babf-076d5cf00320/Countering+your+bosses+demeanor.jpg?format=1500w",
+    "audioUrl": null
+  },
+  {
+    "word": "detriment",
+    "type": "NOUN",
+    "meaning": "perjuicio",
+    "level": "C1",
+    "example": "He worked long hours to the detriment of his social life.",
+    "phonetic": "/ˈdɛtrəmənt/",
+    "image": "https://cdn.langeek.co/photo/47332/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "discouragement",
+    "type": "NOUN",
+    "meaning": "desanimo",
+    "level": "B2",
+    "example": "A kind message helped her overcome her discouragement.",
+    "phonetic": "/dɪˈskɜrɪdʒmənt/",
+    "image": "https://cdn.langeek.co/photo/45970/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "diseases",
+    "type": "NOUN",
+    "meaning": "enfermedades",
+    "level": "B1",
+    "example": "The researcher studies diseases that affect plants.",
+    "phonetic": "/dɪˈzizɪz/",
+    "image": "https://cdn.langeek.co/photo/62862/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "ducks",
+    "type": "NOUN",
+    "meaning": "Patos",
+    "level": "A2",
+    "example": "The children loved feeding the ducks at the park pond.",
+    "phonetic": "/dʌks/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3q0vY1ZZkpnnbnyOPrNQWxj9O6pPpcpRXfkBoxg53ZGW1KpZm_Hz87aoK&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "dueling",
+    "type": "NOUN",
+    "meaning": "duelo",
+    "level": "B2",
+    "example": "The novel describes the dangers of dueling.",
+    "phonetic": "/ˈduəlɪŋ/",
+    "image": "https://cdn.langeek.co/photo/19809/original/duel?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "effectiveness",
+    "type": "NOUN",
+    "meaning": "Efectividad, eficacia",
+    "level": "B2",
+    "example": "The study aims to evaluate the effectiveness of the new medicine.",
+    "phonetic": "/ɪˈfɛktɪvnəs/",
+    "image": "https://businessmapping.com/images/blog/bl138-the-real-world-difference-of-effectiveness-vs-efficiency.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "effort",
+    "type": "NOUN",
+    "meaning": "Esfuerzo",
+    "level": "B1",
+    "example": "Learning a new language requires time and effort.",
+    "phonetic": "/ˈɛfərt/",
+    "image": "https://images.forbesindia.com/blog/wp-content/uploads/media/images/2024/Mar/img_230501_efforts.jpg?im=Resize,width=600,aspect=fit,type=normal",
+    "audioUrl": null
+  },
+  {
+    "word": "embedding",
+    "type": "NOUN",
+    "meaning": "incrustacion, integracion",
+    "level": "B2",
+    "example": "The embedding of a video in the page made the lesson more engaging.",
+    "phonetic": "/ɪmˈbɛdɪŋ/",
+    "image": "https://cdn.langeek.co/photo/46517/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "employees",
+    "type": "NOUN",
+    "meaning": "empleados",
+    "level": "A2",
+    "example": "The company gives its employees two weeks of paid vacation.",
+    "phonetic": "/ɪmˈplɔɪiz/",
+    "image": "https://cdn.langeek.co/photo/61754/original/employee?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "engines",
+    "type": "NOUN",
+    "meaning": "Motores",
+    "level": "B1",
+    "example": "The airplane has four powerful jet engines.",
+    "phonetic": "/ˈɛndʒɪnz/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrOQl_sq8ajVCOJQAsl2alegGiO9DMhWVifSnfcdrkWSR7V1bgZ0rzCCE&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "enquiry",
+    "type": "NOUN",
+    "meaning": "Consulta, investigación",
+    "level": "B1",
+    "example": "I am writing to make an enquiry about your language courses.",
+    "phonetic": "/ɪnˈkwaɪəri/",
+    "image": "https://blisterking.com/wp-content/uploads/2022/06/enquiry-new-1.png",
+    "audioUrl": null
+  },
+  {
+    "word": "exterior",
+    "type": "NOUN",
+    "meaning": "exterior, parte exterior",
+    "level": "A2",
+    "example": "The exterior of the building is covered in red brick.",
+    "phonetic": "/ɪkˈstɪriɚ/",
+    "image": "https://cdn.langeek.co/photo/31492/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "fairness",
+    "type": "NOUN",
+    "meaning": "justicia, equidad",
+    "level": "B1",
+    "example": "The referee treated both teams with fairness.",
+    "phonetic": "/ˈfɛrnəs/",
+    "image": "https://static.arasaac.org/pictograms/8612/8612_500.png",
+    "audioUrl": null
+  },
+  {
+    "word": "female",
+    "type": "NOUN",
+    "meaning": "hembra, mujer",
+    "level": "A2",
+    "example": "The female stayed near the nest while the male searched for food.",
+    "phonetic": "/ˈfiˌmeɪl/",
+    "image": "https://cdn.langeek.co/photo/65165/original/female?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "fighting",
+    "type": "NOUN",
+    "meaning": "lucha, pelea",
+    "level": "A2",
+    "example": "The fighting stopped when the teacher entered the room.",
+    "phonetic": "/ˈfaɪtɪŋ/",
+    "image": "https://cdn.langeek.co/photo/61066/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "flatness",
+    "type": "NOUN",
+    "meaning": "planitud, falta de relieve",
+    "level": "B2",
+    "example": "The flatness of the land made it easy to cycle across.",
+    "phonetic": "/ˈflætnəs/",
+    "image": "https://cdn.langeek.co/photo/15992/original/flat?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "flattery",
+    "type": "NOUN",
+    "meaning": "halago interesado",
+    "level": "C1",
+    "example": "He used flattery to persuade his boss to give him the best assignment.",
+    "phonetic": "/ˈflætəri/",
+    "image": "https://cdn.langeek.co/photo/58593/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "fleck",
+    "type": "NOUN",
+    "meaning": "mota, mancha pequena",
+    "level": "C1",
+    "example": "There was a tiny fleck of paint on his glasses.",
+    "phonetic": "/flɛk/",
+    "image": "https://cdn.langeek.co/photo/26533/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "forecasting",
+    "type": "NOUN",
+    "meaning": "Pronóstico, previsión (Clima, finanzas)",
+    "level": "B2",
+    "example": "Weather forecasting has improved significantly with AI.",
+    "phonetic": "/ˈfɔrˌkæstɪŋ/",
+    "image": "https://cdn.corporatefinanceinstitute.com/assets/forecasting.jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "freight",
+    "type": "NOUN",
+    "meaning": "carga, flete",
+    "level": "B2",
+    "example": "The train carries freight across the country.",
+    "phonetic": "/freɪt/",
+    "image": "https://cdn.langeek.co/photo/46890/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "furniture",
+    "type": "NOUN",
+    "meaning": "Muebles",
+    "level": "A2",
+    "example": "We bought some new furniture for our living room.",
+    "phonetic": "/ˈfɜːrnɪtʃər/",
+    "image": "https://www.bassettfurniture.com/on/demandware.static/-/Sites-bassett-Library/default/dw8109f429/living/2-col-impact-living-clp.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "futility",
+    "type": "NOUN",
+    "meaning": "inutilidad",
+    "level": "C1",
+    "example": "The broken pump showed the futility of trying to drain the basement without proper equipment.",
+    "phonetic": "/fjuˈtɪləti/",
+    "image": "https://cdn.langeek.co/photo/45750/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "glance",
+    "type": "NOUN",
+    "meaning": "mirada rapida",
+    "level": "B1",
+    "example": "She took a quick glance at her watch.",
+    "phonetic": "/ɡlæns/",
+    "image": "https://cdn.langeek.co/photo/58621/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "gnawing",
+    "type": "NOUN",
+    "meaning": "sensacion que carcome; roedura",
+    "level": "C1",
+    "example": "The constant gnawing of doubt kept her awake.",
+    "phonetic": "/ˈnɔɪŋ/",
+    "image": "https://cdn.langeek.co/photo/59503/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "grace",
+    "type": "NOUN",
+    "meaning": "Gracia, elegancia",
+    "level": "B2",
+    "example": "She danced with effortless grace.",
+    "phonetic": "/ɡreɪs/",
+    "image": "https://cdn.langeek.co/photo/26397/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "grievances",
+    "type": "NOUN",
+    "meaning": "agravios, quejas",
+    "level": "C1",
+    "example": "The workers presented their grievances to the manager.",
+    "phonetic": "/ˈɡrivənsɪz/",
+    "image": "https://cdn.langeek.co/photo/28065/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "grocery",
+    "type": "NOUN",
+    "meaning": "tienda de comestibles",
+    "level": "A2",
+    "example": "A small grocery on the corner sells fresh bread.",
+    "phonetic": "/ˈɡroʊsəri/",
+    "image": "https://cdn.langeek.co/photo/49177/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "guests",
+    "type": "NOUN",
+    "meaning": "Invitados",
+    "level": "A2",
+    "example": "We are expecting several guests for dinner tonight.",
+    "phonetic": "/ɡɛsts/",
+    "image": "https://www.brides.com/thmb/QfWdtDYG8Ok0PaiH0OF2oj2czdw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/wedding-guests-at-wedding-recirc-getty-1-3-e4f40539ba774d5bb364139ac1abb7f0.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "hades",
+    "type": "NOUN",
+    "meaning": "infierno, hades",
+    "level": "C1",
+    "example": "The ancient story describes a journey into Hades.",
+    "phonetic": "/ˈheɪdiz/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Hermes_Psykhopompos_Staatliche_Antikensammlungen_2797_n2.jpg/500px-Hermes_Psykhopompos_Staatliche_Antikensammlungen_2797_n2.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "half-dozen",
+    "type": "NOUN",
+    "meaning": "media docena",
+    "level": "B1",
+    "example": "A half-dozen of the eggs were cracked.",
+    "phonetic": "/ˌhæfˈdʌzən/",
+    "image": "https://cdn.langeek.co/photo/35950/original/six?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hall",
+    "type": "NOUN",
+    "meaning": "vestíbulo, salón de entrada",
+    "level": "A2",
+    "example": "The guests waited in the entrance hall.",
+    "phonetic": "/hɔl/",
+    "image": "https://cdn.langeek.co/photo/18161/original/lobby?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "handkerchiefs",
+    "type": "NOUN",
+    "meaning": "Pañuelos",
+    "level": "B2",
+    "example": "He always carries a pair of clean handkerchiefs in his pocket.",
+    "phonetic": "/ˈhæŋkərtʃɪfs/",
+    "image": "https://i5.walmartimages.com/seo/double-sided-bandana-paisley-scarf-colored-bandanas-dozen-multi-cowboy-set-head-handkerchief-extra-large-handkerchiefs-mens-cotton-18x18_c95f7dcf-5bfd-48ba-a85f-092347699e9f.7528579884965567fdb59a46dea7b725.jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hatred",
+    "type": "NOUN",
+    "meaning": "odio",
+    "level": "B1",
+    "example": "His hatred of violence inspired him to work for peace.",
+    "phonetic": "/ˈheɪtrɪd/",
+    "image": "https://cdn.langeek.co/photo/61292/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hay",
+    "type": "NOUN",
+    "meaning": "heno",
+    "level": "B1",
+    "example": "The farmer stored the hay in the barn.",
+    "phonetic": "/heɪ/",
+    "image": "https://cdn.langeek.co/photo/22660/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "headlines",
+    "type": "NOUN",
+    "meaning": "Titulares (de noticias)",
+    "level": "B1",
+    "example": "The scandal hit the front-page headlines today.",
+    "phonetic": "/ˈhɛdlaɪnz/",
+    "image": "https://uplandsoftware.com/kapost/wp-content/uploads/10_experts_on_headlines.png",
+    "audioUrl": null
+  },
+  {
+    "word": "heating",
+    "type": "NOUN",
+    "meaning": "calefaccion",
+    "level": "A2",
+    "example": "We turned on the heating when the house got cold.",
+    "phonetic": "/ˈhitɪŋ/",
+    "image": "https://cdn.langeek.co/photo/62585/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "heavens",
+    "type": "NOUN",
+    "meaning": "cielos",
+    "level": "B2",
+    "example": "They watched the stars appear in the heavens.",
+    "phonetic": "/ˈhɛvənz/",
+    "image": "https://cdn.langeek.co/photo/48629/original/sky?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hindsight",
+    "type": "NOUN",
+    "meaning": "retrospectiva",
+    "level": "C1",
+    "example": "In hindsight, leaving earlier would have been a better idea.",
+    "phonetic": "/ˈhaɪndˌsaɪt/",
+    "image": "https://cdn.langeek.co/photo/39915/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hogs",
+    "type": "NOUN",
+    "meaning": "cerdos",
+    "level": "B2",
+    "example": "The farmer fed the hogs before breakfast.",
+    "phonetic": "/hɔɡz/",
+    "image": "https://cdn.langeek.co/photo/50170/original/pig?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hollyhocks",
+    "type": "NOUN",
+    "meaning": "malvarrosas",
+    "level": "C2",
+    "example": "Tall hollyhocks bloomed beside the cottage wall.",
+    "phonetic": "/ˈhɑlihɑks/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Alcea_rosea_purple.jpg/500px-Alcea_rosea_purple.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "homing",
+    "type": "NOUN",
+    "meaning": "regreso al hogar, orientacion",
+    "level": "C1",
+    "example": "The study explores homing in pigeons released far from their nests.",
+    "phonetic": "/ˈhoʊmɪŋ/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Postduif.jpg/500px-Postduif.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "household",
+    "type": "NOUN",
+    "meaning": "hogar, familia",
+    "level": "B1",
+    "example": "Everyone in our household helps with the cooking.",
+    "phonetic": "/ˈhaʊsˌhoʊld/",
+    "image": "https://cdn.langeek.co/photo/60845/original/family?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "hummingbird",
+    "type": "NOUN",
+    "meaning": "colibri",
+    "level": "B2",
+    "example": "A hummingbird hovered beside the bright red flower.",
+    "phonetic": "/ˈhʌmɪŋˌbɝd/",
+    "image": "https://cdn.langeek.co/photo/50219/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "ignorance",
+    "type": "NOUN",
+    "meaning": "Ignorancia",
+    "level": "C1",
+    "example": "His comments were based purely on ignorance of the facts.",
+    "phonetic": "/ˈɪɡnərəns/",
+    "image": "https://www.shutterstock.com/image-vector/ignorance-600w-666054244.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "illness",
+    "type": "NOUN",
+    "meaning": "enfermedad",
+    "level": "A2",
+    "example": "She missed a week of school because of an illness.",
+    "phonetic": "/ˈɪlnəs/",
+    "image": "https://cdn.langeek.co/photo/61678/original/sickness?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "injustice",
+    "type": "NOUN",
+    "meaning": "injusticia",
+    "level": "B2",
+    "example": "The story focuses on a community's struggle against injustice.",
+    "phonetic": "/ɪnˈdʒʌstɪs/",
+    "image": "https://cdn.langeek.co/photo/68922/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "input",
+    "type": "NOUN",
+    "meaning": "Entrada, aportación, contribución",
+    "level": "B2",
+    "example": "I would really appreciate your input on this project.",
+    "phonetic": "/ˈɪnpʊt/",
+    "image": "https://i.ytimg.com/vi/g8C5aUCFM5o/maxresdefault.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "insights",
+    "type": "NOUN",
+    "meaning": "Perspectivas, conocimientos profundos",
+    "level": "B2",
+    "example": "The book provides valuable insights into human behavior.",
+    "phonetic": "/ˈɪnsaɪts/",
+    "image": "https://cdn.langeek.co/photo/45148/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "insurance",
+    "type": "NOUN",
+    "meaning": "seguro",
+    "level": "B1",
+    "example": "She keeps her insurance documents in a folder.",
+    "phonetic": "/ɪnˈʃʊrəns/",
+    "image": "https://cdn.langeek.co/photo/68837/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "islands",
+    "type": "NOUN",
+    "meaning": "islas",
+    "level": "A1",
+    "example": "We visited three islands during our trip.",
+    "phonetic": "/ˈaɪləndz/",
+    "image": "https://cdn.langeek.co/photo/49103/original/island?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "issues",
+    "type": "NOUN",
+    "meaning": "Problemas, fallos, asuntos, cuestiones",
+    "level": "B1",
+    "example": "We need to resolve these technical issues before the launch.",
+    "phonetic": "/ˈɪʃuːz/",
+    "image": "https://aprika.com/wp-content/uploads/2022/07/Issue-1024x576.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "joy",
+    "type": "NOUN",
+    "meaning": "alegría",
+    "level": "B1",
+    "example": "She felt a rush of joy when she saw her family again.",
+    "phonetic": "/dʒɔɪ/",
+    "image": "https://cdn.langeek.co/photo/52033/original/joy?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "knell",
+    "type": "NOUN",
+    "meaning": "toque funebre, presagio",
+    "level": "C2",
+    "example": "The slow knell of the bell echoed through the village.",
+    "phonetic": "/nɛl/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cemeterybelltower4.jpg/500px-Cemeterybelltower4.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "lad",
+    "type": "NOUN",
+    "meaning": "muchacho",
+    "level": "A2",
+    "example": "The young lad helped his grandfather in the garden.",
+    "phonetic": "/læd/",
+    "image": "https://cdn.langeek.co/photo/60862/original/boy?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "lake",
+    "type": "NOUN",
+    "meaning": "Lago",
+    "level": "A2",
+    "example": "We rented a small cabin near the beautiful blue lake.",
+    "phonetic": "/leɪk/",
+    "image": "https://www.rom.on.ca/sites/default/files/styles/hero_image_xl_x2_2812x1580/public/2025-09/Crawford%20Lake%20aerial%20view.png.webp?h=854a7be2&itok=vHicca8B",
+    "audioUrl": null
+  },
+  {
+    "word": "landscape",
+    "type": "NOUN",
+    "meaning": "Paisaje, panorama",
+    "level": "B1",
+    "example": "The snowy landscape was breathtaking.",
+    "phonetic": "/ˈlændskeɪp/",
+    "image": "https://thumbs.dreamstime.com/b/idyllic-summer-landscape-clear-mountain-lake-alps-45054687.jpg?w=768",
+    "audioUrl": null
+  },
+  {
+    "word": "lath",
+    "type": "NOUN",
+    "meaning": "liston delgado",
+    "level": "C2",
+    "example": "The carpenter nailed a wooden lath to the wall frame.",
+    "phonetic": "/læθ/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Lath.jpg/500px-Lath.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "lens",
+    "type": "NOUN",
+    "meaning": "lente",
+    "level": "B2",
+    "example": "He cleaned the camera lens with a soft cloth.",
+    "phonetic": "/lɛnz/",
+    "image": "https://cdn.langeek.co/photo/65649/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "leverage",
+    "type": "NOUN",
+    "meaning": "influencia, apalancamiento",
+    "level": "C1",
+    "example": "Her experience gave her leverage in the negotiations.",
+    "phonetic": "/ˈlɛvərɪdʒ/",
+    "image": "https://cdn.langeek.co/photo/28073/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "liability",
+    "type": "NOUN",
+    "meaning": "responsabilidad, deuda",
+    "level": "C1",
+    "example": "The company accepted liability for the damage.",
+    "phonetic": "/ˌlaɪəˈbɪləti/",
+    "image": "https://cdn.langeek.co/photo/18663/original/debt?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "libations",
+    "type": "NOUN",
+    "meaning": "Libaciones, bebidas (usualmente alcohólicas)",
+    "level": "C2",
+    "example": "We offered libations to celebrate the victory.",
+    "phonetic": "/laɪˈbeɪʃənz/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/%D0%91%D1%8D%D0%BB%D0%B8%D0%BA%D1%82%D0%BE.JPG/500px-%D0%91%D1%8D%D0%BB%D0%B8%D0%BA%D1%82%D0%BE.JPG",
+    "audioUrl": null
+  },
+  {
+    "word": "liking",
+    "type": "NOUN",
+    "meaning": "gusto, agrado",
+    "level": "B2",
+    "example": "She developed a liking for classical music.",
+    "phonetic": "/ˈlaɪkɪŋ/",
+    "image": "https://cdn.langeek.co/photo/72643/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "lineage",
+    "type": "NOUN",
+    "meaning": "Linaje, ascendencia",
+    "level": "C1",
+    "example": "She comes from a noble lineage of warriors.",
+    "phonetic": "/ˈlɪniɪdʒ/",
+    "image": "https://cdn.langeek.co/photo/68759/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "lodging",
+    "type": "NOUN",
+    "meaning": "alojamiento",
+    "level": "B2",
+    "example": "We found affordable lodging near the station.",
+    "phonetic": "/ˈlɑdʒɪŋ/",
+    "image": "https://cdn.langeek.co/photo/71265/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "lungs",
+    "type": "NOUN",
+    "meaning": "pulmones",
+    "level": "B1",
+    "example": "She filled her lungs with air before diving into the pool.",
+    "phonetic": "/lʌŋz/",
+    "image": "https://cdn.langeek.co/photo/50727/original/lung?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "luster",
+    "type": "NOUN",
+    "meaning": "brillo",
+    "level": "C1",
+    "example": "Polishing restored the silver bowl's luster.",
+    "phonetic": "/ˈlʌstər/",
+    "image": "https://cdn.langeek.co/photo/45828/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "madness",
+    "type": "NOUN",
+    "meaning": "locura",
+    "level": "C1",
+    "example": "Driving through the blizzard would be madness.",
+    "phonetic": "/ˈmædnəs/",
+    "image": "https://cdn.langeek.co/photo/61840/original/crazy?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "maids",
+    "type": "NOUN",
+    "meaning": "criadas, empleadas domesticas",
+    "level": "B2",
+    "example": "The maids finished cleaning the rooms before noon.",
+    "phonetic": "/meɪdz/",
+    "image": "https://cdn.langeek.co/photo/19314/original/servant?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "manner",
+    "type": "NOUN",
+    "meaning": "manera, forma",
+    "level": "B1",
+    "example": "She answered the question in a calm manner.\nShe answered every question in a polite manner.",
+    "phonetic": "/ˈmænər/",
+    "image": "https://cdn.langeek.co/photo/49726/original/how?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "matter",
+    "type": "NOUN",
+    "meaning": "Asunto, tema, materia",
+    "level": "B1",
+    "example": "This is a private matter and I prefer not to discuss it.",
+    "phonetic": "/ˈmætər/",
+    "image": "https://www.science-sparks.com/wp-content/uploads/2022/03/States-of-Matter-1024x998.jpeg.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "mindset",
+    "type": "NOUN",
+    "meaning": "Modo de pensar",
+    "level": "B2",
+    "example": "Having a positive mindset can help you overcome any challenge.",
+    "phonetic": "/ˈmaɪndˌsɛt/",
+    "image": "https://www.growthengineering.co.uk/wp-content/uploads/2025/03/Dwecks-Mindset-Theory_Diagram.png",
+    "audioUrl": null
+  },
+  {
+    "word": "mortgage",
+    "type": "NOUN",
+    "meaning": "hipoteca",
+    "level": "B2",
+    "example": "They make a payment on their mortgage every month.",
+    "phonetic": "/ˈmɔrɡɪdʒ/",
+    "image": "https://cdn.langeek.co/photo/21110/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "muslin",
+    "type": "NOUN",
+    "meaning": "muselina",
+    "level": "C2",
+    "example": "She used a piece of muslin to strain the mixture.",
+    "phonetic": "/ˈmʌzlɪn/",
+    "image": "https://cdn.langeek.co/photo/34953/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "nerve",
+    "type": "NOUN",
+    "meaning": "nervio, valor",
+    "level": "B1",
+    "example": "She finally found the nerve to speak in front of the class.",
+    "phonetic": "/nɝv/",
+    "image": "https://cdn.langeek.co/photo/62299/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "nightfall",
+    "type": "NOUN",
+    "meaning": "Anochecer",
+    "level": "C1",
+    "example": "We should return to the camp before nightfall.",
+    "phonetic": "/ˈnaɪtfɔːl/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX1UhEYTEF8W3zxKucLJrg1-I2_uV7ZZ3XjC7cL4hMFLt0qE0inPfNU_m-&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "nightgown",
+    "type": "NOUN",
+    "meaning": "camison",
+    "level": "B2",
+    "example": "She put on a warm nightgown before going to bed.",
+    "phonetic": "/ˈnaɪtɡaʊn/",
+    "image": "https://cdn.langeek.co/photo/25018/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "odds",
+    "type": "NOUN",
+    "meaning": "probabilidades",
+    "level": "B2",
+    "example": "The odds of finding a seat improved after the crowd left.",
+    "phonetic": "/ɑdz/",
+    "image": "https://cdn.langeek.co/photo/69931/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "outage",
+    "type": "NOUN",
+    "meaning": "corte de servicio",
+    "level": "B2",
+    "example": "The power outage left the neighborhood in darkness.",
+    "phonetic": "/ˈaʊtɪdʒ/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Calle_Larga_at_night_during_power_cut.jpg/500px-Calle_Larga_at_night_during_power_cut.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "overlap",
+    "type": "NOUN",
+    "meaning": "superposicion",
+    "level": "B2",
+    "example": "There is some overlap between the two courses.",
+    "phonetic": "/ˈoʊvərˌlæp/",
+    "image": "https://cdn.langeek.co/photo/48041/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "palliative",
+    "type": "NOUN",
+    "meaning": "paliativo",
+    "level": "C2",
+    "example": "The small bonus was a palliative for the team's frustration.",
+    "phonetic": "/ˈpæliətɪv/",
+    "image": "https://cdn.langeek.co/photo/21507/original/image?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "Pigeon",
+    "type": "NOUN",
+    "meaning": "Paloma",
+    "level": "B1",
+    "example": "A grey pigeon landed on the balcony to eat some breadcrumbs.",
+    "phonetic": "/ˈpɪdʒɪn/",
+    "image": "https://a-z-animals.com/media/2021/01/Pigeon-close-up.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "pioneer",
+    "type": "NOUN",
+    "meaning": "pionero",
+    "level": "B2",
+    "example": "She became a pioneer in the field of computer animation.",
+    "phonetic": "/ˌpaɪəˈnɪr/",
+    "image": "https://cdn.langeek.co/photo/59386/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "pleas",
+    "type": "NOUN",
+    "meaning": "ruegos, suplicas",
+    "level": "B1",
+    "example": "The children's pleas persuaded their parents to adopt the puppy.",
+    "phonetic": "/pliz/",
+    "image": "https://cdn.langeek.co/photo/19659/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "plot",
+    "type": "NOUN",
+    "meaning": "Trama, argumento, parcela, complot",
+    "level": "B1",
+    "example": "The movie's plot was full of unexpected twists and turns.",
+    "phonetic": "/plɒt/",
+    "image": "https://thumbs.dreamstime.com/b/cartel-de-detectives-con-huellas-digitales-fotos-mapas-y-pistas-conectadas-por-una-cuerda-roja-en-la-pared-ladrillo-blanco-tablero-199515994.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "plunder",
+    "type": "NOUN",
+    "meaning": "saqueo, botin",
+    "level": "C1",
+    "example": "The pirates hid their plunder in a cave.",
+    "phonetic": "/ˈplʌndər/",
+    "image": "https://cdn.langeek.co/photo/47696/thumb?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "poverty",
+    "type": "NOUN",
+    "meaning": "pobreza",
+    "level": "B2",
+    "example": "The organization works to reduce poverty in rural communities.",
+    "phonetic": "/ˈpɑvərti/",
+    "image": "https://cdn.langeek.co/photo/19334/original/poverty?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "profit",
+    "type": "NOUN",
+    "meaning": "Ganancia, beneficio",
+    "level": "B1",
+    "example": "The business made a huge profit during the holiday season.",
+    "phonetic": "/ˈprɒfɪt/",
+    "image": "https://cdn.langeek.co/photo/69039/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "proposal",
+    "type": "NOUN",
+    "meaning": "Propuesta",
+    "level": "B2",
+    "example": "The board of directors approved the new business proposal.",
+    "phonetic": "/prəˈpoʊzəl/",
+    "image": "https://cdn.langeek.co/photo/27696/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "purpose",
+    "type": "NOUN",
+    "meaning": "Propósito, objetivo",
+    "level": "B1",
+    "example": "The main purpose of this meeting is to brainstorm new ideas.",
+    "phonetic": "/ˈpɜːrpəs/",
+    "image": "https://www.theforage.com/blog/wp-content/uploads/2024/05/what-is-my-purpose.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "quotations",
+    "type": "NOUN",
+    "meaning": "citas, cotizaciones",
+    "level": "B2",
+    "example": "Her essay includes quotations from several novels.",
+    "phonetic": "/kwoʊˈteɪʃənz/",
+    "image": "https://cdn.langeek.co/photo/68584/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "railway",
+    "type": "NOUN",
+    "meaning": "ferrocarril",
+    "level": "A2",
+    "example": "The railway connects the town with the coast.",
+    "phonetic": "/ˈreɪlˌweɪ/",
+    "image": "https://cdn.langeek.co/photo/18565/original?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "rash",
+    "type": "NOUN",
+    "meaning": "Sarpullido",
+    "level": "B2",
+    "example": "He developed a red rash after touching the poisonous plant.",
+    "phonetic": "/ræʃ/",
+    "image": "https://smb.ibsrv.net/imageresizer/image/article_manager/1200x1200/15042/992451/heroimage0.456372001687450285.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "rat",
+    "type": "NOUN",
+    "meaning": "Rata",
+    "level": "A2",
+    "example": "I saw a huge rat in the dark alley.",
+    "phonetic": "/ræt/",
+    "image": "https://media.newyorker.com/photos/697d223ad8bad115473eaf6f/master/w_1920,c_limit/GALCHEN-NYC-RATS_Buricelli.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "regret",
+    "type": "NOUN",
+    "meaning": "Arrepentimiento, pesar",
+    "level": "B2",
+    "example": "I have no regret about the decision I made yesterday.",
+    "phonetic": "/rɪˈɡrɛt/",
+    "image": "https://cdn.langeek.co/photo/52155/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "relief",
+    "type": "NOUN",
+    "meaning": "alivio",
+    "level": "B1",
+    "example": "He felt relief when he found his missing keys.",
+    "phonetic": "/rɪˈlif/",
+    "image": "https://cdn.langeek.co/photo/52105/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "Renaissance",
+    "type": "NOUN",
+    "meaning": "Renacimiento",
+    "level": "B2",
+    "example": "Our class is studying the art of the Renaissance.",
+    "phonetic": "/ˈrɛnəˌsɑns/",
+    "image": "https://cdn.langeek.co/photo/66393/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "resentment",
+    "type": "NOUN",
+    "meaning": "resentimiento",
+    "level": "C1",
+    "example": "His unfair remarks caused resentment among his coworkers.",
+    "phonetic": "/rɪˈzɛntmənt/",
+    "image": "https://cdn.langeek.co/photo/48753/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "retrieval",
+    "type": "NOUN",
+    "meaning": "Recuperación, extracción",
+    "level": "C1",
+    "example": "The retrieval of the lost data took three days.",
+    "phonetic": "/rɪˈtrivəl/",
+    "image": "https://cdn.langeek.co/photo/74875/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "ribbons",
+    "type": "NOUN",
+    "meaning": "cintas",
+    "level": "B1",
+    "example": "She decorated the gifts with blue ribbons.",
+    "phonetic": "/ˈrɪbənz/",
+    "image": "https://cdn.langeek.co/photo/25395/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "rise",
+    "type": "NOUN",
+    "meaning": "Subida, aumento, ascenso",
+    "level": "B1",
+    "example": "There has been a significant rise in the cost of living.",
+    "phonetic": "/raɪz/",
+    "image": "https://ila.edu.vn/wp-content/uploads/2023/07/ila-y-nghia-cua-rise-2-768x510.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "roof",
+    "type": "NOUN",
+    "meaning": "Techo",
+    "level": "A2",
+    "example": "The heavy rain caused a leak in the roof of our house.",
+    "phonetic": "/ruːf/",
+    "image": "https://roofingaboveall.com/wp-content/uploads/2024/09/Asphalt-roof.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "rope",
+    "type": "NOUN",
+    "meaning": "Cuerda, soga",
+    "level": "B1",
+    "example": "Make sure to tie the rope securely to the anchor.",
+    "phonetic": "/roʊp/",
+    "image": "https://ironequipmentmx.com/cdn/shop/files/photo_2023-07-06_09-26-44_1024x1024.jpg?v=1688657133",
+    "audioUrl": null
+  },
+  {
+    "word": "sack",
+    "type": "NOUN",
+    "meaning": "saco, saqueo",
+    "level": "B1",
+    "example": "The sack was full of potatoes.",
+    "phonetic": "/sæk/",
+    "image": "https://cdn.langeek.co/photo/62994/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "sand",
+    "type": "NOUN",
+    "meaning": "arena",
+    "level": "B1",
+    "example": "The children built a castle out of wet sand.",
+    "phonetic": "/sænd/",
+    "image": "https://cdn.langeek.co/photo/51154/original/sand?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "saucers",
+    "type": "NOUN",
+    "meaning": "Platillos",
+    "level": "B2",
+    "example": "She carefully placed the teacups on their matching saucers.",
+    "phonetic": "/ˈsɔːsərz/",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_641158-CBT107677079166_032026-F.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "scepter",
+    "type": "NOUN",
+    "meaning": "Cetro",
+    "level": "C2",
+    "example": "The king held a golden scepter during the ceremony.",
+    "phonetic": "/ˈsɛptər/",
+    "image": "https://cdnb.artstation.com/p/assets/images/images/010/199/969/large/maya-pillai-screenshot017.jpg?1523122637",
+    "audioUrl": null
+  },
+  {
+    "word": "schedule",
+    "type": "NOUN",
+    "meaning": "Horario, programa, agenda",
+    "level": "A2",
+    "example": "My schedule is completely full until next Tuesday.",
+    "phonetic": "/ˈskɛdʒuːl/",
+    "image": "https://transcode-v2.app.engoo.com/image/fetch/f_auto,c_limit,w_1280,h_800,dpr_2/https://assets.app.engoo.com/images/6j6RLc94A2iUae44YhEvsh.png",
+    "audioUrl": null
+  },
+  {
+    "word": "scheme",
+    "type": "NOUN",
+    "meaning": "Plan, proyecto, sistema, esquema",
+    "level": "B2",
+    "example": "The government launched a new scheme to help small businesses.",
+    "phonetic": "/skiːm/",
+    "image": "https://www.shutterstock.com/shutterstock/photos/261638963/display_1500/stock-vector-participants-in-different-levels-of-a-pyramid-scheme-holding-checks-with-dollar-earnings-on-a-261638963.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "scraps",
+    "type": "NOUN",
+    "meaning": "Sobras, restos, chatarra",
+    "level": "C1",
+    "example": "We fed the scraps of meat to the dog.",
+    "phonetic": "/skræps/",
+    "image": "https://www.lawbriefpublishing.com/wp-content/uploads/2017/10/scrapmetalfront-678x381.png",
+    "audioUrl": null
+  },
+  {
+    "word": "seeking",
+    "type": "NOUN",
+    "meaning": "busqueda",
+    "level": "B1",
+    "example": "The seeking of knowledge is a lifelong pursuit.",
+    "phonetic": "/ˈsikɪŋ/",
+    "image": "https://cdn.langeek.co/photo/28780/original/search?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "segments",
+    "type": "NOUN",
+    "meaning": "Segmentos, partes, porciones",
+    "level": "B2",
+    "example": "The market is divided into different customer segments.",
+    "phonetic": "/ˈsɛɡmənts/",
+    "image": "https://cdn.langeek.co/photo/51842/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "self-esteem",
+    "type": "NOUN",
+    "meaning": "autoestima",
+    "level": "B2",
+    "example": "Learning a new skill helped improve her self-esteem.",
+    "phonetic": "/ˌsɛlfɪˈstim/",
+    "image": "https://cdn.langeek.co/photo/61838/original/confident?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "sensitivity",
+    "type": "NOUN",
+    "meaning": "Sensibilidad",
+    "level": "C1",
+    "example": "The new microphone has a high sensitivity to background noise.",
+    "phonetic": "/ˌsɛnsɪˈtɪvɪti/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPzhpqVsokmm5bujJa45-r74D_dxpDdf6I0vC5CCM3hp69nQiOaHsVN3b&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "sentiment",
+    "type": "NOUN",
+    "meaning": "Sentimiento, opinión",
+    "level": "C1",
+    "example": "The overall sentiment of the review was very positive.",
+    "phonetic": "/ˈsɛntɪmənt/",
+    "image": "https://cdn.langeek.co/photo/23459/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "serendipity",
+    "type": "NOUN",
+    "meaning": "Serendipia, hallazgo afortunado",
+    "level": "C2",
+    "example": "Finding this rare book in a tiny shop was pure serendipity.",
+    "phonetic": "/ˌsɛrənˈdɪpɪti/",
+    "image": "https://m.media-amazon.com/images/S/pv-target-images/2d544e89a953ca67622d324d082ad3a7e04e719fa38add45a95b13cdbb32b1cf._UR1920,1080_.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "Shakespeare",
+    "type": "NOUN",
+    "meaning": "Shakespeare",
+    "level": "B2",
+    "example": "We discussed a play by Shakespeare in class.",
+    "phonetic": "/ˈʃeɪkspɪr/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/500px-William_Shakespeare_by_John_Taylor%2C_edited.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "sheep",
+    "type": "NOUN",
+    "meaning": "oveja, ovejas",
+    "level": "A1",
+    "example": "A flock of sheep was grazing in the field.",
+    "phonetic": "/ʃip/",
+    "image": "https://cdn.langeek.co/photo/50184/original/sheep?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "shovel",
+    "type": "NOUN",
+    "meaning": "Pala",
+    "level": "B2",
+    "example": "He used a shovel to dig a hole for the new tree.",
+    "phonetic": "/ˈʃʌvəl/",
+    "image": "https://cdn.mos.cms.futurecdn.net/MwpiSBMkV7G48AeJwHToqP-1183-80.jpg.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "shrieks",
+    "type": "NOUN",
+    "meaning": "gritos agudos",
+    "level": "C1",
+    "example": "We heard shrieks of excitement from the playground.",
+    "phonetic": "/ʃriks/",
+    "image": "https://cdn.langeek.co/photo/17119/original/scream?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "sickness",
+    "type": "NOUN",
+    "meaning": "enfermedad, nauseas",
+    "level": "B1",
+    "example": "He was absent from work because of sickness.",
+    "phonetic": "/ˈsɪknəs/",
+    "image": "https://cdn.langeek.co/photo/61678/original/sickness?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "sidewalk",
+    "type": "NOUN",
+    "meaning": "acera",
+    "level": "A2",
+    "example": "We walked along the sidewalk to the bookstore.",
+    "phonetic": "/ˈsaɪdˌwɔk/",
+    "image": "https://cdn.langeek.co/photo/28760/original/sidewalk?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "slaughter",
+    "type": "NOUN",
+    "meaning": "Matanza, masacre, sacrificio",
+    "level": "C1",
+    "example": "The battle ended in a terrible slaughter.",
+    "phonetic": "/ˈslɔtər/",
+    "image": "https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2014/3/6/1394141164610/Cattle-carcasses-011.jpg?width=620&dpr=2&s=none&crop=none",
+    "audioUrl": null
+  },
+  {
+    "word": "soil",
+    "type": "NOUN",
+    "meaning": "Tierra, suelo",
+    "level": "B1",
+    "example": "Plants need healthy soil to grow properly.",
+    "phonetic": "/sɔɪl/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9XMWp_adGLtEMF9jt4yhhJhPc0qP0UTWIrCHnNr_AH6uILYFN0p9kOsVY&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "sorceress",
+    "type": "NOUN",
+    "meaning": "Hechicera",
+    "level": "C1",
+    "example": "The sorceress cast a powerful spell.",
+    "phonetic": "/ˈsɔːrsərɪs/",
+    "image": "https://st3.depositphotos.com/1277251/12559/i/450/depositphotos_125596650-stock-photo-asian-witch-woman-showing-pentagram.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "span",
+    "type": "NOUN",
+    "meaning": "Lapso, envergadura, alcance",
+    "level": "B2",
+    "example": "He has a very short attention span.",
+    "phonetic": "/spæn/",
+    "image": "https://packagesteelsystem.com/wp-content/uploads/2023/02/3-ClearSpan-with-Arrow.png",
+    "audioUrl": null
+  },
+  {
+    "word": "spark",
+    "type": "NOUN",
+    "meaning": "Chispa",
+    "level": "B2",
+    "example": "A single spark can start a massive fire.",
+    "phonetic": "/spɑːrk/",
+    "image": "https://dictionary.cambridge.org/images/thumb/spark_noun_002_34982.jpg?version=6.0.80",
+    "audioUrl": null
+  },
+  {
+    "word": "speech",
+    "type": "NOUN",
+    "meaning": "Discurso, habla",
+    "level": "B1",
+    "example": "The president gave an inspiring speech to the nation.",
+    "phonetic": "/spiːtʃ/",
+    "image": "https://cdn.langeek.co/photo/40549/original/speak?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "spell",
+    "type": "NOUN",
+    "meaning": "Hechizo, conjuro / Temporada breve",
+    "level": "B1",
+    "example": "The sorceress cast a powerful spell.",
+    "phonetic": "/spɛl/",
+    "image": "https://artoftheroot.com/cdn/shop/articles/Protection-Spell-Casting-A-Circle_ab2404da-c50d-40d2-9d61-8db946a9ccfe.webp?v=1745259449&width=1920",
+    "audioUrl": null
+  },
+  {
+    "word": "spite",
+    "type": "NOUN",
+    "meaning": "Rencor, despecho",
+    "level": "C1",
+    "example": "He broke the vase out of spite after they had an argument.",
+    "phonetic": "/spaɪt/",
+    "image": "https://cuidateplus.marca.com/sites/default/files/styles/natural/public/cms/2023-01/despecho-ruptura.jpg.webp?itok=8c1mC_zK",
+    "audioUrl": null
+  },
+  {
+    "word": "spouses",
+    "type": "NOUN",
+    "meaning": "conyuges",
+    "level": "B2",
+    "example": "Employees and their spouses were invited to the dinner.",
+    "phonetic": "/ˈspaʊsɪz/",
+    "image": "https://cdn.langeek.co/photo/28159/original/spouse?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "staff",
+    "type": "NOUN",
+    "meaning": "Personal, empleados",
+    "level": "A2",
+    "example": "The hotel staff were very friendly and helpful.",
+    "phonetic": "/stæf/",
+    "image": "https://agenciaoro.com/wp-content/uploads/2025/06/image-9.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "steel",
+    "type": "NOUN",
+    "meaning": "acero",
+    "level": "B1",
+    "example": "The bridge is made of steel.",
+    "phonetic": "/stil/",
+    "image": "https://cdn.langeek.co/photo/37197/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "steward",
+    "type": "NOUN",
+    "meaning": "Administrador, encargado, mayordomo",
+    "level": "C1",
+    "example": "The event steward guided the attendees to their seats.",
+    "phonetic": "/ˈstuːərd/",
+    "image": "https://selectionpartners.net/wp-content/uploads/2019/11/Buffet-Steward.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "storeys",
+    "type": "NOUN",
+    "meaning": "Pisos (de un edificio)",
+    "level": "B2",
+    "example": "The new office building will have twenty storeys.",
+    "phonetic": "/ˈstɔːriz/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6_pxec86TfNW7q0JyGlWblHl5RC9Aew6xESHAKT_3mQ&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "stove",
+    "type": "NOUN",
+    "meaning": "estufa",
+    "level": "A2",
+    "example": "A pot of soup was simmering on the stove.",
+    "phonetic": "/stoʊv/",
+    "image": "https://cdn.langeek.co/photo/48529/original/stove?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "streetcar",
+    "type": "NOUN",
+    "meaning": "tranvia",
+    "level": "B1",
+    "example": "We took the streetcar to the museum.",
+    "phonetic": "/ˈstritˌkɑr/",
+    "image": "https://cdn.langeek.co/photo/36319/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "Strike",
+    "type": "NOUN",
+    "meaning": "Huelga",
+    "level": "B1",
+    "example": "The workers decided to go on strike for better wages.",
+    "phonetic": "/straɪk/",
+    "image": "https://image.cnbcfm.com/api/v1/image/108034181-1726254300528-gettyimages-2170953404-BOEING_STRIKE.jpeg?v=1726254352&w=1600&h=900",
+    "audioUrl": null
+  },
+  {
+    "word": "stuff",
+    "type": "NOUN",
+    "meaning": "cosas, material",
+    "level": "A2",
+    "example": "Please put your stuff in the closet.",
+    "phonetic": "/stʌf/",
+    "image": "https://cdn.langeek.co/photo/60815/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "suitability",
+    "type": "NOUN",
+    "meaning": "idoneidad",
+    "level": "B2",
+    "example": "The interview helped us assess her suitability for the role.",
+    "phonetic": "/ˌsutəˈbɪləti/",
+    "image": "https://cdn.langeek.co/photo/68196/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "supervision",
+    "type": "NOUN",
+    "meaning": "Supervisión, vigilancia",
+    "level": "B2",
+    "example": "The children require constant supervision.",
+    "phonetic": "/ˌsupərˈvɪʒən/",
+    "image": "https://www.formacionsmart.com/wp-content/uploads/2023/03/supervisor-eficaz-lider-eficiente.jpg.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "supplies",
+    "type": "NOUN",
+    "meaning": "Suministros, provisiones",
+    "level": "B1",
+    "example": "We need to buy more office supplies for the printer.",
+    "phonetic": "/səˈplaɪz/",
+    "image": "https://cdn.langeek.co/photo/46832/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "surge",
+    "type": "NOUN",
+    "meaning": "Oleada, aumento repentino",
+    "level": "C1",
+    "example": "There was a sudden surge in electricity demand during the heatwave.",
+    "phonetic": "/sɜːrdʒ/",
+    "image": "https://cdn.langeek.co/photo/51708/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "sword",
+    "type": "NOUN",
+    "meaning": "espada",
+    "level": "B1",
+    "example": "The knight carried a sword and a shield.",
+    "phonetic": "/sɔrd/",
+    "image": "https://cdn.langeek.co/photo/69201/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "takeaways",
+    "type": "NOUN",
+    "meaning": "Conclusiones, puntos clave a recordar",
+    "level": "B2",
+    "example": "The main takeaways from the meeting were clear.",
+    "phonetic": "/ˈteɪkəweɪz/",
+    "image": "https://as2.ftcdn.net/v2/jpg/07/63/40/73/1000_F_763407340_CxnBc0A0MPLWZGpbMJjTV6JAhvwuItbh.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "tears",
+    "type": "NOUN",
+    "meaning": "lagrimas",
+    "level": "A2",
+    "example": "Tears ran down her cheeks when she heard the happy news.",
+    "phonetic": "/tɪrz/",
+    "image": "https://cdn.langeek.co/photo/20211/original/tear?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "throughput",
+    "type": "NOUN",
+    "meaning": "Rendimiento, tasa de transmisión",
+    "level": "C1",
+    "example": "The new factory layout has significantly increased our production throughput.",
+    "phonetic": "/ˈθruːpʊt/",
+    "image": "https://www.totalphase.com/media/blog/2022/09/Latency-Throughput-Bandwidth.png",
+    "audioUrl": null
+  },
+  {
+    "word": "thyroid",
+    "type": "NOUN",
+    "meaning": "tiroides",
+    "level": "B2",
+    "example": "The diagram shows the location of the thyroid.",
+    "phonetic": "/ˈθaɪrɔɪd/",
+    "image": "https://cdn.langeek.co/photo/30379/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "time-keeping",
+    "type": "NOUN",
+    "meaning": "Control del tiempo, puntualidad",
+    "level": "B2",
+    "example": "Good time-keeping is essential for success in this job.",
+    "phonetic": "/ˈtaɪm ˌkiːpɪŋ/",
+    "image": "https://c.tadst.com/gfx/1200x630/history-of-timekeeping.png?1",
+    "audioUrl": null
+  },
+  {
+    "word": "trails",
+    "type": "NOUN",
+    "meaning": "Senderos, rutas, rastro, huella, registro",
+    "level": "B1",
+    "example": "We spent the afternoon hiking on the mountain trails.",
+    "phonetic": "/treɪlz/",
+    "image": "https://menla.org/wp-content/uploads/2018/03/Hiking-Trail-No-People-2-800x800.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "trousers",
+    "type": "NOUN",
+    "meaning": "pantalones",
+    "level": "A2",
+    "example": "He wore dark trousers to the interview.",
+    "phonetic": "/ˈtraʊzərz/",
+    "image": "https://cdn.langeek.co/photo/50966/original/pants?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "trowel",
+    "type": "NOUN",
+    "meaning": "paleta de jardineria",
+    "level": "C1",
+    "example": "I used a trowel to dig a small hole for the seedling.",
+    "phonetic": "/ˈtraʊəl/",
+    "image": "https://cdn.langeek.co/photo/33595/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "upkeep",
+    "type": "NOUN",
+    "meaning": "Mantenimiento, conservación",
+    "level": "C1",
+    "example": "The historical mansion requires a lot of money for its upkeep.",
+    "phonetic": "/ˈʌpkiːp/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLkjmePKzv_zrFTjKFRfEuyrTIRtIzxZCpjzsNkAOkzQ&s",
+    "audioUrl": null
+  },
+  {
+    "word": "upturn",
+    "type": "NOUN",
+    "meaning": "Mejora, repunte",
+    "level": "C1",
+    "example": "There has been a recent upturn in the local economy.",
+    "phonetic": "/ˈʌptɜːrn/",
+    "image": "https://m.media-amazon.com/images/I/71AJsWFe-HL._UF1000,1000_QL80_.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "voiceover",
+    "type": "NOUN",
+    "meaning": "Voz en off, locución",
+    "level": "B2",
+    "example": "The documentary uses a famous actor for the voiceover.",
+    "phonetic": "/ˈvɔɪsˌoʊvər/",
+    "image": "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/51717/article_full%401x.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "waveform",
+    "type": "NOUN",
+    "meaning": "Forma de onda (Audio/Física)",
+    "level": "C2",
+    "example": "The synthesizer generates a complex waveform.",
+    "phonetic": "/ˈweɪvˌfɔrm/",
+    "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/blogs/2147484495/images/c6a30-cd06-4fb2-5dd5-72a362d041_The_Cycle_of_Sound_-_6_Ways_to_Measure_Audio_Waveforms.png",
+    "audioUrl": null
+  },
+  {
+    "word": "wedding",
+    "type": "NOUN",
+    "meaning": "Boda",
+    "level": "A2",
+    "example": "They invited over two hundred guests to their wedding.",
+    "phonetic": "/ˈwɛdɪŋ/",
+    "image": "https://cdn.langeek.co/photo/18704/original/wedding?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "wellness",
+    "type": "NOUN",
+    "meaning": "Bienestar",
+    "level": "B2",
+    "example": "Yoga and meditation are great for your overall wellness.",
+    "phonetic": "/ˈwɛlnəs/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfSMCA75Q-KLd4VtlyefPy0uOyt5hX3saQs_9UMSc9Fjc2XwHrB30gyTM&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "whoops",
+    "type": "NOUN",
+    "meaning": "exclamacion de sorpresa o error",
+    "level": "B1",
+    "example": "Whoops! I sent the message to the wrong person.",
+    "phonetic": "/wʊps/",
+    "image": "https://cdn.langeek.co/photo/48863/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "widow",
+    "type": "NOUN",
+    "meaning": "viuda",
+    "level": "B1",
+    "example": "The widow kept a photograph of her late husband on her desk.",
+    "phonetic": "/ˈwɪdoʊ/",
+    "image": "https://cdn.langeek.co/photo/35886/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "wireless",
+    "type": "NOUN",
+    "meaning": "radio, comunicacion inalambrica",
+    "level": "B2",
+    "example": "Wireless has made it easier to connect devices without cables.",
+    "phonetic": "/ˈwaɪrləs/",
+    "image": "https://cdn.langeek.co/photo/28395/original/radio?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "witcher",
+    "type": "NOUN",
+    "meaning": "Brujo (cazador de monstruos)",
+    "level": "C1",
+    "example": "The witcher accepted the contract to slay the beast.",
+    "phonetic": "/ˈwɪtʃər/",
+    "image": "https://ichef.bbci.co.uk/images/ic/1024xn/p07y9rmn.jpg.webp",
+    "audioUrl": null
+  },
+  {
+    "word": "witness",
+    "type": "NOUN",
+    "meaning": "Testigo",
+    "level": "B2",
+    "example": "He was a witness to the accident.",
+    "phonetic": "/ˈwɪtnəs/",
+    "image": "https://cdn.langeek.co/photo/20842/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "wits",
+    "type": "NOUN",
+    "meaning": "Ingenio, inteligencia, juicio",
+    "level": "C1",
+    "example": "You must keep your wits about you in the forest.",
+    "phonetic": "/wɪts/",
+    "image": "https://static.eldiario.es/clip/661295a6-b86b-4f9e-acef-6cff4f994c04_16-9-discover-aspect-ratio_default_0.jpg",
+    "audioUrl": null
+  },
+  {
+    "word": "wives",
+    "type": "NOUN",
+    "meaning": "esposas",
+    "level": "A1",
+    "example": "The two brothers arrived with their wives.",
+    "phonetic": "/waɪvz/",
+    "image": "https://cdn.langeek.co/photo/60913/original/wife?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "wonder",
+    "type": "NOUN",
+    "meaning": "Maravilla, asombro",
+    "level": "B1",
+    "example": "I looked at the majestic waterfall with a sense of wonder.",
+    "phonetic": "/ˈwʌndər/",
+    "image": "https://cdn.langeek.co/photo/59454/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "word": "workload",
+    "type": "NOUN",
+    "meaning": "Carga de trabajo",
+    "level": "B2",
+    "example": "She struggled to manage her heavy workload this week.",
+    "phonetic": "/ˈwɜːrkloʊd/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDZMBL0FtABOYwhOL635OMDHim0P4DOXfBiiR4v5urBxcypCY-njyFofCH&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "worth",
+    "type": "NOUN",
+    "meaning": "Valor, mérito",
+    "level": "B1",
+    "example": "It is hard to estimate the true worth of this antique painting.",
+    "phonetic": "/wɜːrθ/",
+    "image": "https://assets3.theenglishfarm.com/cdn/ff/XHVdja1LHdQ0YmXsj_qSRns0AdRpgHCKoWuefVJaHWU/1612562683/public/styles/featured_image/public/business7-150ppp-01.jpg?itok=1a7E8XwS",
+    "audioUrl": null
+  },
+  {
+    "word": "wrangling",
+    "type": "NOUN",
+    "meaning": "Disputa, discusión, altercado",
+    "level": "C2",
+    "example": "After months of political wrangling, they finally passed the law.",
+    "phonetic": "/ˈræŋɡlɪŋ/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn_NWlw55ktF5YLtWXaSHc4R7zK0sgY0KOjmOw5xh2Amx2q0jVPFrQcr6m&s=10",
+    "audioUrl": null
+  },
+  {
+    "word": "wren",
+    "type": "NOUN",
+    "meaning": "chochin, pajaro pequeno",
+    "level": "C1",
+    "example": "A tiny wren landed on the garden fence.",
+    "phonetic": "/rɛn/",
+    "image": "https://cdn.langeek.co/photo/25118/original/?type=jpeg",
+    "audioUrl": null
+  }
+]

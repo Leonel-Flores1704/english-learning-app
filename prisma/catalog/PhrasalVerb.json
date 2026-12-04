@@ -1,0 +1,1132 @@
+[
+  {
+    "verb": "agree with",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Estar de acuerdo con",
+    "level": "A2",
+    "example": "I completely agree with you.",
+    "phonetic": "/əˈɡriː wɪð/",
+    "image": "https://cdn.langeek.co/photo/66636/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "back in",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Volver / regresar",
+    "level": "B1",
+    "example": "I'm going out, but I'll be back in an hour.",
+    "phonetic": "/bæk ɪn/",
+    "image": "https://cdn.langeek.co/photo/61528/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "back off",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Alejarse / retroceder / dejar de presionar",
+    "level": "B2",
+    "example": "You need to back off and give me some space.",
+    "phonetic": "/bæk ɒf/",
+    "image": "https://cdn.langeek.co/photo/23743/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "believe in",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Creer en",
+    "level": "A2",
+    "example": "Do you believe in ghosts?",
+    "phonetic": "/bɪˈliːv ɪn/",
+    "image": "https://cdn.langeek.co/photo/23635/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "break down",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Averiarse / desglosar",
+    "level": "B1",
+    "example": "My car broke down on the highway.",
+    "phonetic": "/breɪk daʊn/",
+    "image": "https://cdn.langeek.co/photo/49832/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "break off",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Romper, interrumpir, terminar",
+    "level": "B2",
+    "example": "They broke off the engagement.",
+    "phonetic": "/breɪk ɒf/",
+    "image": "https://cdn.langeek.co/photo/46595/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "break out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Salir / aparecer / escapar",
+    "level": "B2",
+    "example": "A fire broke out in the building.",
+    "phonetic": "/breɪk aʊt/",
+    "image": "https://cdn.langeek.co/photo/48733/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "break up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Romperse / acabar con (relación)",
+    "level": "A2",
+    "example": "They broke up after three years of dating.",
+    "phonetic": "/breɪk ʌp/",
+    "image": "https://cdn.langeek.co/photo/62940/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "call off",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Cancelar",
+    "level": "B1",
+    "example": "They called off the meeting.",
+    "phonetic": "/kɔːl ɒf/",
+    "image": "https://cdn.langeek.co/photo/61556/original/cancel?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "call out",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "llamar en voz alta; denunciar",
+    "level": "B1",
+    "example": "The clerk had to call out the next bid.",
+    "phonetic": "/kɔl ˈaʊt/",
+    "image": "https://cdn.langeek.co/photo/71374/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "carry on",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Continuar / seguir adelante",
+    "level": "B1",
+    "example": "We must carry on despite the difficulties.",
+    "phonetic": "/ˈkæri ɒn/",
+    "image": "https://cdn.langeek.co/photo/43014/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "catch up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Ponerse al día / actualizarse",
+    "level": "B1",
+    "example": "Let's grab a coffee and catch up.",
+    "phonetic": "/kætʃ ʌp/",
+    "image": "https://cdn.langeek.co/photo/44832/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "check in",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Registrar entrada",
+    "level": "A2",
+    "example": "We need to check in at the hotel reception.",
+    "phonetic": "/tʃɛk ɪn/",
+    "image": "https://cdn.langeek.co/photo/61598/original/check-in?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "check out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Registro de salida",
+    "level": "A2",
+    "example": "What time do we have to check out?",
+    "phonetic": "/tʃɛk aʊt/",
+    "image": "https://cdn.langeek.co/photo/61652/original/check-out?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "come along",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Avanzar / venir / acompañar",
+    "level": "B1",
+    "example": "How is your project coming along?",
+    "phonetic": "/kʌm əˈlɒŋ/",
+    "image": "https://cdn.langeek.co/photo/43160/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "come back",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Regresar",
+    "level": "A1",
+    "example": "I will come back later.",
+    "phonetic": "/kʌm bæk/",
+    "image": "https://cdn.langeek.co/photo/61528/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "come in",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Entrar",
+    "level": "A1",
+    "example": "Please, come in and make yourself at home.",
+    "phonetic": "/kʌm ɪn/",
+    "image": "https://cdn.langeek.co/photo/61356/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "come into",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Entrar, heredar, recibir",
+    "level": "B2",
+    "example": "She came into a fortune.",
+    "phonetic": "/kʌm ˈɪntə/",
+    "image": "https://cdn.langeek.co/photo/46676/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "come on",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Vamos",
+    "level": "A1",
+    "example": "Come on, we are going to be late!",
+    "phonetic": "/kʌm ɒn/",
+    "image": "https://cdn.langeek.co/photo/48277/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "come over",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Visitar / venir",
+    "level": "A2",
+    "example": "Do you want to come over to my house?",
+    "phonetic": "/kʌm ˈoʊvər/",
+    "image": "https://cdn.langeek.co/photo/20297/original/guest?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "cut off",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Cortar, aislar, interrumpir (comunicación/suministro)",
+    "level": "B1",
+    "example": "The storm cut off the electricity in the whole town.",
+    "phonetic": "/kʌt ɒf/",
+    "image": "https://cdn.langeek.co/photo/71421/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "deal with",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Tratar / lidiar con",
+    "level": "B1",
+    "example": "He has a lot of problems to deal with right now.",
+    "phonetic": "/diːl wɪð/",
+    "image": "https://cdn.langeek.co/photo/43614/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "depend on",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Depender de ...",
+    "level": "A2",
+    "example": "The picnic will depend on the weather.",
+    "phonetic": "/dɪˈpɛnd ɒn/",
+    "image": "https://cdn.langeek.co/photo/52843/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "dig into",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Profundizar en, investigar, empezar a comer con ganas",
+    "level": "C1",
+    "example": "Let's dig into this problem.",
+    "phonetic": "/dɪɡ ˈɪntə/",
+    "image": "https://cdn.langeek.co/photo/44472/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "drop by",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Pasar / pasar por",
+    "level": "B1",
+    "example": "Drop by my house whenever you want.",
+    "phonetic": "/drɒp baɪ/",
+    "image": "https://cdn.langeek.co/photo/23471/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "drop into",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "pasar por un lugar brevemente",
+    "level": "B2",
+    "example": "The widow would drop into the grocery every morning.",
+    "phonetic": "/drɑp ˈɪntuː/",
+    "image": "https://cdn.langeek.co/photo/23471/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "drop out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Retirarse / abandonar / dejar (algo)",
+    "level": "B2",
+    "example": "He dropped out of college.",
+    "phonetic": "/drɒp aʊt/",
+    "image": "https://cdn.langeek.co/photo/52193/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "eat out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Comer afuera (lugar / restaurante)",
+    "level": "A2",
+    "example": "Let's eat out tonight, I don't want to cook.",
+    "phonetic": "/iːt aʊt/",
+    "image": "https://cdn.langeek.co/photo/23431/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "fall apart",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Desmoronarse / hacerse pedazos",
+    "level": "B2",
+    "example": "The plan fell apart at the last minute.",
+    "phonetic": "/fɔːl əˈpɑːrt/",
+    "image": "https://cdn.langeek.co/photo/23639/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "fall down",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Caer (abajo)",
+    "level": "A2",
+    "example": "Be careful not to fall down the stairs.",
+    "phonetic": "/fɔːl daʊn/",
+    "image": "https://cdn.langeek.co/photo/49441/original/fall?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "fall out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Reñir / disgustarse",
+    "level": "B2",
+    "example": "They fell out over a silly argument.",
+    "phonetic": "/fɔːl aʊt/",
+    "image": "https://cdn.langeek.co/photo/52803/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "fed up",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "estar harto de algo",
+    "level": "B1",
+    "example": "The staff were fed up with the outage.",
+    "phonetic": "/fɛd ˈʌp/",
+    "image": "https://cdn.langeek.co/photo/60406/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "fill in",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Rellenar un formulario",
+    "level": "A2",
+    "example": "Please fill in the application.",
+    "phonetic": "/fɪl ɪn/",
+    "image": "https://cdn.langeek.co/photo/22331/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "find out",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Averiguar / descubrir",
+    "level": "A2",
+    "example": "I need to find out the truth.",
+    "phonetic": "/faɪnd aʊt/",
+    "image": "https://cdn.langeek.co/photo/48105/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get along with",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Llevarse bien con alguien",
+    "level": "B1",
+    "example": "I get along well with my coworkers.",
+    "phonetic": "/ɡɛt əˈlɒŋ wɪð/",
+    "image": "https://cdn.langeek.co/photo/23643/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get away",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Escapadita / huir / escapar",
+    "level": "B1",
+    "example": "We need to get away for the weekend and relax.",
+    "phonetic": "/ɡɛt əˈweɪ/",
+    "image": "https://cdn.langeek.co/photo/71715/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get by",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Arreglárselas",
+    "level": "B1",
+    "example": "My English is not great, but I can get by.",
+    "phonetic": "/ɡɛt baɪ/",
+    "image": "https://cdn.langeek.co/photo/41792/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get going",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Ponerse en marcha / empezar",
+    "level": "B1",
+    "example": "It's getting late, let's get going.",
+    "phonetic": "/ɡɛt ˈɡoʊɪŋ/",
+    "image": "https://cdn.langeek.co/photo/18595/original/set-off?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get into",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Entrar en, meterse en, involucrarse",
+    "level": "B1",
+    "example": "He got into trouble.",
+    "phonetic": "/ɡɛt ˈɪntə/",
+    "image": "https://cdn.langeek.co/photo/43618/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get on",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Subir a un transporte, como un autobús o tren",
+    "level": "A2",
+    "example": "Get on the train quickly!",
+    "phonetic": "/ɡɛt ɒn/",
+    "image": "https://cdn.langeek.co/photo/62080/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get over",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Superar algo/alguien o recuperarse",
+    "level": "B1",
+    "example": "It took her months to get over the breakup.",
+    "phonetic": "/ɡɛt ˈoʊvər/",
+    "image": "https://cdn.langeek.co/photo/32618/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get together",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Juntarse / reunirse",
+    "level": "A2",
+    "example": "Let's get together for lunch next week.",
+    "phonetic": "/ɡɛt təˈɡɛðər/",
+    "image": "https://cdn.langeek.co/photo/37239/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "get up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Levantarse (cuando se descansa)",
+    "level": "A1",
+    "example": "I get up at 7 AM every day.",
+    "phonetic": "/ɡɛt ʌp/",
+    "image": "https://cdn.langeek.co/photo/43358/original/get-up?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "give away",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Regalar / revelar",
+    "level": "B1",
+    "example": "Don't give away the secret.",
+    "phonetic": "/ɡɪv əˈweɪ/",
+    "image": "https://cdn.langeek.co/photo/23473/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "give back",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Devolver algo",
+    "level": "A2",
+    "example": "Give back my book.",
+    "phonetic": "/ɡɪv bæk/",
+    "image": "https://cdn.langeek.co/photo/46824/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "give in",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Ceder",
+    "level": "B2",
+    "example": "The company finally gave in to the workers' demands.",
+    "phonetic": "/ɡɪv ɪn/",
+    "image": "https://cdn.langeek.co/photo/44422/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "give up",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Rendirse / dejar un hábito",
+    "level": "A2",
+    "example": "He gave up smoking last year.",
+    "phonetic": "/ɡɪv ʌp/",
+    "image": "https://cdn.langeek.co/photo/21278/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "go along with",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Estar de acuerdo con",
+    "level": "B2",
+    "example": "I'll go along with whatever you decide.",
+    "phonetic": "/ɡoʊ əˈlɒŋ wɪð/",
+    "image": "https://cdn.langeek.co/photo/66636/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "go away",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Irse / alejarse",
+    "level": "A1",
+    "example": "Please go away and leave me alone.",
+    "phonetic": "/ɡoʊ əˈweɪ/",
+    "image": "https://cdn.langeek.co/photo/44016/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "go by",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "pasar el tiempo; guiarse por",
+    "level": "B1",
+    "example": "Several weeks went by before the railway reopened.",
+    "phonetic": "/ɡoʊ ˈbaɪ/",
+    "image": "https://cdn.langeek.co/photo/51370/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "go off",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Sonar (alarma)",
+    "level": "B1",
+    "example": "My alarm went off at 6 AM.",
+    "phonetic": "/ɡoʊ ɒf/",
+    "image": "https://cdn.langeek.co/photo/43560/original/alarm-clock?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "go on",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Continuar / seguir / suceder / pasando",
+    "level": "A2",
+    "example": "What is going on here?",
+    "phonetic": "/ɡoʊ ɒn/",
+    "image": "https://cdn.langeek.co/photo/61352/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "go out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Salir",
+    "level": "A1",
+    "example": "We rarely go out during the week.",
+    "phonetic": "/ɡoʊ aʊt/",
+    "image": "https://cdn.langeek.co/photo/29398/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "go over",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Repasar, revisar, examinar",
+    "level": "B1",
+    "example": "We need to go over the plan.",
+    "phonetic": "/ɡoʊ ˈoʊvər/",
+    "image": "https://cdn.langeek.co/photo/71139/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "go up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "subir, aumentar",
+    "level": "A2",
+    "example": "The mortgage payments went up after the appraisal.",
+    "phonetic": "/ɡoʊ ˈʌp/",
+    "image": "https://cdn.langeek.co/photo/22945/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "grow up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Crecer / madurar",
+    "level": "A2",
+    "example": "Kids grow up so fast nowadays.",
+    "phonetic": "/ɡroʊ ʌp/",
+    "image": "https://cdn.langeek.co/photo/22291/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "hang on",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Aguantar / esperar",
+    "level": "B1",
+    "example": "Hang on, I'm almost ready.",
+    "phonetic": "/hæŋ ɒn/",
+    "image": "https://cdn.langeek.co/photo/61300/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "hang out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Pasar el rato / frecuentar",
+    "level": "A2",
+    "example": "Let's hang out this weekend.",
+    "phonetic": "/hæŋ aʊt/",
+    "image": "https://cdn.langeek.co/photo/23477/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "hold on",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Agarrarse / esperar",
+    "level": "A2",
+    "example": "Hold on a second, please.",
+    "phonetic": "/hoʊld ɒn/",
+    "image": "https://cdn.langeek.co/photo/52797/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "hold up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Resistir / aguantar",
+    "level": "B1",
+    "example": "How are you holding up after the accident?",
+    "phonetic": "/hoʊld ʌp/",
+    "image": "https://cdn.langeek.co/photo/46668/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "hurry up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Apurarse / darse prisa",
+    "level": "A1",
+    "example": "Hurry up! We are going to miss the train.",
+    "phonetic": "/ˈhʌri ʌp/",
+    "image": "https://cdn.langeek.co/photo/62084/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "join in",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Participar / unirse",
+    "level": "B1",
+    "example": "Everyone started dancing and I decided to join in.",
+    "phonetic": "/dʒɔɪn ɪn/",
+    "image": "https://cdn.langeek.co/photo/60819/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "keep on",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Seguir",
+    "level": "B1",
+    "example": "Keep on practicing and you will improve.",
+    "phonetic": "/kiːp ɒn/",
+    "image": "https://cdn.langeek.co/photo/44124/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "level off",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Estabilizarse / aplanarse",
+    "level": "C1",
+    "example": "Inflation has begun to level off.",
+    "phonetic": "/ˈlɛvəl ɒf/",
+    "image": "https://cdn.langeek.co/photo/52671/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "lie down",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Tumbarse / acostarse",
+    "level": "A2",
+    "example": "I have a headache, I need to lie down.",
+    "phonetic": "/laɪ daʊn/",
+    "image": "https://cdn.langeek.co/photo/22955/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "listen to",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Escuchar a alguien / algo",
+    "level": "A1",
+    "example": "You should listen to your parents.",
+    "phonetic": "/ˈlɪsən tə/",
+    "image": "https://cdn.langeek.co/photo/62072/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "look after",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Cuidar de",
+    "level": "A2",
+    "example": "Can you look after my dog while I'm away?",
+    "phonetic": "/lʊk ˈɑːftər/",
+    "image": "https://cdn.langeek.co/photo/53515/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "look around",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Echar un vistazo",
+    "level": "A2",
+    "example": "We just went into the shop to look around.",
+    "phonetic": "/lʊk əˈraʊnd/",
+    "image": "https://cdn.langeek.co/photo/62154/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "look for",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Buscar",
+    "level": "A1",
+    "example": "I am looking for my lost keys.",
+    "phonetic": "/lʊk fɔːr/",
+    "image": "https://cdn.langeek.co/photo/51382/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "look forward to",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Esperar con ansias",
+    "level": "B1",
+    "example": "I look forward to hearing from you.",
+    "phonetic": "/lʊk ˈfɔːrwərd tə/",
+    "image": "https://cdn.langeek.co/photo/26311/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "look out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Poner cuidado",
+    "level": "A2",
+    "example": "Look out! There's a car coming.",
+    "phonetic": "/lʊk aʊt/",
+    "image": "https://cdn.langeek.co/photo/60314/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "make for",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Dirigirse hacia, contribuir a",
+    "level": "B2",
+    "example": "They made for the exit.",
+    "phonetic": "/meɪk fɔːr/",
+    "image": "https://cdn.langeek.co/photo/21438/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "make up",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "inventar; compensar; reconciliarse",
+    "level": "B1",
+    "example": "The actor tried to make up a better ending.",
+    "phonetic": "/meɪk ˈʌp/",
+    "image": "https://cdn.langeek.co/photo/51775/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "move on",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Seguir adelante / continuar",
+    "level": "B1",
+    "example": "It's time to forget the past and move on.",
+    "phonetic": "/muːv ɒn/",
+    "image": "https://cdn.langeek.co/photo/46668/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "move out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Mudarse",
+    "level": "B1",
+    "example": "They moved out of their apartment last week.",
+    "phonetic": "/muːv aʊt/",
+    "image": "https://cdn.langeek.co/photo/62643/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "pass away",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Morirse / fallecer",
+    "level": "B1",
+    "example": "His grandmother passed away last year.",
+    "phonetic": "/pæs əˈweɪ/",
+    "image": "https://cdn.langeek.co/photo/71141/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "pass out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Desmayarse",
+    "level": "B2",
+    "example": "She passed out from the heat.",
+    "phonetic": "/pæs aʊt/",
+    "image": "https://cdn.langeek.co/photo/21459/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "pay off",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "dar resultado; pagar una deuda",
+    "level": "B2",
+    "example": "The careful plan began to pay off.",
+    "phonetic": "/peɪ ˈɔf/",
+    "image": "https://cdn.langeek.co/photo/26353/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "pull over",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Orillarse",
+    "level": "B1",
+    "example": "The police officer signaled him to pull over.",
+    "phonetic": "/pʊl ˈoʊvər/",
+    "image": "https://cdn.langeek.co/photo/21493/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put across",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Comunicar una idea",
+    "level": "C1",
+    "example": "She is very good at putting her ideas across.",
+    "phonetic": "/pʊt əˈkrɒs/",
+    "image": "https://cdn.langeek.co/photo/48115/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put away",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Guardar",
+    "level": "A2",
+    "example": "Please put your toys away.",
+    "phonetic": "/pʊt əˈweɪ/",
+    "image": "https://cdn.langeek.co/photo/52993/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put down",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Escribir / criticar",
+    "level": "B1",
+    "example": "Put down your name on the list.",
+    "phonetic": "/pʊt daʊn/",
+    "image": "https://cdn.langeek.co/photo/53053/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put in",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Invertir / contribuir",
+    "level": "B1",
+    "example": "He put in a lot of effort into this project.",
+    "phonetic": "/pʊt ɪn/",
+    "image": "https://cdn.langeek.co/photo/68747/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put off",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Posponer",
+    "level": "B1",
+    "example": "They put off the meeting until next week.",
+    "phonetic": "/pʊt ɒf/",
+    "image": "https://cdn.langeek.co/photo/44236/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put out",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Apagar fuego, cigarro",
+    "level": "B1",
+    "example": "The firefighters put out the fire.",
+    "phonetic": "/pʊt aʊt/",
+    "image": "https://cdn.langeek.co/photo/52407/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put through",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Conectar teléfono",
+    "level": "B2",
+    "example": "Please hold, I will put you through to the manager.",
+    "phonetic": "/pʊt θruː/",
+    "image": "https://cdn.langeek.co/photo/50621/original/receptionist?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put together",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Armar / reunir",
+    "level": "B1",
+    "example": "We put together a great team.",
+    "phonetic": "/pʊt təˈɡɛðər/",
+    "image": "https://cdn.langeek.co/photo/23701/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "put up with",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Tolerar",
+    "level": "B2",
+    "example": "I can't put up with this noise anymore.",
+    "phonetic": "/pʊt ʌp wɪð/",
+    "image": "https://cdn.langeek.co/photo/46430/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "run away",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Escapar / huir",
+    "level": "A2",
+    "example": "The cat ran away.",
+    "phonetic": "/rʌn əˈweɪ/",
+    "image": "https://cdn.langeek.co/photo/68410/original/escape?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "run into",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Encontrarse con alguien (casualidad)",
+    "level": "B1",
+    "example": "I ran into an old friend at the mall.",
+    "phonetic": "/rʌn ˈɪntə/",
+    "image": "https://cdn.langeek.co/photo/50108/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "run out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Agotarse / quedarse sin",
+    "level": "A2",
+    "example": "We ran out of milk, I need to buy more.",
+    "phonetic": "/rʌn aʊt/",
+    "image": "https://cdn.langeek.co/photo/23481/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "set out",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Partir / salir de viaje / proponerse algo",
+    "level": "B1",
+    "example": "We set out early in the morning.",
+    "phonetic": "/sɛt aʊt/",
+    "image": "https://cdn.langeek.co/photo/18595/original/set-off?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "set up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Configurar / instalar",
+    "level": "B1",
+    "example": "I need to set up my new computer.",
+    "phonetic": "/sɛt ʌp/",
+    "image": "https://cdn.langeek.co/photo/20141/original/install?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "show off",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Alardear / presumir",
+    "level": "B2",
+    "example": "He bought a fast car just to show off.",
+    "phonetic": "/ʃoʊ ɒf/",
+    "image": "https://cdn.langeek.co/photo/26433/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "show up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Aparecer",
+    "level": "A2",
+    "example": "He didn't show up to the meeting.",
+    "phonetic": "/ʃoʊ ʌp/",
+    "image": "https://cdn.langeek.co/photo/71145/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "sit down",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Sentarse",
+    "level": "A1",
+    "example": "Please sit down and relax.",
+    "phonetic": "/sɪt daʊn/",
+    "image": "https://cdn.langeek.co/photo/16636/original/sit-down?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "sleep in",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Quedarse dormido (más tiempo)",
+    "level": "B1",
+    "example": "I love to sleep in on Sundays.",
+    "phonetic": "/sliːp ɪn/",
+    "image": "https://cdn.langeek.co/photo/52707/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "speak up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Participar / expresarse / opinar",
+    "level": "B1",
+    "example": "Please speak up, we can't hear you in the back.",
+    "phonetic": "/spiːk ʌp/",
+    "image": "https://cdn.langeek.co/photo/44932/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "stand up for",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Defender",
+    "level": "B2",
+    "example": "You need to stand up for your rights.",
+    "phonetic": "/stænd ʌp fɔːr/",
+    "image": "https://cdn.langeek.co/photo/26383/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "stand up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Levantarse / ponerse de pie",
+    "level": "A1",
+    "example": "Stand up when the teacher enters.",
+    "phonetic": "/stænd ʌp/",
+    "image": "https://cdn.langeek.co/photo/62082/original/stand-up?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "start up",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Iniciar, arrancar, poner en marcha",
+    "level": "B1",
+    "example": "She started up the business.",
+    "phonetic": "/stɑːrt ʌp/",
+    "image": "https://cdn.langeek.co/photo/49431/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "suck it up",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "aguantarse, aceptar algo dificil",
+    "level": "C1",
+    "example": "He had to suck it up and finish the route.",
+    "phonetic": "/sʌk ɪt ˈʌp/",
+    "image": "https://cdn.langeek.co/photo/46420/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "take control",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "tomar el control",
+    "level": "B1",
+    "example": "The pioneer decided to take control of the agency.",
+    "phonetic": "/teɪk kənˈtroʊl/",
+    "image": "https://cdn.langeek.co/photo/61060/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "take part in",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Participar en",
+    "level": "B1",
+    "example": "They took part in the competition.",
+    "phonetic": "/teɪk pɑːrt ɪn/",
+    "image": "https://cdn.langeek.co/photo/60819/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "take up",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Ocupar (espacio/tiempo), empezar (hobby), retomar",
+    "level": "B1",
+    "example": "She took up yoga / She took yoga up.",
+    "phonetic": "/teɪk ʌp/",
+    "image": "https://cdn.langeek.co/photo/43104/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "try on",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Probarse ropa",
+    "level": "A2",
+    "example": "Try on this jacket.",
+    "phonetic": "/traɪ ɒn/",
+    "image": "https://cdn.langeek.co/photo/62158/original/try-on?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "turn on",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Encender",
+    "level": "A1",
+    "example": "Please turn on the TV.",
+    "phonetic": "/tɜːrn ɒn/",
+    "image": "https://cdn.langeek.co/photo/49868/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "turn up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "Incrementar el volumen / llegar inesperadamente",
+    "level": "B1",
+    "example": "He turned up at the party uninvited.",
+    "phonetic": "/tɜːrn ʌp/",
+    "image": "https://cdn.langeek.co/photo/45206/original/find?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "wait for",
+    "category": "TRANSITIVE_INSEPARABLE",
+    "meaning": "Esperar algo / a alguien",
+    "level": "A1",
+    "example": "I am waiting for the bus.",
+    "phonetic": "/weɪt fɔːr/",
+    "image": "https://cdn.langeek.co/photo/61300/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "went by",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "paso el tiempo (pasado de go by)",
+    "level": "B1",
+    "example": "Several weeks went by before the railway reopened.",
+    "phonetic": "/wɛnt ˈbaɪ/",
+    "image": "https://cdn.langeek.co/photo/51370/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "went up",
+    "category": "INTRANSITIVE_INSEPARABLE",
+    "meaning": "subio, aumento (pasado de go up)",
+    "level": "A2",
+    "example": "The mortgage payments went up after the appraisal.",
+    "phonetic": "/wɛnt ˈʌp/",
+    "image": "https://cdn.langeek.co/photo/22945/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "wipe off",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Limpiar/quitar algo de una superficie",
+    "level": "B1",
+    "example": "Wipe off the dirt from the table.",
+    "phonetic": "/waɪp ɒf/",
+    "image": "https://cdn.langeek.co/photo/26323/original/?type=jpeg",
+    "audioUrl": null
+  },
+  {
+    "verb": "wipe up",
+    "category": "TRANSITIVE_SEPARABLE",
+    "meaning": "Limpiar algo derramado",
+    "level": "B1",
+    "example": "Please wipe up the milk.",
+    "phonetic": "/waɪp ʌp/",
+    "image": "https://cdn.langeek.co/photo/26323/original/?type=jpeg",
+    "audioUrl": null
+  }
+]
