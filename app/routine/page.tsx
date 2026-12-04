@@ -49,11 +49,6 @@ const WRITING_STORAGE_KEY = "english-app.routine.writing.v1";
 const ROUTINE_SNAPSHOT_STORAGE_KEY = "english-app.routine.snapshot.v1";
 const SPEAKING_STORAGE_KEY = "english-app.routine.speaking.v1";
 
-const pageBg = {
-  background:
-    "radial-gradient(1200px circle at 15% 0%, rgba(59,130,246,0.20), rgba(2,6,23,0.98) 48%, rgba(2,6,23,1) 100%)",
-};
-
 const cardStyle = {
   background: "linear-gradient(145deg, rgba(15,23,42,0.78) 0%, rgba(15,23,42,0.94) 100%)",
   border: "1px solid rgba(59,130,246,0.18)",
@@ -637,9 +632,9 @@ export default function RoutinePage() {
 
   if (!ready || !readingPassage || !writingPrompt || !listeningLesson || !speakingPrompt) {
     return (
-      <div className="min-h-screen text-white" style={pageBg}>
-        <div className="max-w-6xl mx-auto px-6 sm:px-10 py-10">
-          <div className="rounded-3xl p-10" style={cardStyle}>
+      <div className="min-h-screen text-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-10 py-10">
+          <div className="rounded-3xl p-5 sm:p-10" style={cardStyle}>
             <div className="flex items-center gap-3 mb-4">
               <Sparkles className="text-sky-300" size={22} />
               <p className="text-sm uppercase tracking-[0.28em] text-sky-200/80">Loading routine</p>
@@ -653,12 +648,12 @@ export default function RoutinePage() {
   }
 
   return (
-    <div className="min-h-screen text-white" style={pageBg}>
-      <div className="max-w-6xl mx-auto px-6 sm:px-10 py-10 space-y-8">
+    <div className="min-h-screen text-white">
+      <div className="max-w-6xl mx-auto px-4 sm:px-10 py-10 space-y-8">
         <motion.section
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0, transition: { duration: 0.55, ease: easeOutCubic } }}
-          className="rounded-3xl p-8 sm:p-10"
+          className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10"
           style={cardStyle}
         >
           <div className="flex justify-end">
@@ -719,7 +714,7 @@ export default function RoutinePage() {
 
         {currentPhase.id === "reading" ? (
           <section className="space-y-6">
-            <div className="rounded-3xl p-8 sm:p-10 flex flex-col justify-between" style={cardStyle}>
+            <div className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10 flex flex-col justify-between" style={cardStyle}>
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
                   <div className="flex items-center gap-3">
@@ -757,7 +752,7 @@ export default function RoutinePage() {
             </div>
 
             <section className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(360px,0.78fr)] items-start">
-              <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
+              <div className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10" style={cardStyle}>
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
                   <div>
                     <p className="text-xs uppercase tracking-[0.28em] text-zinc-500 mb-2">Lectura actual</p>
@@ -903,7 +898,7 @@ export default function RoutinePage() {
 
         {currentPhase.id === "listening" ? (
           <section className="space-y-6">
-            <div className="rounded-3xl p-8 sm:p-10 flex flex-col justify-between" style={cardStyle}>
+            <div className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10 flex flex-col justify-between" style={cardStyle}>
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
                   <div className="flex items-center gap-3">
@@ -944,7 +939,7 @@ export default function RoutinePage() {
             </div>
 
             <section className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(360px,0.78fr)] items-start">
-              <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
+              <div className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10" style={cardStyle}>
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
                   <div>
                     <p className="text-xs uppercase tracking-[0.28em] text-zinc-500 mb-2">Escucha actual</p>
@@ -1055,7 +1050,7 @@ export default function RoutinePage() {
 
         {currentPhase.id === "grammar" ? (
           <section className="space-y-6">
-            <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
+            <div className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10" style={cardStyle}>
               <div className="flex items-center gap-3 mb-5">
                 <Languages className="text-sky-300" size={28} />
                 <div>
@@ -1110,7 +1105,7 @@ export default function RoutinePage() {
         {currentPhase.id === "speaking" ? (
           <section className="space-y-6">
             <div className="grid gap-6 lg:grid-cols-[1fr_0.8fr] items-stretch">
-              <div className="rounded-3xl p-8 sm:p-10" style={cardStyle}>
+              <div className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10" style={cardStyle}>
                 <div className="flex items-center gap-3 mb-5">
                   <Mic className="text-sky-300" size={28} />
                   <div>
@@ -1200,7 +1195,7 @@ export default function RoutinePage() {
         ) : null}
 
         {allDone ? (
-          <section className="rounded-3xl p-8 sm:p-10 text-center" style={cardStyle}>
+          <section className="rounded-3xl p-4 min-[390px]:p-5 sm:p-10 text-center" style={cardStyle}>
             <div className="flex justify-center mb-4">
               <Sparkles className="text-amber-300" size={52} />
             </div>

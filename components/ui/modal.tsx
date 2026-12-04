@@ -35,11 +35,11 @@ export function Modal({ open, onClose, children, className, overlayClassName }: 
           <div
             className={cn("absolute inset-0 bg-[#020818]/95 backdrop-blur-md", overlayClassName)}
           />
-          <div className="relative min-h-full flex items-center justify-center px-4 py-10">
+          <div className="relative flex h-full items-center justify-center px-2 py-2 sm:px-4 sm:py-10">
             <motion.div
               role="dialog"
               aria-modal="true"
-              className={cn("w-full max-w-md", className)}
+              className={cn("w-full min-w-0 max-w-md max-h-full overflow-y-auto overscroll-contain sm:max-h-none sm:overflow-visible", className)}
               initial={{ y: 14, scale: 0.985 }}
               animate={{ y: 0, scale: 1, transition: { duration: 0.18 } }}
               exit={{ y: 14, scale: 0.985, transition: { duration: 0.14 } }}
