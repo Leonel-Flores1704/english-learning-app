@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const quizSections = [
   { href: "/quizzes/grammar-questions", label: "grammar questions" },
-  { href: "/quizzes/audio-based-questions", label: "audio-based questions" },
+  { href: "/quizzes/audio-based-questions", label: "Audio Questions" },
 ];
 
 export default function QuizzesPage() {
@@ -26,3 +26,4 @@ export default function QuizzesPage() {
     </div>
   );
 }
+

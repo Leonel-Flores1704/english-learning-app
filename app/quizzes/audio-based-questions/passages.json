@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Planes para esta noche",
+    "time": "15:43–15:55",
+    "context": "Una persona dice que quería ir al cine esa noche, pero debe estudiar para un examen de física; la otra persona responde que primero debe redactar un informe de historia y que pasará si termina temprano.",
+    "image": "/quizzes/listening/evening-plans.png",
+    "questions": [
+      {
+        "id": 1,
+        "text": "What will the woman do tonight?",
+        "options": [
+          "Take a physics exam",
+          "Go to the movies",
+          "Study physics",
+          "Write a history report"
+        ],
+        "correct": "Study physics",
+        "feedback": "Estudiar para su examen de física (y posiblemente reunirse más tarde si el otro termina su informe de historia)."
+      }
+    ],
+    "audio": "/quizzes/listening/evening-plans.mp3"
+  },
+  {
+    "title": "La clase de historia de Sharon",
+    "time": "16:10–16:23",
+    "context": "Alguien pregunta cómo estuvo la clase de historia del día anterior; Sharon admite que se sintió algo apenada porque se puso a platicar con un viejo conocido en el student union y, cuando recordó la clase, ya había terminado.",
+    "image": "/quizzes/listening/history-class.png",
+    "questions": [
+      {
+        "id": 2,
+        "text": "What did Sharon tell the man about her history class?",
+        "options": [
+          "She did not attend it.",
+          "She thought it was over.",
+          "She thought it was silly.",
+          "She thought it was too long"
+        ],
+        "correct": "She did not attend it.",
+        "feedback": "Que se perdió o llegó tarde a la clase (ya había terminado) por quedarse conversando con un amigo en el student union."
+      }
+    ],
+    "audio": "/quizzes/listening/history-class.mp3"
+  },
+  {
+    "title": "Inscripción en Sociology 512",
+    "time": "19:43–21:37",
+    "context": "Un estudiante transferido (David Salazar) habla con la asistente del departamento (Jamie Jones) para inscribirse en Sociology 512, curso que exige autorización del profesor Land y materias previas. Él explica que ya cursó los requisitos en su primera universidad y que envió sus expedientes a la oficina del decano, faltando solo un curso de dibujo de primer año. La asistente intenta llamar a la oficina del decano sin éxito por la hora y señala que el profesor Land querrá conversar con él para comprobar su motivación en un seminario de trabajo autónomo, lo cual entusiasma a David porque desea investigar cómo la opinión pública influye en la televisión, tema en el que el profesor es especialista.",
+    "image": "/quizzes/listening/sociology.png",
+    "questions": [
+      {
+        "id": 3,
+        "text": "What does the man need from Professor Land?",
+        "options": [
+          "Permission to take his course",
+          "A telephone call",
+          "A study of public opinion",
+          "Transcripts"
+        ],
+        "correct": "Permission to take his course",
+        "feedback": "Su permiso para poder inscribirse en el curso."
+      },
+      {
+        "id": 4,
+        "text": "Why does the man want to take Professor Land's class?",
+        "options": [
+          "He thinks the class will be easy.",
+          "He needs this course in order to transfer to another college.",
+          "Dr. Land is an expert in the subject.",
+          "Professor Land is a popular teacher."
+        ],
+        "correct": "Dr. Land is an expert in the subject.",
+        "feedback": "Porque el profesor tiene amplia investigación/ experiencia en el tema que le interesa (opinión pública y televisión)"
+      },
+      {
+        "id": 5,
+        "text": "Why does the woman need to see the student's transcripts?",
+        "options": [
+          "Because he is transferring from another college",
+          "Because he is enrolled in Sociology 512",
+          "Because he hasn't taken any sociology classes",
+          "Because he hasn't been accepted to the college"
+        ],
+        "correct": "Because he is transferring from another college",
+        "feedback": "Porque es un estudiante transferido de otra institución y debe verificar los cursos y calificaciones que ya cursó."
+      },
+      {
+        "id": 6,
+        "text": "What is the main reason the assistant says this: He wants to make sure that you'll be motivated to do that.",
+        "options": [
+          "All the students taking the class have to work together.",
+          "A student must have the ability to work alone.",
+          "There is a lot of reading for the class.",
+          "The course includes a lot of interviewing."
+        ],
+        "correct": "A student must have the ability to work alone.",
+        "feedback": "Explicar que el profesor evaluará su motivación y autonomía para realizar trabajo individual en un formato de seminario (21:06-21:14, 23:17-23:25)."
+      }
+    ],
+    "audio": "/quizzes/listening/sociology.mp3"
+  },
+  {
+    "title": "El orden de nacimiento",
+    "time": "24:13–27:59",
+    "context": "La conferencia explica estudios psicológicos sobre cómo el orden de nacimiento (primogénitos, hijos únicos y hermanos menores) se relaciona con tendencias de personalidad y elecciones laborales. Los primogénitos e hijos únicos suelen ser organizados, responsables, confiados y orientados al liderazgo y al logro académico (por ejemplo, 21 de los primeros 23 astronautas estadounidenses eran primogénitos o hijos únicos). Los hermanos menores tienden a mostrar buenas habilidades sociales, encanto y gusto por actividades artísticas, creativas o al aire libre. Se plantea como hipótesis que los padres primerizos son más cautelosos y buscan carreras tradicionales/prestigiosas, mientras que con hijos posteriores se muestran más relajados y abiertos a trayectorias menos convencionales; finalmente se aclara que estos datos orientan en consejería vocacional pero no determinan el futuro de nadie.",
+    "image": "/quizzes/listening/birth-order.png",
+    "questions": [
+      {
+        "id": 7,
+        "text": "What is the talk mainly about?",
+        "options": [
+          "Advantages of being the oldest sibling in a family",
+          "The role of birth order in parenting style",
+          "The influence of birth order on personality and career choice",
+          "Relationships among siblings"
+        ],
+        "correct": "The influence of birth order on personality and career choice",
+        "feedback": "De cómo el orden de nacimiento se relaciona con tendencias de personalidad y preferencias profesionales."
+      },
+      {
+        "id": 8,
+        "text": "What is a typical characteristic of a first-born or only child?",
+        "options": [
+          "Strong leadership abilities",
+          "Strong interest in outdoor activities",
+          "Strong attention to other people's needs",
+          "Strong value placed on non-traditional roles"
+        ],
+        "correct": "Strong leadership abilities",
+        "feedback": "Tener fuertes habilidades de liderazgo, organización o tendencia a asumir el mando (25:15-25:19, 28:30-28:33)."
+      },
+      {
+        "id": 9,
+        "text": "The professor mentions the early astronauts to provide an example of:",
+        "options": [
+          "Why careers such as astronaut and pilot are highly esteemed by society",
+          "Why the astronauts' experience failed to support the birth order hypothesis",
+          "How birth order may have influenced the astronauts' decision to become pilots",
+          "How first-born children are more likely to pursue non-traditional careers"
+        ],
+        "correct": "How birth order may have influenced the astronauts' decision to become pilots",
+        "feedback": "Para ilustrar cómo las personas primogénitas o hijas únicas suelen inclinarse hacia carreras de alto logro o exigencia."
+      },
+      {
+        "id": 10,
+        "text": "Why are later-born children often employed in sales or performing arts?",
+        "options": [
+          "Their parents expect them to pursue traditional careers.",
+          "They are exceptionally interested in excelling in academics.",
+          "Their parents encourage them to follow the example of their older siblings.",
+          "They are often drawn to careers that involve a high level of interaction with people."
+        ],
+        "correct": "They are often drawn to careers that involve a high level of interaction with people.",
+        "feedback": "Porque suelen tener facilidad de trato con las personas, soltura o gusto por destacar y expresarse."
+      },
+      {
+        "id": 11,
+        "text": "What is one hypothesis about how parenting styles change as additional children are born into a family?",
+        "options": [
+          "Parents want later-born children to remain at home.",
+          "Parents allow later-born children to take more risks.",
+          "Parents desire that later-born children enter prestigious careers.",
+          "Parents become more nervous about the safety of later-born children."
+        ],
+        "correct": "Parents allow later-born children to take more risks.",
+        "feedback": "Que los padres se vuelven menos ansiosos o más flexibles con el tiempo y permiten mayores riesgos o elecciones menos tradicionales."
+      },
+      {
+        "id": 12,
+        "text": "Now, what's an application of this research that we can make? Well, it's useful for people who do career counseling. But it shouldn't be thought of as a deterministic thing - there are plenty of people who don't fit the pattern. The last thing we want is someone saying, \"You can't do that job because it doesn't match your birth order.\" What does the professor imply?",
+        "options": [
+          "The field of career counseling is especially attractive to first-born children.",
+          "Some people may misapply the results of the research on birth order.",
+          "Birth order should be the primary consideration for choosing a career.",
+          "Birth order has little relevance to a person's eventual career path."
+        ],
+        "correct": "Some people may misapply the results of the research on birth order.",
+        "feedback": "Que el orden de nacimiento es solo una tendencia orientativa y no debe usarse como regla rígida para limitar opciones laborales."
+      }
+    ],
+    "audio": "/quizzes/listening/birth-order.mp3"
+  }
+]
