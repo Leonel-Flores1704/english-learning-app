@@ -5,6 +5,7 @@ const quizSections = [
   { href: "/quizzes/audio-based-questions", label: "Audio Questions" },
   { href: "/quizzes/reading-questions", label: "Reading Questions" },
   { href: "/quizzes/writing-section", label: "Writing Section" },
+  { href: "/quizzes/speaking-section", label: "Speaking Section" },
 ];
 
 export default function QuizzesPage() {
