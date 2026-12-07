@@ -3,6 +3,7 @@ import Link from "next/link";
 const quizSections = [
   { href: "/quizzes/grammar-questions", label: "grammar questions" },
   { href: "/quizzes/audio-based-questions", label: "Audio Questions" },
+  { href: "/quizzes/reading-questions", label: "Reading Questions" },
 ];
 
 export default function QuizzesPage() {

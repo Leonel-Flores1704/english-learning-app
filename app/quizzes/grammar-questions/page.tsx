@@ -215,13 +215,6 @@ const quizQuestions: QuizQuestion[] = [
     feedback: "Despues de \"take the time\" usamos infinitivo: \"to watch a sunset\".",
   },
   {
-    id: 28,
-    text: "The word \"unscrupulous\" as used in the passage means:",
-    options: ["unprofitable", "entrepreneurial", "dishonest", "secret"],
-    correct: "dishonest",
-    feedback: "\"Unscrupulous\" describe a alguien sin principios morales, por eso significa \"dishonest\".",
-  },
-  {
     id: 29,
     text: "My mother _________ dinner when the phone rang.",
     options: ["cooked", "cooks", "was cooking", "is cooking"],
