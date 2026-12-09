@@ -50,6 +50,13 @@ function ReadingQuiz({ title }: { title: Title }) {
   const question = questions[questionIndex];
   const right = summarizing && summary ? summary.answers.every((answer) => selected.includes(answer)) : inserting ? position === insertionAnswer : choice === question?.correct;
 
+  function answerStyle(chosen: boolean, correct: boolean) {
+    if (graded && correct) return "border-green-400 bg-green-500/20 text-green-200";
+    if (graded && chosen) return "border-red-400 bg-red-500/20 text-red-200";
+    if (chosen) return "border-blue-400 bg-blue-900/50";
+    return "border-white/15 enabled:hover:bg-white/5";
+  }
+
   function start() {
     let previous = orders;
     try {
@@ -83,8 +90,8 @@ function ReadingQuiz({ title }: { title: Title }) {
           {paragraphs.map((p) => <p className="mb-4 leading-relaxed" key={p}>{p}</p>)}
           <p className="leading-relaxed">{segments.map((part, i) => <Fragment key={part}>
             {part} {inserting && <><button disabled={graded} aria-label={`Posición ${i + 1}`} aria-pressed={position === i}
-              className={`mx-1 inline-flex size-8 items-center justify-center rounded-full border border-blue-400 ${position === i ? "bg-blue-600 text-white" : "text-blue-300"}`}
-              onClick={() => setPosition(i)}>{i + 1}</button> {position === i && <mark className="bg-blue-950 text-blue-200">{insertion} </mark>}</>}
+              className={`mx-1 inline-flex size-8 items-center justify-center rounded-full border ${answerStyle(position === i, i === insertionAnswer)}`}
+              onClick={() => setPosition(i)}>{i + 1}</button> {(graded ? i === insertionAnswer : position === i) && <mark className={graded ? "bg-green-500/20 text-green-200" : "bg-blue-950 text-blue-200"}>{insertion} </mark>}</>}
           </Fragment>)}</p>
           {closing && <p className="mt-4 leading-relaxed">{closing}</p>}
         </article>
@@ -95,17 +102,18 @@ function ReadingQuiz({ title }: { title: Title }) {
             {inserting ? <p>Elige el punto del párrafo marcado donde encaja la oración. Puedes cambiarlo antes de comprobar.</p> :
               summarizing && summary ? <fieldset className="space-y-3">
                 <legend>Elige las tres ideas principales ({selected.length}/3).</legend>
-                {orders[questions.length].map((option) => <label key={option} className="flex items-start gap-3 rounded-xl border border-white/15 p-3">
+                {orders[questions.length].map((option) => <label key={option} className={`flex items-start gap-3 rounded-xl border p-3 ${answerStyle(selected.includes(option), summary.answers.includes(option))}`}>
                   <input type="checkbox" checked={selected.includes(option)} disabled={graded || (selected.length === 3 && !selected.includes(option))}
                     onChange={(e) => setSelected(e.target.checked ? [...selected, option] : selected.filter((v) => v !== option))} />
                   {option}
                 </label>)}
               </fieldset> : <div className="grid gap-2">{orders[questionIndex].map((option) =>
                 <button key={option} disabled={graded} aria-pressed={choice === option} onClick={() => setChoice(option)}
-                  className={`rounded-xl border p-3 text-left ${choice === option ? "border-blue-400 bg-blue-900/50" : "border-white/15 hover:bg-white/5"}`}>{option}</button>)}</div>}
+                  className={`rounded-xl border p-3 text-left ${answerStyle(choice === option, option === question.correct)}`}>{option}</button>)}</div>}
             {graded && <div role="status" className="mt-4">
-              <strong>{right ? "Correcto" : `Respuesta correcta: ${inserting ? "posición " + (insertionAnswer + 1) : summarizing ? "las tres ideas indicadas abajo" : question.correct}`}</strong>
-              {summarizing && summary && <ul className="list-disc pl-5">{summary.answers.map((answer) => <li key={answer}>{answer}</li>)}</ul>}
+              <strong className={right ? "text-green-300" : "text-red-300"}>{right ? "Correcto" : "Incorrecto"}</strong>
+              {!right && <p className="text-green-300">{`Respuesta correcta: ${inserting ? "posición " + (insertionAnswer + 1) : summarizing ? "las tres ideas indicadas abajo" : question.correct}`}</p>}
+              {summarizing && summary && <ul className="list-disc pl-5 text-green-300">{summary.answers.map((answer) => <li key={answer}>{answer}</li>)}</ul>}
               <p>{inserting ? insertionReason : summarizing && summary ? summary.reason : question.reason}</p>
             </div>}
             <button className={action + " mt-5"} disabled={summarizing ? selected.length !== 3 : inserting ? position === null : choice === null} onClick={() => {
